@@ -6,6 +6,7 @@ import { ArrowDown, ArrowUpRight, Github, Linkedin } from "lucide-react";
 import OrbitalHero from "@/components/three/OrbitalHero";
 import SplitText from "@/components/ui/SplitText";
 import Magnetic from "@/components/ui/Magnetic";
+import ProfilePortrait from "@/components/ui/ProfilePortrait";
 import { profile } from "@/data/profile";
 
 export default function Hero() {
@@ -17,15 +18,15 @@ export default function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden tech-grid"
       aria-label="Introduction"
     >
-      {/* 3D / fallback layer — right side. Mobile: pushed behind (z -1) and
-          dimmed to a subtle background wash; desktop: full-strength, behind text. */}
       <div className="pointer-events-none absolute inset-0 -z-10 md:z-0" aria-hidden="true">
-        <OrbitalHero className="absolute right-[-8%] top-[0%] h-[62%] w-[52%] opacity-10 md:right-[-4%] md:top-[4%] md:h-[110%] md:w-[54%] md:opacity-90 lg:w-[46%]" />
+        <OrbitalHero className="absolute right-[-8%] top-[0%] h-[62%] w-[52%] opacity-10 md:right-[-4%] md:top-[4%] md:h-[110%] md:w-[54%] md:opacity-40 lg:w-[46%]" />
       </div>
 
-      {/* all hero content sits above the graphic: relative + z-10 */}
-      <div className="shell relative z-10 pt-28 pb-16 md:pt-20">
-        <div className="max-w-3xl">
+      <div className="shell relative z-10 grid gap-6 pt-24 pb-16 md:pt-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.45fr)] lg:items-center lg:gap-10 lg:py-24 xl:gap-16">
+        <div className="lg:col-start-2 lg:row-start-1 lg:w-full lg:max-w-[19rem] lg:justify-self-end">
+          <ProfilePortrait variant="hero" />
+        </div>
+        <div className="min-w-0 max-w-3xl lg:col-start-1 lg:row-start-1">
           {/* availability label */}
           <motion.div
             initial={reduced ? false : { opacity: 0, y: 12 }}
@@ -48,14 +49,14 @@ export default function Hero() {
           <SplitText
             as="h1"
             text="Building beyond"
-            className="font-display font-bold leading-[0.95] tracking-tightest text-[13.5vw] sm:text-7xl md:text-8xl lg:text-[6.8rem]"
+            className="font-display font-bold leading-[0.95] tracking-tightest text-[13.5vw] sm:text-7xl md:text-8xl lg:text-[clamp(4.75rem,8vw,6.8rem)]"
             delay={0.25}
             stagger={0.09}
           />
           <SplitText
             as="h2"
             text="the ordinary."
-            className="font-display font-bold leading-[0.95] tracking-tightest text-[13.5vw] sm:text-7xl md:text-8xl lg:text-[6.8rem]"
+            className="font-display font-bold leading-[0.95] tracking-tightest text-[13.5vw] sm:text-7xl md:text-8xl lg:text-[clamp(4.75rem,8vw,6.8rem)]"
             delay={0.45}
             stagger={0.09}
             wordClassName=""

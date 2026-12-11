@@ -7,12 +7,12 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 
 export default function JourneyPreview() {
-  const milestones = timeline.slice(0, 3);
+  const milestones = timeline.filter(({ id }) => ["diploma", "internship", "be"].includes(id));
 
   return (
     <section id="journey-preview" className="relative border-y rule py-24 md:py-32" aria-label="Journey preview">
       <div className="shell">
-        <SectionHeading number="04" title="The journey" kicker="2020 → Now" />
+        <SectionHeading number="04" title="The journey" kicker="2023 → Now" />
 
         <Reveal>
           <p className="mb-12 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>

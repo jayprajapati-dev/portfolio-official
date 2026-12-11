@@ -13,27 +13,33 @@ export const profile: Profile = {
   available: "Open to work · eager to learn · ready to build",
 };
 
+export const careerPeriods = {
+  diploma: "2023 – 2026",
+  internship: "May – July 2025",
+  be: "2026 – Present",
+};
+
 export const education: Education[] = [
-  {
-    degree: "B.E. — Information Technology",
-    institution: "Vidush Somany Institute of Technology & Research (VSITR), Kadi",
-    period: "Currently pursuing",
-    detail: "Building on the diploma foundation while focusing final-year energy on data analytics and cloud.",
-    status: "Pursuing",
-  },
   {
     degree: "Diploma in Information Technology",
     institution: "Government Polytechnic, Palanpur",
-    period: "Completed · CGPA 8.14 / 10",
+    period: `${careerPeriods.diploma} · CGPA 8.14 / 10`,
     detail: "Engineering foundation — programming, databases, networking and systems fundamentals.",
     status: "Completed",
+  },
+  {
+    degree: "B.E. — Information Technology",
+    institution: "Vidush Somany Institute of Technology & Research (VSITR), Kadi",
+    period: careerPeriods.be,
+    detail: "Building on the diploma foundation while focusing final-year energy on data analytics and cloud.",
+    status: "Pursuing",
   },
 ];
 
 export const internship = {
   role: "React.js Intern",
   company: "Sparks To Ideas",
-  period: "May 2025 – July 2025",
+  period: careerPeriods.internship,
   focus: [
     "Built and maintained React.js interface components",
     "Consumed REST APIs with Axios and Fetch",

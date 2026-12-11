@@ -1,0 +1,282 @@
+import type { Project } from "@/types";
+
+export const projects: Project[] = [
+  {
+    id: "choosereview",
+    index: "01",
+    name: "ChooseReview.com",
+    tagline: "AI-powered review generation SaaS",
+    status: "Ongoing",
+    type: "SaaS Product",
+    description:
+      "An AI-powered review generation platform using QR workflows and Google Business Profile integration, with an admin panel for prompt management.",
+    technologies: ["Next.js", "TypeScript", "AI APIs", "Google Business Profile", "QR Workflows"],
+    contribution: "Product design, development and prompt engineering — built as an independent SaaS initiative.",
+    visual: "qr",
+    screenshots: [
+      {
+        src: "/screenshots/choose-review/01-website.jpeg",
+        alt: "ChooseReview.com landing page — hero headline “Automate Google Reviews with AI Precision” with Get Started Free call to action",
+        caption: "Landing page — hero with the “Automate Google Reviews with AI Precision” headline and Get Started Free CTA.",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/screenshots/choose-review/02-features.jpeg",
+        alt: "ChooseReview.com features section — cards for Smart AI Review Generation, Google Business Integration and QR Code Campaigns",
+        caption: "Features section — Smart AI Review Generation, Google Business Integration and QR Code Campaigns.",
+        width: 1600,
+        height: 900,
+      },
+    ],
+    liveUrl: "https://choosereview.com",
+    liveLabel: "Website / Preview",
+    accessNote:
+      "The website is live, but public login/registration is intentionally not enabled yet due to Google policy considerations. It is not a publicly usable SaaS product at this stage.",
+    caseStudy: {
+      introduction:
+        "ChooseReview.com is an ongoing SaaS product that helps local businesses collect more authentic customer reviews. Customers scan a QR code, and a guided AI-assisted flow helps them write a genuinely better review — which then flows towards their Google Business Profile.",
+      problem:
+        "Small businesses struggle to collect reviews: satisfied customers forget, unhappy ones don't. Generic review requests get ignored, and businesses have no systematic way to improve review quality or volume.",
+      objective:
+        "Build a lightweight, affordable review-generation workflow — QR-based entry, AI-assisted review writing, and centralised control for the business owner.",
+      approach:
+        "I designed the product around a simple QR-to-review funnel, integrated the Google Business Profile API for review flow, and built an admin panel where I manage and tune the prompts that guide review writing. Development has been AI-assisted throughout — I plan, prompt, review and refine what the tools generate.",
+      features: [
+        "QR-code workflow that routes customers to a guided review experience",
+        "AI-assisted review generation driven by centrally managed prompts",
+        "Google Business Profile integration",
+        "Admin prompt management system",
+      ],
+      challenges:
+        "Designing prompts that genuinely help customers express real opinions — without writing fake reviews. Balancing automation with authenticity is the core product challenge.",
+      lessons:
+        "Prompt quality is a product feature, not a technical detail. Building a SaaS from zero teaches product scoping: every added feature must survive the 'will this ship?' test.",
+      statusNote:
+        "Ongoing since June 2026. The website choosereview.com is live, but public login/registration is intentionally disabled (Google policy considerations) — not a publicly usable SaaS product yet, and no user metrics are claimed.",
+    },
+  },
+  {
+    id: "pastedocs",
+    index: "02",
+    name: "Paste-Docs",
+    tagline: "Offline photo & ID formatter — zero upload",
+    status: "Completed",
+    type: "Privacy Tool",
+    description:
+      "A privacy-focused formatter that instantly prepares photos and IDs for admission or government portals — 100% offline, zero server uploads, no account needed.",
+    technologies: ["TypeScript", "Offline Processing", "Privacy-first Architecture"],
+    contribution: "Complete design and implementation as a finished, working tool.",
+    visual: "privacy",
+    screenshots: [
+      {
+        src: "/screenshots/paste-docs/01-home.jpeg",
+        alt: "PasteDocs landing page — “Any Document to Any Requirement” headline with the drag-and-drop upload zone and 100% client-side badge",
+        caption: "Landing page — “Any Document to Any Requirement” with the upload dropzone and 100% client-side badge.",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/screenshots/paste-docs/02-upload.jpeg",
+        alt: "PasteDocs tool screen — uploaded file list with the requirements text field and Process Now button",
+        caption: "Tool screen — uploaded file list, requirements field and the Process Now action.",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/screenshots/paste-docs/03-processed.jpeg",
+        alt: "PasteDocs tool screen — detected requirements shown as chips: JPEG format, max 500 KB, 500x500 px dimensions",
+        caption: "Detected requirements — format, size and dimension chips parsed from the pasted rules.",
+        width: 1600,
+        height: 900,
+      },
+    ],
+    repoUrl: "https://github.com/jayprajapati-dev/paste-docs",
+    liveUrl: "https://pastedocs.vercel.app/",
+    liveLabel: "Live Demo",
+    caseStudy: {
+      introduction:
+        "Paste-Docs solves a tedious everyday problem: formatting photos and documents to the exact specifications of Indian admission and government portals — entirely in the browser.",
+      problem:
+        "Every portal demands different photo dimensions, file sizes and formats. Users end up with random online tools that upload their IDs to unknown servers — a real privacy risk for personal documents.",
+      objective:
+        "Build a zero-upload formatter: paste the rules, get the correctly sized file instantly, and keep the document on the user's device at all times.",
+      approach:
+        "I kept every processing step client-side and offline: no account, no upload, no server-side storage. The interface follows the 'paste the rules, we do the rest' principle — the user enters portal requirements and the tool outputs a compliant file.",
+      features: [
+        "Instant photo and ID formatting for portal specifications",
+        "100% offline processing — nothing leaves the device",
+        "No account or sign-up required",
+        "Zero-upload privacy architecture",
+      ],
+      challenges:
+        "Handling varied portal rules (dimensions, compression, formats) with a single simple interface, while guaranteeing that no network request ever carries user data.",
+      lessons:
+        "Privacy can be the core feature, not a marketing line. Finishing a small tool completely taught me more about shipping than starting five big ones.",
+      statusNote: "Completed — live at pastedocs.vercel.app and publicly available on GitHub.",
+    },
+  },
+  {
+    id: "choosebed",
+    index: "03",
+    name: "ChooseBed",
+    tagline: "PG & hostel property management platform",
+    status: "Ongoing",
+    type: "Full-stack Platform",
+    description:
+      "A full-stack PG management platform with room/bed inventory, resident tracking, rent and deposit ledgers — plus a multilingual voice AI copilot for owners.",
+    technologies: [
+      "Next.js 15 (App Router)",
+      "React 19 + TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL + Prisma",
+      "NextAuth.js",
+      "Groq Cloud LLM",
+    ],
+    contribution: "Full product build — schema design, features, voice assistant and admin cockpit.",
+    visual: "property",
+    screenshots: [
+      {
+        src: "/screenshots/choosebed/01-landing.png",
+        alt: "ChooseBed landing page — “Manage Your PG the Easy Way — with Voice AI” hero with the PG Saathi AI voice copilot demo card",
+        caption: "Landing page — voice AI hero with the PG Saathi interactive copilot card and language chips.",
+        width: 1910,
+        height: 902,
+      },
+      {
+        src: "/screenshots/choosebed/02-dashboard.png",
+        alt: "ChooseBed owner dashboard — property metrics cards, rent and collections overview and the PG setup roadmap",
+        caption: "Owner dashboard — occupancy metrics, rent & collections overview and the setup roadmap.",
+        width: 1910,
+        height: 1471,
+      },
+      {
+        src: "/screenshots/choosebed/03-rooms.png",
+        alt: "ChooseBed Rooms & Beds view — total, available and occupied bed statistics with a room card and bed inventory",
+        caption: "Rooms & Beds — bed inventory stats, room card with sharing type and per-bed rent.",
+        width: 1910,
+        height: 902,
+      },
+      {
+        src: "/screenshots/choosebed/04-resident.png",
+        alt: "ChooseBed resident management table — resident with room and bed, check-in date, monthly rent, deposit and active status",
+        caption: "Resident management — allocation details, rent, deposit and status with search and filters.",
+        width: 1910,
+        height: 902,
+      },
+      {
+        src: "/screenshots/choosebed/05-rent.png",
+        alt: "ChooseBed Rent & Dues ledger — billing statistics cards, bill status filter tabs and Generate Monthly Rent action",
+        caption: "Rent & Dues ledger — billing totals, status filters and monthly rent generation.",
+        width: 1910,
+        height: 1005,
+      },
+    ],
+    repoUrl: "https://github.com/jayprajapati-dev/choosebed-web",
+    caseStudy: {
+      introduction:
+        "ChooseBed digitises the operational mess of Indian PG (paying guest) and hostel operations: paper registers, fragmented WhatsApp chats and disconnected spreadsheets become one managed system.",
+      problem:
+        "PG owners track rooms, beds, rent, deposits and dues manually. Double bookings happen, rent collection is chaotic, and no single view of occupancy or finances exists.",
+      objective:
+        "Build a practical property management platform that a non-technical PG owner could actually use — with room/bed inventory, resident records and a clean financial ledger.",
+      approach:
+        "I modelled rooms with configurable sharing types (single to four-sharing) and atomic bed management to make double-booking impossible. The financial ledger separates billing, receipts and deposits. On top of that sits 'PG Saathi AI' — a multilingual voice copilot (Hindi, Roman Hindi, Gujarati, English) built with Groq Cloud, plus a super-admin cockpit with owner directory and audit logging. The repo includes 8 automated test suites.",
+      features: [
+        "Room inventory with configurable sharing types and atomic bed management",
+        "Resident management with allocation locks preventing double booking",
+        "Financial ledger: monthly billing, payment receipts, deposit segregation",
+        "PG Saathi AI — multilingual voice copilot for hands-busy owners",
+        "Super admin cockpit with security audit logging",
+        "8 automated test suites",
+      ],
+      challenges:
+        "Designing atomic allocation logic so two owners can never claim the same bed; making cloud voice APIs degrade gracefully to browser-native speech when unavailable.",
+      lessons:
+        "Real-world constraints (regional languages, low-tech users) shape architecture more than framework choices. Learning to add graceful fallbacks instead of hard dependencies.",
+      statusNote:
+        "Core property management, voice assistant and admin dashboard are implemented. WhatsApp reminders, resident self-service portal and UPI QR payments are planned, not built. No live deployment yet.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "04",
+    name: "MERN College Academic Portal",
+    tagline: "Academic management for a real campus",
+    status: "Completed",
+    type: "Full-stack Web App",
+    description:
+      "A MERN-stack portal that manages college semesters, branches, subjects, assignments and notices in one place.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
+    contribution: "Full-stack development — API layer, data models and React interface.",
+    visual: "academic",
+    repoUrl: "https://github.com/jayprajapati-dev/college-academic-portal",
+    caseStudy: {
+      introduction:
+        "A web portal that puts an entire academic structure — branches, semesters, subjects, assignments and notices — into one manageable system for students and staff.",
+      problem:
+        "Academic information at small colleges is scattered across notice boards, photocopies and WhatsApp groups. Students miss assignments; staff can't track what was issued when.",
+      objective:
+        "Model the real academic hierarchy (branch → semester → subject → assignment/notice) in a single MERN application.",
+      approach:
+        "Classic MERN architecture: Express REST API with MongoDB document models mirroring the academic hierarchy, consumed by a React frontend. This was where I consolidated everything the diploma and internship taught me.",
+      features: [
+        "Branch, semester and subject management",
+        "Assignment creation and tracking",
+        "Central notice board",
+        "REST API with structured data models",
+      ],
+      challenges:
+        "Modelling the nested academic hierarchy so it stays queryable, and keeping the REST API simple enough for a React client to consume cleanly.",
+      lessons:
+        "Data modelling is 80% of a CRUD product's quality. The internship habits — Git workflow, component structure — transferred directly here.",
+      statusNote: "Completed as a working full-stack project, publicly available on GitHub.",
+    },
+  },
+  {
+    id: "auratools",
+    index: "05",
+    name: "AuraTools",
+    tagline: "Free, privacy-first online utilities platform",
+    status: "Ongoing",
+    type: "Web Platform",
+    description:
+      "A free, privacy-first, all-in-one online utilities platform — 274+ tools across 13 categories, from PDF and image tools to developer utilities, calculators, SEO tools, AI prompt libraries and file converters. Core tools run entirely in the browser.",
+    technologies: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Browser Web APIs (Canvas, Web Crypto, Web Workers)",
+    ],
+    contribution:
+      "Product design and implementation — tools, categories, searchable directory and interface.",
+    visual: "tools",
+    accessNote:
+      "The live URL and a public repository link are not yet confirmed for this page. This case study documents the platform as described by its README, and real screenshots are still pending.",
+    caseStudy: {
+      introduction:
+        "AuraTools is a free, privacy-first, all-in-one online utilities platform. It provides 274+ tools across 13 categories — PDF tools, image tools, text & writing, developer utilities, calculators, SEO & web utilities, AI image/video prompts, article & writing prompts, website development prompts, social media tools, file converters and general utilities.",
+      problem:
+        "Everyday digital chores — converting a file, resizing an image, cleaning text, checking SEO parameters — usually mean juggling scattered websites full of ads, sign-up walls and tools that quietly upload your files to third-party servers.",
+      objective:
+        "Build one free platform where everyday utilities work instantly in the browser: no account, no uploads, no third-party paid APIs for the core tools.",
+      approach:
+        "I built AuraTools with React 19, TypeScript, Vite and Tailwind CSS, and kept core processing on the client using browser Web APIs — Canvas for image work, Web Crypto, Web Workers and FileReader for file handling. The platform is organised as a searchable tools directory with category-based browsing, and every tool has its own page with instructions, features, FAQs and related tools. It ships a responsive interface with dark and light themes.",
+      features: [
+        "274+ tools across 13 categories",
+        "Client-side browser processing — files stay on the device",
+        "No account required, no third-party paid APIs for core tools",
+        "Searchable tools directory with category-based browsing",
+        "Individual tool pages with instructions, features and FAQs",
+        "Responsive interface with dark and light themes",
+      ],
+      challenges:
+        "Keeping 274+ tools consistent — each with its own page, instructions and behaviour — while staying performant in the browser. Privacy is an architectural constraint, not a checkbox: it means rethinking tools so they never depend on server-side processing.",
+      lessons:
+        "Browser Web APIs (Canvas, Web Crypto, Web Workers) can replace paid server-side services for most utility tasks. Doing one thing well 274 times requires a disciplined, repeatable tool structure.",
+      statusNote:
+        "Ongoing. The platform provides 274+ tools across 13 categories per its README — no user numbers, traffic, revenue or awards are claimed. The live URL and public repository are not yet linked on this page; real screenshots are pending.",
+    },
+  },
+];

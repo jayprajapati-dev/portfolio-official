@@ -1,0 +1,108 @@
+import type { SkillCategory } from "@/types";
+
+export const skillCategories: SkillCategory[] = [
+  {
+    id: "programming",
+    name: "Programming",
+    short: "PRG",
+    description: "Languages I write day-to-day or have written in coursework and projects.",
+    nodes: [
+      { id: "js", name: "JavaScript", level: "Practical Experience", usedFor: "Frontend logic, APIs, tooling across most projects", project: "Internship & most projects" },
+      { id: "ts", name: "TypeScript", level: "Practical Experience", usedFor: "Typed app code in recent projects", project: "ChooseBed, Paste-Docs, AuraTools" },
+      { id: "py", name: "Python", level: "Exposure", usedFor: "Automation concepts and scripting" },
+      { id: "java", name: "Java", level: "Exposure", usedFor: "Coursework and fundamentals" },
+      { id: "html", name: "HTML", level: "Practical Experience", usedFor: "Structure of every web project" },
+      { id: "css", name: "CSS", level: "Practical Experience", usedFor: "Responsive layouts and styling" },
+    ],
+  },
+  {
+    id: "frontend",
+    name: "Frontend",
+    short: "FE",
+    description: "Where my professional internship experience lives.",
+    nodes: [
+      { id: "react", name: "React.js", level: "Practical Experience", usedFor: "Component interfaces, internship and product work", project: "Sparks To Ideas internship, AuraTools" },
+      { id: "next", name: "Next.js", level: "Practical Experience", usedFor: "App Router products and deployments", project: "ChooseBed" },
+      { id: "bs", name: "Bootstrap", level: "Exposure", usedFor: "Rapid responsive prototyping" },
+    ],
+  },
+  {
+    id: "backend",
+    name: "Backend",
+    short: "BE",
+    description: "APIs and servers I have built for real applications.",
+    nodes: [
+      { id: "node", name: "Node.js", level: "Practical Experience", usedFor: "Server-side logic and APIs", project: "College Academic Portal" },
+      { id: "exp", name: "Express.js", level: "Practical Experience", usedFor: "REST API layer in MERN apps", project: "College Academic Portal" },
+      { id: "rest", name: "REST APIs", level: "Practical Experience", usedFor: "Designing and consuming API endpoints", project: "Internship & ChooseReview" },
+    ],
+  },
+  {
+    id: "databases",
+    name: "Databases",
+    short: "DB",
+    description: "Databases I have used in shipped or working software.",
+    nodes: [
+      { id: "mongo", name: "MongoDB", level: "Practical Experience", usedFor: "Document store for MERN portal", project: "College Academic Portal" },
+      { id: "mysql", name: "MySQL", level: "Practical Experience", usedFor: "Relational data with XAMPP / phpMyAdmin" },
+      { id: "supa", name: "Supabase", level: "Exposure", usedFor: "Rapid backend with auth and Postgres" },
+      { id: "pg", name: "PostgreSQL", level: "Exposure", usedFor: "Prisma-backed schema in ChooseBed", project: "ChooseBed" },
+    ],
+  },
+  {
+    id: "ai",
+    name: "AI Development",
+    short: "AI",
+    description: "AI tools I use in a disciplined development workflow.",
+    nodes: [
+      { id: "antigravity", name: "Antigravity", level: "Practical Experience", usedFor: "AI-assisted coding and planning" },
+      { id: "cursor", name: "Cursor", level: "Practical Experience", usedFor: "AI pair-programming editor" },
+      { id: "copilot", name: "GitHub Copilot", level: "Practical Experience", usedFor: "In-editor code suggestions" },
+      { id: "zai", name: "Z.ai", level: "Practical Experience", usedFor: "Research, drafting and building" },
+      { id: "gais", name: "Google AI Studio", level: "Exposure", usedFor: "Experimenting with Gemini models" },
+      { id: "stitch", name: "Google Stitch", level: "Exposure", usedFor: "UI design exploration" },
+      { id: "replit", name: "Replit", level: "Exposure", usedFor: "Rapid prototyping in the cloud" },
+      { id: "codex", name: "Codex", level: "Exposure", usedFor: "Agent-based coding experiments" },
+    ],
+  },
+  {
+    id: "data",
+    name: "Data Analytics",
+    short: "DA",
+    description: "My current learning direction — basic introductory understanding, honestly labelled.",
+    nodes: [
+      { id: "excel", name: "Excel", level: "Basic Understanding", usedFor: "Getting started — spreadsheets, formulas, foundational analysis" },
+      { id: "sql", name: "SQL", level: "Basic Understanding", usedFor: "Introductory querying — SELECT, filtering, joining concepts" },
+      { id: "python-da", name: "Python (for data)", level: "Basic Understanding", usedFor: "Introductory understanding of Python for analysis" },
+      { id: "pbi", name: "Power BI", level: "Basic Understanding", usedFor: "Getting started with dashboard concepts" },
+      { id: "pandas", name: "Pandas & NumPy", level: "Want to Learn", usedFor: "Next step — Pythonic data analysis" },
+      { id: "eda", name: "EDA & Statistics", level: "Want to Learn", usedFor: "Next step — exploratory analysis methods" },
+      { id: "tableau", name: "Tableau", level: "Want to Learn", usedFor: "Alternative BI tool, after Power BI foundations" },
+    ],
+  },
+  {
+    id: "tools",
+    name: "Developer Tools",
+    short: "TOOL",
+    description: "The everyday toolkit behind my workflow.",
+    nodes: [
+      { id: "vscode", name: "VS Code", level: "Practical Experience", usedFor: "Primary editor for all projects" },
+      { id: "git", name: "Git", level: "Practical Experience", usedFor: "Version control in team and personal work", project: "Internship & all projects" },
+      { id: "gh", name: "GitHub", level: "Practical Experience", usedFor: "Repositories, collaboration and portfolio" },
+      { id: "xampp", name: "XAMPP", level: "Exposure", usedFor: "Local PHP/MySQL environments" },
+      { id: "pma", name: "phpMyAdmin", level: "Exposure", usedFor: "Database administration for MySQL work" },
+    ],
+  },
+  {
+    id: "cloud",
+    name: "Cloud",
+    short: "CLD",
+    description: "Infrastructure concepts I am actively exploring.",
+    nodes: [
+      { id: "vercel", name: "Vercel", level: "Practical Experience", usedFor: "Deploying Next.js apps", project: "Paste-Docs & experiments" },
+      { id: "aws", name: "AWS", level: "Want to Learn", usedFor: "Cloud compute, storage, services" },
+      { id: "linux", name: "Linux", level: "Want to Learn", usedFor: "Server environments and shell" },
+      { id: "docker", name: "Docker", level: "Want to Learn", usedFor: "Containerised deployments" },
+    ],
+  },
+];

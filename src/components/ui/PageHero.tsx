@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Reveal from "@/components/ui/Reveal";
 
 interface PageHeroProps {
@@ -5,13 +6,14 @@ interface PageHeroProps {
   number: string;
   title: string;
   lead: string;
+  media?: ReactNode;
 }
 
 /** Consistent editorial page header for sub-pages. */
-export default function PageHero({ label, number, title, lead }: PageHeroProps) {
+export default function PageHero({ label, number, title, lead, media }: PageHeroProps) {
   return (
     <header className="relative overflow-hidden border-b rule tech-grid pt-32 pb-14 md:pt-40 md:pb-20">
-      <div className="shell">
+      <div className={media ? "shell grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,0.35fr)] md:items-center lg:gap-16" : "shell"}>
         <Reveal>
           <div className="flex items-center gap-4">
             <span className="sec-label">
@@ -27,6 +29,7 @@ export default function PageHero({ label, number, title, lead }: PageHeroProps) 
             {lead}
           </p>
         </Reveal>
+        {media && <div className="md:w-full md:max-w-[17rem] md:justify-self-end">{media}</div>}
       </div>
     </header>
   );

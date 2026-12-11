@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
+import ProfilePortrait from "@/components/ui/ProfilePortrait";
 import Reveal from "@/components/ui/Reveal";
 import { profile, education, internship, identityInterests, analyticsRoadmap, cloudRoadmap } from "@/data/profile";
 
@@ -19,6 +20,7 @@ export default function AboutPage() {
         label="About"
         title="The person behind the code."
         lead="An IT engineering student in Gujarat who spent the last few years shipping real software — and is now pointing the same energy at data."
+        media={<ProfilePortrait variant="about" />}
       />
 
       {/* Introduction */}

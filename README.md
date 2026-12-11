@@ -1,4 +1,4 @@
-# Jay Prajapati — Portfolio
+# Jay Prajapati — [Portfolio](https://jayprajapati-dev.netlify.app)
 
 Source code for my personal portfolio website, showcasing my background in web development, projects, and transition into **Data Analytics** and **Cloud Engineering**.
 

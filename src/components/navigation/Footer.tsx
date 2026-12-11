@@ -120,7 +120,7 @@ export default function Footer() {
           <span style={{ color: "var(--t-faint)" }}>
             © {year} {pageNav.footerName}
           </span>
-          <span style={{ color: "var(--t-faint)" }}>Kadi · Gujarat · India</span>
+          <span style={{ color: "var(--t-faint)" }}>Gujarat · India</span>
         </div>
       </div>
     </footer>

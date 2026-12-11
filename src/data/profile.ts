@@ -5,7 +5,7 @@ export const profile: Profile = {
   shortName: "JP",
   role: "Technology Enthusiast · Aspiring Data Analyst · IT Student",
   supportingMessage: "Building with technology, exploring data and creating intelligent digital solutions.",
-  location: "Kadi, Gujarat, India",
+  location: "Gujarat, India",
   // Real contact email
   email: "prajapatijay17112007@gmail.com",
   github: "https://github.com/jayprajapati-dev",

@@ -18,8 +18,8 @@ export default function ProfilePortrait({ variant }: { variant: "hero" | "about"
             priority={isHero}
             placeholder="blur"
             className={isHero
-              ? "aspect-square w-[60px] origin-top -translate-x-[2.5%] scale-[1.06] object-cover object-top sm:w-[72px] lg:w-full"
-              : "h-auto w-full origin-top -translate-x-[2.5%] scale-[1.06]"}
+              ? "aspect-square w-[60px] origin-top translate-x-[3%] scale-[1.06] object-cover object-top sm:w-[72px] lg:aspect-[4/5] lg:w-full"
+              : "h-auto w-full origin-top translate-x-[3%] scale-[1.06]"}
           />
         </div>
       </div>

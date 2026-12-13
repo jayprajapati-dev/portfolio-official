@@ -117,90 +117,8 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "choosebed",
-    index: "03",
-    name: "ChooseBed",
-    tagline: "PG & hostel property management platform",
-    status: "Ongoing",
-    type: "Full-stack Platform",
-    description:
-      "A full-stack PG management platform with room/bed inventory, resident tracking, rent and deposit ledgers — plus a multilingual voice AI copilot for owners.",
-    technologies: [
-      "Next.js 15 (App Router)",
-      "React 19 + TypeScript",
-      "Tailwind CSS",
-      "PostgreSQL + Prisma",
-      "NextAuth.js",
-      "Groq Cloud LLM",
-    ],
-    contribution: "Full product build — schema design, features, voice assistant and admin cockpit.",
-    visual: "property",
-    screenshots: [
-      {
-        src: "/screenshots/choosebed/01-landing.png",
-        alt: "ChooseBed landing page — “Manage Your PG the Easy Way — with Voice AI” hero with the PG Saathi AI voice copilot demo card",
-        caption: "Landing page — voice AI hero with the PG Saathi interactive copilot card and language chips.",
-        width: 1910,
-        height: 902,
-      },
-      {
-        src: "/screenshots/choosebed/02-dashboard.png",
-        alt: "ChooseBed owner dashboard — property metrics cards, rent and collections overview and the PG setup roadmap",
-        caption: "Owner dashboard — occupancy metrics, rent & collections overview and the setup roadmap.",
-        width: 1910,
-        height: 1471,
-      },
-      {
-        src: "/screenshots/choosebed/03-rooms.png",
-        alt: "ChooseBed Rooms & Beds view — total, available and occupied bed statistics with a room card and bed inventory",
-        caption: "Rooms & Beds — bed inventory stats, room card with sharing type and per-bed rent.",
-        width: 1910,
-        height: 902,
-      },
-      {
-        src: "/screenshots/choosebed/04-resident.png",
-        alt: "ChooseBed resident management table — resident with room and bed, check-in date, monthly rent, deposit and active status",
-        caption: "Resident management — allocation details, rent, deposit and status with search and filters.",
-        width: 1910,
-        height: 902,
-      },
-      {
-        src: "/screenshots/choosebed/05-rent.png",
-        alt: "ChooseBed Rent & Dues ledger — billing statistics cards, bill status filter tabs and Generate Monthly Rent action",
-        caption: "Rent & Dues ledger — billing totals, status filters and monthly rent generation.",
-        width: 1910,
-        height: 1005,
-      },
-    ],
-    repoUrl: "https://github.com/jayprajapati-dev/choosebed-web",
-    caseStudy: {
-      introduction:
-        "ChooseBed digitises the operational mess of Indian PG (paying guest) and hostel operations: paper registers, fragmented WhatsApp chats and disconnected spreadsheets become one managed system.",
-      problem:
-        "PG owners track rooms, beds, rent, deposits and dues manually. Double bookings happen, rent collection is chaotic, and no single view of occupancy or finances exists.",
-      objective:
-        "Build a practical property management platform that a non-technical PG owner could actually use — with room/bed inventory, resident records and a clean financial ledger.",
-      approach:
-        "I modelled rooms with configurable sharing types (single to four-sharing) and atomic bed management to make double-booking impossible. The financial ledger separates billing, receipts and deposits. On top of that sits 'PG Saathi AI' — a multilingual voice copilot (Hindi, Roman Hindi, Gujarati, English) built with Groq Cloud, plus a super-admin cockpit with owner directory and audit logging. The repo includes 8 automated test suites.",
-      features: [
-        "Room inventory with configurable sharing types and atomic bed management",
-        "Resident management with allocation locks preventing double booking",
-        "Financial ledger: monthly billing, payment receipts, deposit segregation",
-        "PG Saathi AI — multilingual voice copilot for hands-busy owners",
-        "Super admin cockpit with security audit logging",
-        "8 automated test suites",
-      ],
-      challenges:
-        "Designing atomic allocation logic so two owners can never claim the same bed; making cloud voice APIs degrade gracefully to browser-native speech when unavailable.",
-      lessons:
-        "Real-world constraints (regional languages, low-tech users) shape architecture more than framework choices. Learning to add graceful fallbacks instead of hard dependencies.",
-      statusNote:
-        "Core property management, voice assistant and admin dashboard are implemented. WhatsApp reminders, resident self-service portal and UPI QR payments are planned, not built. No live deployment yet.",
-    },
-  },
-  {
     id: "college-portal",
-    index: "04",
+    index: "03",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",
@@ -235,7 +153,7 @@ export const projects: Project[] = [
   },
   {
     id: "auratools",
-    index: "05",
+    index: "04",
     name: "AuraTools",
     tagline: "Free, privacy-first online utilities platform",
     status: "Ongoing",
@@ -325,7 +243,7 @@ export const projects: Project[] = [
   },
   {
     id: "metacleanr",
-    index: "06",
+    index: "05",
     name: "Free Metadata Remover",
     tagline: "MetaCleanr — 100% client-side photo & video metadata remover",
     status: "Completed",

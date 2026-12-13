@@ -21,7 +21,7 @@ export default function FeaturedProjects() {
         <SectionHeading number="02" title="Selected work" kicker="Featured" />
         <Reveal>
           <p className="mb-14 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            Three of six builds — each with an honest status label and its own case study.
+            Three of five builds — each with an honest status label and its own case study.
           </p>
         </Reveal>
 

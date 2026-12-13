@@ -6,15 +6,6 @@ import Footer from "@/components/navigation/Footer";
 import ScrollProgress from "@/components/navigation/ScrollProgress";
 import BackToTop from "@/components/navigation/BackToTop";
 import Cursor from "@/components/ui/Cursor";
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Jay Prajapati — Portfolio",
-  description: "Personal portfolio showcasing my journey as an IT student, web developer, and aspiring Data Analyst. Built with modern UI/UX, featuring my latest projects and AI-assisted workflows.",
-  verification: {
-    google: "zVSkTVXZW1_MftJLxTkrSbH6aeCbNZE79QHVI66GXhE",
-  },
-};
 
 const display = Space_Grotesk({
   subsets: ["latin"],

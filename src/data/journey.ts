@@ -16,11 +16,11 @@ export const timeline: TimelineEntry[] = [
   {
     id: "building",
     index: "02",
-    year: "2024 – 2026",
+    year: "2024 – Present",
     title: "Building Software Products",
     place: "Independent / side projects",
     description:
-      "Shipped Paste-Docs, built ChooseBed's property platform and the AuraTools utilities platform, and developed the college academic portal — increasingly with AI-assisted workflows.",
+      "Shipped Paste-Docs, Free Metadata Remover (MetaCleanr), AuraTools' utilities platform, ChooseReview.com, and the college academic portal — continuing to build new product ideas with AI-assisted workflows.",
     tags: ["MERN", "Next.js", "AI-assisted"],
     kind: "building",
   },

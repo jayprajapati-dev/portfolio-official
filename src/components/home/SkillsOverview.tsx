@@ -57,7 +57,7 @@ export default function SkillsOverview() {
                     </span>
                   )}
                 </div>
-                <span className="mt-4 inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] opacity-0 transition-opacity group-hover:opacity-100" style={{ color: "#C8F36A" }}>
+                <span className="mt-4 inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.16em] opacity-0 transition-opacity group-hover:opacity-100" style={{ color: "var(--lime-ink)" }}>
                   Explore <ArrowUpRight size={11} />
                 </span>
               </Link>
@@ -69,9 +69,9 @@ export default function SkillsOverview() {
             <Link
               href="/skills"
               className="group flex h-full flex-col justify-between border p-5 transition-all duration-300 hover:-translate-y-1"
-              style={{ borderColor: "#C8F36A", borderRadius: "var(--r-md)", background: "color-mix(in srgb, #C8F36A 6%, transparent)" }}
+              style={{ borderColor: "var(--lime-ink)", borderRadius: "var(--r-md)", background: "color-mix(in srgb, #C8F36A 6%, transparent)" }}
             >
-              <span className="font-mono text-[10px] tracking-[0.2em]" style={{ color: "#C8F36A" }}>
+              <span className="font-mono text-[10px] tracking-[0.2em]" style={{ color: "var(--lime-ink)" }}>
                 FULL MAP
               </span>
               <span className="mt-6 font-display text-lg font-semibold leading-snug tracking-tight">
@@ -79,7 +79,7 @@ export default function SkillsOverview() {
                 <br />
                 what I used it for, and where.
               </span>
-              <ArrowUpRight size={20} className="mt-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: "#C8F36A" }} />
+              <ArrowUpRight size={20} className="mt-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" style={{ color: "var(--lime-ink)" }} />
             </Link>
           </Reveal>
         </div>

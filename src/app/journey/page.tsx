@@ -36,9 +36,9 @@ export default function JourneyPage() {
 
           <div className="grid gap-8 lg:grid-cols-2">
             <Reveal>
-              <div className="h-full border p-6 md:p-8" style={{ borderColor: "#C8F36A", borderRadius: "var(--r-lg)" }}>
+              <div className="h-full border p-6 md:p-8" style={{ borderColor: "var(--lime-ink)", borderRadius: "var(--r-lg)" }}>
                 <div className="flex items-center justify-between">
-                  <div className="sec-label" style={{ color: "#C8F36A" }}>Primary direction</div>
+                  <div className="sec-label" style={{ color: "var(--lime-ink)" }}>Primary direction</div>
                   <span className="chip">In progress</span>
                 </div>
                 <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">Data Analytics</h3>

@@ -93,8 +93,8 @@ export default function AboutPage() {
                   ))}
                 </div>
 
-                <div className="border p-6" style={{ borderColor: "#C8F36A", borderRadius: "var(--r-lg)" }}>
-                  <div className="sec-label mb-4" style={{ color: "#C8F36A" }}>Internship — professional experience</div>
+                <div className="border p-6" style={{ borderColor: "var(--lime-ink)", borderRadius: "var(--r-lg)" }}>
+                  <div className="sec-label mb-4" style={{ color: "var(--lime-ink)" }}>Internship — professional experience</div>
                   <div className="flex items-baseline justify-between">
                     <h3 className="font-display text-lg font-semibold">{internship.role}</h3>
                     <span className="font-mono text-[11px]" style={{ color: "var(--t-faint)" }}>{internship.period}</span>
@@ -152,7 +152,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <div>
-                <span className="font-mono text-[10px] tracking-[0.2em]" style={{ color: "#C8F36A" }}>ENTREPRENEURSHIP</span>
+                <span className="font-mono text-[10px] tracking-[0.2em]" style={{ color: "var(--lime-ink)" }}>ENTREPRENEURSHIP</span>
                 <h3 className="mt-3 font-display text-xl font-semibold tracking-tight">Products, not just code</h3>
                 <p className="mt-4 text-[14px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
                   I&apos;m drawn to SaaS, AI automation and affordable technology products — tools a

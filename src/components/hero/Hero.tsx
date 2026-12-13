@@ -154,7 +154,7 @@ export default function Hero() {
               style={{ color: "var(--t-muted)" }}
             >
               About me
-              <ArrowUpRight size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" style={{ color: "#C8F36A" }} />
+              <ArrowUpRight size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" style={{ color: "var(--lime-ink)" }} />
             </Link>
             <span className="hidden h-px w-24 sm:block" style={{ background: "var(--line)" }} />
           </motion.div>

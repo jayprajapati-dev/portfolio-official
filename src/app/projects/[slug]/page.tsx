@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 const STATUS_COLOR: Record<string, string> = {
-  Ongoing: "#C8F36A",
+  Ongoing: "var(--lime-ink)",
   Completed: "#536DFF",
   Experiment: "#FF765E",
   Concept: "var(--t-faint)",
@@ -216,7 +216,7 @@ export default async function ProjectCaseStudyPage({ params }: Params) {
               <span className="sec-label block">Next project</span>
               <span className="mt-1 block font-display text-xl font-semibold tracking-tight">{next.name}</span>
             </span>
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" style={{ color: "#C8F36A" }} />
+            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" style={{ color: "var(--lime-ink)" }} />
           </Link>
         </div>
       </nav>

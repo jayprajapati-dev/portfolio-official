@@ -10,7 +10,7 @@ import Reveal from "@/components/ui/Reveal";
 import ProjectVisual from "@/components/projects/ProjectVisual";
 
 const STATUS_COLOR: Record<string, string> = {
-  Ongoing: "#C8F36A",
+  Ongoing: "var(--lime-ink)",
   Completed: "#536DFF",
   Experiment: "#FF765E",
   Concept: "var(--t-faint)",

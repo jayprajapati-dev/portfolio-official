@@ -66,7 +66,7 @@ export default function Contact() {
             Have something
             <br />
             interesting
-            <span style={{ color: "#C8F36A" }}> to build?</span>
+            <span style={{ color: "var(--lime-ink)" }}> to build?</span>
           </h2>
         </Reveal>
 
@@ -95,7 +95,7 @@ export default function Contact() {
                     exit={reduced ? undefined : { opacity: 0, y: -4 }}
                     className="inline-flex items-center gap-2"
                   >
-                    <Check size={14} style={{ color: "#C8F36A" }} /> Copied
+                    <Check size={14} style={{ color: "var(--lime-ink)" }} /> Copied
                   </motion.span>
                 ) : (
                   <motion.span
@@ -152,7 +152,7 @@ export default function Contact() {
               {profile.supportingMessage}
             </p>
             <span className="font-display text-2xl font-semibold tracking-tightest">
-              — Jay<ArrowUpRight size={18} className="ml-1 inline" style={{ color: "#C8F36A" }} />
+              — Jay<ArrowUpRight size={18} className="ml-1 inline" style={{ color: "var(--lime-ink)" }} />
             </span>
           </div>
         </Reveal>

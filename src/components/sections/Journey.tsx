@@ -9,8 +9,8 @@ import { profile } from "@/data/profile";
 const KIND_COLOR: Record<string, string> = {
   education: "#536DFF",
   internship: "#FF765E",
-  building: "#C8F36A",
-  direction: "#C8F36A",
+  building: "var(--lime-ink)",
+  direction: "var(--lime-ink)",
 };
 
 export default function Journey() {
@@ -90,9 +90,9 @@ export default function Journey() {
           {/* terminal node */}
           <Reveal>
             <div className="mt-16 pl-10 md:pl-0 md:text-center">
-              <div className="inline-block border px-6 py-4" style={{ borderColor: "#C8F36A", borderRadius: "var(--r-md)" }}>
+              <div className="inline-block border px-6 py-4" style={{ borderColor: "var(--lime-ink)", borderRadius: "var(--r-md)" }}>
                 <span className="font-mono text-[11px] uppercase tracking-[0.22em]" style={{ color: "var(--t-muted)" }}>
-                  Next chapter → <span style={{ color: "#C8F36A" }}>Data Analytics</span> · {profile.location}
+                  Next chapter → <span style={{ color: "var(--lime-ink)" }}>Data Analytics</span> · {profile.location}
                 </span>
               </div>
             </div>

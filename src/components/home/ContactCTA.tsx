@@ -28,7 +28,7 @@ export default function ContactCTA() {
           </div>
           <h2 className="mx-auto max-w-2xl font-display text-4xl font-bold leading-[1.05] tracking-tightest sm:text-5xl text-balance">
             Have something interesting
-            <span style={{ color: "#C8F36A" }}> to build?</span>
+            <span style={{ color: "var(--lime-ink)" }}> to build?</span>
           </h2>
           <p className="mx-auto mt-5 max-w-md text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
             An internship, a junior analytics role, a collaboration or just a good idea —

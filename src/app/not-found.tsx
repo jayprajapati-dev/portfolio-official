@@ -8,7 +8,7 @@ export default function NotFound() {
         <b>[404]</b> Route not found
       </span>
       <h1 className="mt-5 font-display text-6xl font-bold tracking-tightest sm:text-7xl">
-        Off the map<span style={{ color: "#C8F36A" }}>.</span>
+        Off the map<span style={{ color: "var(--lime-ink)" }}>.</span>
       </h1>
       <p className="mt-4 max-w-sm text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
         This route doesn&apos;t exist — but everything worth seeing is one click away.

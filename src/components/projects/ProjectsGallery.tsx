@@ -9,7 +9,7 @@ import Reveal from "@/components/ui/Reveal";
 const FILTERS: Array<ProjectStatus | "All"> = ["All", "Ongoing", "Completed"];
 
 const STATUS_COLOR: Record<string, string> = {
-  Ongoing: "#C8F36A",
+  Ongoing: "var(--lime-ink)",
   Completed: "#536DFF",
 };
 

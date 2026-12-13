@@ -6,6 +6,15 @@ import Footer from "@/components/navigation/Footer";
 import ScrollProgress from "@/components/navigation/ScrollProgress";
 import BackToTop from "@/components/navigation/BackToTop";
 import Cursor from "@/components/ui/Cursor";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Jay Prajapati — Portfolio",
+  description: "Personal portfolio showcasing my journey as an IT student, web developer, and aspiring Data Analyst. Built with modern UI/UX, featuring my latest projects and AI-assisted workflows.",
+  verification: {
+    google: "zVSkTVXZW1_MftJLxTkrSbH6aeCbNZE79QHVI66GXhE",
+  },
+};
 
 const display = Space_Grotesk({
   subsets: ["latin"],
@@ -70,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="google-site-verification" content="zVSkTVXZW1_MftJLxTkrSbH6aeCbNZE79QHVI66GXhE" />
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
       </head>
       <body className={`${display.variable} ${body.variable} ${mono.variable} font-body antialiased`}>

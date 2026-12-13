@@ -117,43 +117,8 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
-    index: "03",
-    name: "MERN College Academic Portal",
-    tagline: "Academic management for a real campus",
-    status: "Completed",
-    type: "Full-stack Web App",
-    description:
-      "A MERN-stack portal that manages college semesters, branches, subjects, assignments and notices in one place.",
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
-    contribution: "Full-stack development — API layer, data models and React interface.",
-    visual: "academic",
-    repoUrl: "https://github.com/jayprajapati-dev/college-academic-portal",
-    caseStudy: {
-      introduction:
-        "A web portal that puts an entire academic structure — branches, semesters, subjects, assignments and notices — into one manageable system for students and staff.",
-      problem:
-        "Academic information at small colleges is scattered across notice boards, photocopies and WhatsApp groups. Students miss assignments; staff can't track what was issued when.",
-      objective:
-        "Model the real academic hierarchy (branch → semester → subject → assignment/notice) in a single MERN application.",
-      approach:
-        "Classic MERN architecture: Express REST API with MongoDB document models mirroring the academic hierarchy, consumed by a React frontend. This was where I consolidated everything the diploma and internship taught me.",
-      features: [
-        "Branch, semester and subject management",
-        "Assignment creation and tracking",
-        "Central notice board",
-        "REST API with structured data models",
-      ],
-      challenges:
-        "Modelling the nested academic hierarchy so it stays queryable, and keeping the REST API simple enough for a React client to consume cleanly.",
-      lessons:
-        "Data modelling is 80% of a CRUD product's quality. The internship habits — Git workflow, component structure — transferred directly here.",
-      statusNote: "Completed as a working full-stack project, publicly available on GitHub.",
-    },
-  },
-  {
     id: "auratools",
-    index: "04",
+    index: "03",
     name: "AuraTools",
     tagline: "Free, privacy-first online utilities platform",
     status: "Ongoing",
@@ -243,7 +208,7 @@ export const projects: Project[] = [
   },
   {
     id: "metacleanr",
-    index: "05",
+    index: "04",
     name: "Free Metadata Remover",
     tagline: "MetaCleanr — 100% client-side photo & video metadata remover",
     status: "Completed",
@@ -329,6 +294,41 @@ export const projects: Project[] = [
       lessons:
         "Container-level byte manipulation in browser APIs gives users true privacy and lossless speed that screenshot workarounds or server-side tools cannot match.",
       statusNote: "Completed — live at metacleanr-client-side.vercel.app and available on GitHub.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "05",
+    name: "MERN College Academic Portal",
+    tagline: "Academic management for a real campus",
+    status: "Completed",
+    type: "Full-stack Web App",
+    description:
+      "A MERN-stack portal that manages college semesters, branches, subjects, assignments and notices in one place.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
+    contribution: "Full-stack development — API layer, data models and React interface.",
+    visual: "academic",
+    repoUrl: "https://github.com/jayprajapati-dev/college-academic-portal",
+    caseStudy: {
+      introduction:
+        "A web portal that puts an entire academic structure — branches, semesters, subjects, assignments and notices — into one manageable system for students and staff.",
+      problem:
+        "Academic information at small colleges is scattered across notice boards, photocopies and WhatsApp groups. Students miss assignments; staff can't track what was issued when.",
+      objective:
+        "Model the real academic hierarchy (branch → semester → subject → assignment/notice) in a single MERN application.",
+      approach:
+        "Classic MERN architecture: Express REST API with MongoDB document models mirroring the academic hierarchy, consumed by a React frontend. This was where I consolidated everything the diploma and internship taught me.",
+      features: [
+        "Branch, semester and subject management",
+        "Assignment creation and tracking",
+        "Central notice board",
+        "REST API with structured data models",
+      ],
+      challenges:
+        "Modelling the nested academic hierarchy so it stays queryable, and keeping the REST API simple enough for a React client to consume cleanly.",
+      lessons:
+        "Data modelling is 80% of a CRUD product's quality. The internship habits — Git workflow, component structure — transferred directly here.",
+      statusNote: "Completed as a working full-stack project, publicly available on GitHub.",
     },
   },
 ];

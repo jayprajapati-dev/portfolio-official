@@ -252,8 +252,52 @@ export const projects: Project[] = [
     contribution:
       "Product design and implementation — tools, categories, searchable directory and interface.",
     visual: "tools",
+    screenshots: [
+      {
+        src: "/screenshots/aura-tools/1.png",
+        alt: "AuraTools landing page — “Every Online Tool You Need, Built for Speed & Privacy” hero with tool search bar and Top Picks",
+        caption: "Landing page — “Every Online Tool You Need, Built for Speed & Privacy” hero with live search and Top Picks.",
+        width: 1921,
+        height: 898,
+      },
+      {
+        src: "/screenshots/aura-tools/2.png",
+        alt: "AuraTools Tools Directory — category filter pills and utility cards including Word Counter, JSON Formatter and Password Generator",
+        caption: "Tools Directory — category filter pills and quick-launch cards for popular client-side utilities.",
+        width: 1921,
+        height: 898,
+      },
+      {
+        src: "/screenshots/aura-tools/3.png",
+        alt: "AuraTools Browse by Category section — 13 tool suites and 100% In-Browser Privacy, Instant Execution and Dual Currency Engine cards",
+        caption: "Browse by Category — 13 specialized tool suites with in-browser WebAssembly privacy and dual currency support.",
+        width: 1921,
+        height: 898,
+      },
+      {
+        src: "/screenshots/aura-tools/4.png",
+        alt: "AuraTools footer — Popular Tools, Categories, Explore & Legal links and 100% Client-Side Privacy badge",
+        caption: "Footer navigation — Popular Tools, Categories, Explore & Legal directory with 100% Client-Side Privacy badge.",
+        width: 1921,
+        height: 898,
+      },
+      {
+        src: "/screenshots/aura-tools/5.png",
+        alt: "AuraTools individual tool page — Add PDF Watermark dropzone, usage instructions, key features, FAQs and Related Tools",
+        caption: "Individual tool page — Add PDF Watermark with drag-and-drop zone, step-by-step guide, FAQs and related tools.",
+        width: 1921,
+        height: 3249,
+      },
+      {
+        src: "/screenshots/aura-tools/6.png",
+        alt: "AuraTools All Tools directory — search bar, Category Grouped vs Flat Grid (274) toggle and grouped utility cards",
+        caption: "All Tools directory — searchable 274-tool catalog with Category Grouped and Flat Grid views.",
+        width: 1921,
+        height: 898,
+      },
+    ],
     accessNote:
-      "The live URL and a public repository link are not yet confirmed for this page. This case study documents the platform as described by its README, and real screenshots are still pending.",
+      "The live URL and a public repository link are not yet confirmed for this page. This case study documents the platform alongside its interface screenshots.",
     caseStudy: {
       introduction:
         "AuraTools is a free, privacy-first, all-in-one online utilities platform. It provides 274+ tools across 13 categories — PDF tools, image tools, text & writing, developer utilities, calculators, SEO & web utilities, AI image/video prompts, article & writing prompts, website development prompts, social media tools, file converters and general utilities.",
@@ -276,7 +320,97 @@ export const projects: Project[] = [
       lessons:
         "Browser Web APIs (Canvas, Web Crypto, Web Workers) can replace paid server-side services for most utility tasks. Doing one thing well 274 times requires a disciplined, repeatable tool structure.",
       statusNote:
-        "Ongoing. The platform provides 274+ tools across 13 categories per its README — no user numbers, traffic, revenue or awards are claimed. The live URL and public repository are not yet linked on this page; real screenshots are pending.",
+        "Ongoing. The platform provides 274+ tools across 13 categories per its README — no user numbers, traffic, revenue or awards are claimed. The live URL and public repository are not yet linked on this page.",
+    },
+  },
+  {
+    id: "metacleanr",
+    index: "06",
+    name: "Free Metadata Remover",
+    tagline: "MetaCleanr — 100% client-side photo & video metadata remover",
+    status: "Completed",
+    type: "Privacy Tool",
+    description:
+      "Remove AI metadata, hidden location data, and camera info from your photos and videos before posting. 100% free, private, and runs entirely in your browser.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Container-level Byte Stripping",
+      "Browser File APIs",
+    ],
+    contribution:
+      "Complete product design and client-side implementation — metadata stripping studio, batch ZIP export, guides and FAQ.",
+    visual: "privacy",
+    screenshots: [
+      {
+        src: "/screenshots/metacleanr-client-side/1.png",
+        alt: "MetaCleanr Free Metadata Remover hero — drag-and-drop studio supporting up to 20 images or videos locally in the browser",
+        caption: "Studio hero — drag-and-drop upload for up to 20 images or videos (PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4, MOV) with 100% local processing.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/metacleanr-client-side/2.png",
+        alt: "MetaCleanr Why Use This Tool section — cards for Remove AI Labels, Protect Your Privacy and Zero Quality Loss",
+        caption: "Why Use This Tool — Remove AI Labels, Protect Your Privacy (GPS & camera EXIF), and Zero Quality Loss.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/metacleanr-client-side/3.png",
+        alt: "MetaCleanr How It Works section — 3-step workflow: Upload up to 20 files, Clean locally in browser, Download individually or as ZIP",
+        caption: "How It Works — 3-step local workflow with batch cleaning and individual or ZIP download.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/metacleanr-client-side/4.png",
+        alt: "MetaCleanr Screenshot vs Our Tool comparison — 100% Original Quality, Instant container-level byte stripping and Batch Support",
+        caption: "Screenshot vs Our Tool — container-level byte stripping preserves 100% original quality without re-encoding pixels.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/metacleanr-client-side/5.png",
+        alt: "MetaCleanr Why Platforms Label AI Content guide — explaining C2PA Content Credentials and IPTC digital source tags",
+        caption: "Platform provenance guide — explains C2PA Content Credentials and IPTC tags read by social platforms.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/metacleanr-client-side/6.png",
+        alt: "MetaCleanr Frequently Asked Questions — accordion covering batch limits, quality preservation, video support and privacy",
+        caption: "Frequently Asked Questions — answers on batch limits (20 files, 50 MB each), video support, and quality preservation.",
+        width: 1921,
+        height: 852,
+      },
+    ],
+    repoUrl: "https://github.com/jayprajapati-dev/metacleanr-client-side",
+    liveUrl: "https://metacleanr-client-side.vercel.app/",
+    liveLabel: "Live Demo",
+    caseStudy: {
+      introduction:
+        "Free Metadata Remover (MetaCleanr) is a 100% client-side privacy tool that strips hidden EXIF, GPS location, camera info, and AI provenance metadata (such as C2PA Content Credentials and IPTC tags) from photos and videos directly in the browser.",
+      problem:
+        "Photos and videos carry invisible metadata — GPS coordinates, device models, edit history, and AI provenance tags — that social platforms scan or expose. Taking a screenshot to strip metadata degrades resolution and re-compresses pixels, while server-based cleaners require uploading private media.",
+      objective:
+        "Deliver a fast, zero-upload metadata cleaner that removes container-level metadata in the browser with zero quality loss, supporting both images and videos in batches.",
+      approach:
+        "Built around container-level byte stripping in the browser so pixels are never re-encoded and files never leave the user's device. Supports batch processing up to 20 files (max 50 MB each) across PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4 and MOV, with individual or ZIP export.",
+      features: [
+        "100% client-side processing — files never leave the user's device",
+        "Container-level byte stripping with zero pixel re-encoding or quality loss",
+        "Removes EXIF, GPS location, camera details, and AI edit-history/C2PA tags",
+        "Batch support for up to 20 images or videos (up to 50 MB each) with ZIP export",
+        "Supports PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4, and MOV",
+        "Includes educational guides on C2PA/IPTC provenance and FAQ",
+      ],
+      challenges:
+        "Stripping metadata cleanly across diverse image and video container formats in the browser without re-encoding media streams or degrading visual quality.",
+      lessons:
+        "Container-level byte manipulation in browser APIs gives users true privacy and lossless speed that screenshot workarounds or server-side tools cannot match.",
+      statusNote: "Completed — live at metacleanr-client-side.vercel.app and available on GitHub.",
     },
   },
 ];

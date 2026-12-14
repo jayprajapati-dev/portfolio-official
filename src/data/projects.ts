@@ -6,7 +6,7 @@ export const projects: Project[] = [
     index: "01",
     name: "ChooseReview.com",
     tagline: "AI-powered review generation SaaS",
-    status: "Ongoing",
+    status: "Completed",
     type: "SaaS Product",
     description:
       "An AI-powered review generation platform using QR workflows and Google Business Profile integration, with an admin panel for prompt management.",
@@ -53,7 +53,7 @@ export const projects: Project[] = [
       lessons:
         "Prompt quality is a product feature, not a technical detail. Building a SaaS from zero teaches product scoping: every added feature must survive the 'will this ship?' test.",
       statusNote:
-        "Ongoing since June 2026. The website choosereview.com is live, but public login/registration is intentionally disabled (Google policy considerations) — not a publicly usable SaaS product yet, and no user metrics are claimed.",
+        "Completed — the website choosereview.com is live, though public login/registration is intentionally disabled due to strict Google policy considerations. No user metrics are claimed.",
     },
   },
   {
@@ -121,7 +121,7 @@ export const projects: Project[] = [
     index: "03",
     name: "AuraTools",
     tagline: "Free, privacy-first online utilities platform",
-    status: "Ongoing",
+    status: "Completed",
     type: "Web Platform",
     description:
       "A free, privacy-first, all-in-one online utilities platform — 274+ tools across 13 categories, from PDF and image tools to developer utilities, calculators, SEO tools, AI prompt libraries and file converters. Core tools run entirely in the browser.",
@@ -180,7 +180,7 @@ export const projects: Project[] = [
       },
     ],
     accessNote:
-      "The live URL and a public repository link are not yet confirmed for this page. This case study documents the platform alongside its interface screenshots.",
+      "Completed — not publicly hosted yet due to domain/hosting cost and other considerations. This case study documents the platform alongside its real interface screenshots.",
     caseStudy: {
       introduction:
         "AuraTools is a free, privacy-first, all-in-one online utilities platform. It provides 274+ tools across 13 categories — PDF tools, image tools, text & writing, developer utilities, calculators, SEO & web utilities, AI image/video prompts, article & writing prompts, website development prompts, social media tools, file converters and general utilities.",
@@ -203,7 +203,7 @@ export const projects: Project[] = [
       lessons:
         "Browser Web APIs (Canvas, Web Crypto, Web Workers) can replace paid server-side services for most utility tasks. Doing one thing well 274 times requires a disciplined, repeatable tool structure.",
       statusNote:
-        "Ongoing. The platform provides 274+ tools across 13 categories per its README — no user numbers, traffic, revenue or awards are claimed. The live URL and public repository are not yet linked on this page.",
+        "Completed — 274+ tools across 13 categories are built, though not publicly hosted yet due to domain cost and other considerations. No user numbers, traffic, revenue or awards are claimed.",
     },
   },
   {
@@ -367,19 +367,12 @@ export const projects: Project[] = [
     id: "offline-excel-voice-assistant",
     index: "06",
     name: "Offline Excel Voice Assistant",
-    tagline: "Multilingual offline voice query engine for local Excel files",
+    tagline: "Multilingual Offline Excel Query Engine",
     status: "Completed",
     type: "Data Analytics & Python",
     description:
-      "A 100% offline, AI-powered multilingual voice assistant in Python that lets you ask spoken questions in English, Hindi, or Gujarati and get spoken answers directly from local Excel (.xlsx) files — zero internet or cloud APIs required.",
-    technologies: [
-      "Python 3.12",
-      "pandas + openpyxl",
-      "Vosk (Offline STT)",
-      "eSpeak-NG / pyttsx3",
-      "Tkinter",
-      "PyInstaller",
-    ],
+      "A 100% offline, privacy-first desktop voice assistant that turns local Excel (.xlsx) files into a smart multilingual Q&A search engine supporting English, Hindi, and Gujarati without cloud APIs.",
+    technologies: ["Python", "Pandas", "OpenPyXL", "Vosk STT", "eSpeak-NG", "Tkinter"],
     contribution:
       "Complete desktop application — Excel column-mapping engine, multilingual Vosk STT & offline TTS pipeline, and standalone .exe packaging.",
     visual: "academic",
@@ -400,22 +393,20 @@ export const projects: Project[] = [
       },
     ],
     repoUrl: "https://github.com/jayprajapati-dev/offline-excel-voice-assistant",
+    repoLabel: "View Source / Docs",
     caseStudy: {
       introduction:
-        "Offline Excel Voice Assistant is a 100% offline, multilingual voice-driven query engine for local Excel (.xlsx) files. Users can speak questions in English, Hindi, or Gujarati, and the application searches their Excel dataset locally and speaks the matched answer back using offline TTS.",
+        "Offline Excel Voice Assistant is a 100% offline, privacy-first desktop voice assistant that turns local Excel (.xlsx) files into a smart multilingual Q&A search engine supporting English, Hindi, and Gujarati without cloud APIs.",
       problem:
         "Most voice assistants and LLM tools require an internet connection and send sensitive business or personal Excel data to cloud APIs, while rigid local tools lock users into fixed database schemas and fail on regional languages.",
       objective:
         "Build a completely offline, portable Windows desktop engine that works with any Excel file structure and supports English, Hindi, and Gujarati speech recognition and synthesis.",
       approach:
-        "Built in Python 3.12 with Tkinter for the desktop UI, pandas and openpyxl for dynamic Excel parsing, Vosk for offline speech-to-text across English, Hindi and Gujarati, pyttsx3/eSpeak-NG for offline text-to-speech, and difflib fuzzy matching with Intent_ID cross-lingual fallback. Packaged with PyInstaller into a standalone executable.",
+        "Built in Python with Tkinter for the desktop UI, Pandas and OpenPyXL for dynamic Excel parsing, Vosk STT for offline speech-to-text across English, Hindi and Gujarati, eSpeak-NG / pyttsx3 for offline text-to-speech, and difflib fuzzy matching with cross-lingual Intent_ID fallback. Packaged as a standalone Windows .exe via PyInstaller.",
       features: [
-        "100% offline speech recognition (Vosk) and text-to-speech (pyttsx3 + bundled eSpeak-NG)",
-        "Works directly on user-provided Excel (.xlsx) files with pandas & openpyxl",
-        "Dynamic Settings UI to auto-detect or manually map multiple Question & Answer columns",
-        "Cross-lingual Intent_ID fallback matching across English, Hindi, and Gujarati",
-        "Configurable fuzzy matching threshold and TTS speaking rate",
-        "Packaged with PyInstaller as a portable standalone Windows .exe",
+        "100% offline speech-to-text (Vosk) and regional text-to-speech (eSpeak-NG / pyttsx3) with zero API costs.",
+        "Dynamic Excel column mapping UI to query any custom .xlsx dataset using fuzzy string matching (difflib) and cross-lingual Intent_ID fallback.",
+        "Packaged as a portable standalone Windows executable (.exe) via PyInstaller.",
       ],
       challenges:
         "Bundling heavy offline Vosk language models and eSpeak-NG subprocess audio synthesis cleanly into a portable PyInstaller build, while supporting arbitrary Excel column layouts.",

@@ -80,6 +80,8 @@ export interface Project {
   /** Real product screenshots, shown on the card and in the case-study gallery */
   screenshots?: ProjectScreenshot[];
   repoUrl?: string;
+  /** Optional label for the repository link, e.g. "View Source / Docs" */
+  repoLabel?: string;
   liveUrl?: string;
   /** Label for the live link, e.g. "Live Demo" or "Website / Preview" */
   liveLabel?: string;

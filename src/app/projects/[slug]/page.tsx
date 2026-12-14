@@ -144,7 +144,7 @@ export default async function ProjectCaseStudyPage({ params }: Params) {
                 )}
                 {project.repoUrl && (
                   <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="btn px-4 py-2.5">
-                    <Github size={13} /> Repository
+                    <Github size={13} /> {project.repoLabel ?? "Repository"}
                     <ArrowUpRight size={12} />
                   </a>
                 )}

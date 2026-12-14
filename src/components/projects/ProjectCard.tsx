@@ -133,7 +133,7 @@ export default function ProjectCard({ project, flip }: ProjectCardProps) {
                 className="btn px-5"
                 aria-label={`${project.name} repository on GitHub`}
               >
-                <Github size={14} /> Repo
+                <Github size={14} /> {project.repoLabel ?? "Repo"}
               </a>
             )}
           </div>

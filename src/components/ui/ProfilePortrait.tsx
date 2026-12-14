@@ -11,7 +11,8 @@ export default function ProfilePortrait({ variant }: { variant: "hero" | "about"
         <div className="overflow-hidden rounded-[var(--r-md)]">
           <Image
             src={portrait}
-            alt={`Portrait of ${profile.name}`}
+            alt={`${profile.name}, Full-Stack Developer and Aspiring Data Analyst from ${profile.location}`}
+            title={`${profile.name} | Full-Stack Developer & Aspiring Data Analyst`}
             sizes={isHero
               ? "(min-width: 1024px) 294px, (min-width: 640px) 72px, 60px"
               : "(min-width: 1024px) 254px, (min-width: 768px) 23vw, 254px"}

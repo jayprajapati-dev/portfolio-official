@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Skills",
   description:
     "Jay Prajapati's technology constellation across seven honest categories: programming, frontend, backend & databases, tools, data analytics foundations, and cloud exploration.",
+  alternates: { canonical: "/skills" },
 };
 
 export default function SkillsPage() {

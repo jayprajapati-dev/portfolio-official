@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Contact",
   description:
     "Contact Jay Prajapati: internships, junior analytics roles, collaborations and ideas. Email, GitHub and LinkedIn.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {

@@ -22,10 +22,23 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${project.name} | Case Study`,
     description: `${project.tagline}. ${project.description}`,
+    alternates: { canonical: `/projects/${slug}` },
     openGraph: {
       title: `${project.name} · Jay Prajapati`,
       description: project.description,
       type: "article",
+      ...(project.screenshots?.[0]
+        ? {
+            images: [
+              {
+                url: project.screenshots[0].src,
+                width: project.screenshots[0].width,
+                height: project.screenshots[0].height,
+                alt: project.screenshots[0].alt,
+              },
+            ],
+          }
+        : {}),
     },
   };
 }

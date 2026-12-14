@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Jay Prajapati: IT engineering student from Gujarat, React.js intern at Sparks To Ideas, transitioning into Data Analytics. Education, experience, mindset and long-term goals.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

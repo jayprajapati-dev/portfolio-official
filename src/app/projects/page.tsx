@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Projects",
   description:
     "All thirteen verified projects by Jay Prajapati: ChooseReview.com, Paste-Docs, AuraTools, Free Metadata Remover, PG & Hostel Management SaaS, Offline Excel Voice Assistant, AI Creator Video Engine, BusyQue, MistakeMaster, PDF Filter Tool, VMP Construction Management System, Self-Push System and the MERN College Academic Portal. Statuses, repositories and live links.",
+  alternates: { canonical: "/projects" },
 };
 
 export default function ProjectsPage() {

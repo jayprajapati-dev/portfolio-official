@@ -59,12 +59,21 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Jay Prajapati",
     locale: "en_IN",
+    images: [
+      {
+        url: "/jay-prajapati.jpeg",
+        width: 649,
+        height: 866,
+        alt: "Jay Prajapati | Full-Stack Developer & Aspiring Data Analyst",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Jay Prajapati | Full-Stack Developer & Aspiring Data Analyst",
     description:
       "Building SaaS apps, offline-first PWAs, Python data tools, and analytics solutions.",
+    images: ["/jay-prajapati.jpeg"],
   },
   robots: { index: true, follow: true },
 };
@@ -92,6 +101,7 @@ const jsonLd = {
       "@type": "Person",
       name: "Jay Prajapati",
       url: "https://jayprajapati-dev.vercel.app",
+      image: "https://jayprajapati-dev.vercel.app/jay-prajapati.jpeg",
       jobTitle: "Full-Stack Developer & Aspiring Data Analyst",
       address: {
         "@type": "PostalAddress",

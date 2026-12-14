@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: "Journey",
   description:
     "Jay Prajapati's learning and career journey: diploma at Government Polytechnic Palanpur, React.js internship, B.E. IT, product building, and the transition towards Data Analytics and Cloud.",
+  alternates: { canonical: "/journey" },
 };
 
 export default function JourneyPage() {

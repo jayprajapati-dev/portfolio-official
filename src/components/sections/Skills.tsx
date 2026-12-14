@@ -1,13 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import Reveal from "@/components/ui/Reveal";
 import { skillCategories } from "@/data/skills";
 import type { SkillNode } from "@/types";
 
 const LEVEL_STYLE: Record<string, { dot: string; label: string }> = {
-  "Practical Experience": { dot: "#C8F36A", label: "PRACTICAL" },
+  "Practical Experience": { dot: "var(--lime-ink)", label: "PRACTICAL" },
   Exposure: { dot: "#536DFF", label: "EXPOSURE" },
   "Basic Understanding": { dot: "#FF765E", label: "BASIC" },
   "Currently Learning": { dot: "#FF765E", label: "LEARNING" },
@@ -36,6 +36,19 @@ function Node({ node, onSelect, active }: { node: SkillNode; onSelect: (n: Skill
 export default function Skills() {
   const [selected, setSelected] = useState<SkillNode | null>(null);
   const [activeCat, setActiveCat] = useState<string>("programming");
+  const [autoCycle, setAutoCycle] = useState<boolean>(true);
+
+  useEffect(() => {
+    if (!autoCycle) return;
+    const timer = window.setInterval(() => {
+      setActiveCat((prev) => {
+        const idx = skillCategories.findIndex((c) => c.id === prev);
+        const next = (idx + 1) % skillCategories.length;
+        return skillCategories[next].id;
+      });
+    }, 3000);
+    return () => window.clearInterval(timer);
+  }, [autoCycle]);
 
   return (
     <section id="skills" className="relative py-16 md:py-24" aria-label="Skills constellation">
@@ -62,6 +75,7 @@ export default function Skills() {
                 role="tab"
                 aria-selected={activeCat === c.id}
                 onClick={() => {
+                  setAutoCycle(false);
                   setActiveCat(c.id);
                   setSelected(null);
                 }}
@@ -95,7 +109,15 @@ export default function Skills() {
                   {skillCategories
                     .find((c) => c.id === activeCat)
                     ?.nodes.map((n) => (
-                      <Node key={n.id} node={n} onSelect={setSelected} active={selected?.id === n.id} />
+                      <Node
+                        key={n.id}
+                        node={n}
+                        onSelect={(node) => {
+                          setAutoCycle(false);
+                          setSelected(node);
+                        }}
+                        active={selected?.id === n.id}
+                      />
                     ))}
                 </motion.div>
               </AnimatePresence>

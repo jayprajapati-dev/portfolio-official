@@ -6,7 +6,13 @@ import type { ProjectStatus } from "@/types";
 import ProjectCard from "@/components/projects/ProjectCard";
 import Reveal from "@/components/ui/Reveal";
 
-const FILTERS: Array<ProjectStatus | "All" | "Full-Stack"> = ["All", "Full-Stack", "Completed"];
+const FILTERS: Array<ProjectStatus | "All" | "Full-Stack" | "Data Analytics" | "Student & Gov Utilities"> = [
+  "All",
+  "Full-Stack",
+  "Data Analytics",
+  "Student & Gov Utilities",
+  "Completed",
+];
 
 const STATUS_COLOR: Record<string, string> = {
   Completed: "#536DFF",
@@ -16,6 +22,12 @@ function matchesFilter(p: (typeof projects)[number], f: (typeof FILTERS)[number]
   if (f === "All") return true;
   if (f === "Full-Stack") {
     return p.type.toLowerCase().includes("full-stack") || p.id === "mistakemaster";
+  }
+  if (f === "Data Analytics") {
+    return p.type.toLowerCase().includes("data analytics");
+  }
+  if (f === "Student & Gov Utilities") {
+    return ["pdf-filter-tool", "pastedocs", "mistakemaster", "college-portal"].includes(p.id);
   }
   return p.status === f;
 }

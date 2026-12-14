@@ -525,8 +525,44 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "pdf-filter-tool",
     index: "10",
+    name: "PDF Filter Tool",
+    tagline: "Client-Side PDF Table Parser & Interactive Filter Engine",
+    status: "Completed",
+    type: "Data Analytics & Gov Utility",
+    description:
+      "A 100% browser-based data utility that converts static government and institutional PDF tables (merit lists, rank sheets, result PDFs) into searchable, filterable, sortable, and CSV-exportable web tables with zero server uploads.",
+    technologies: ["React 18", "TypeScript", "Tailwind CSS v4", "PDF.js (pdfjs-dist)", "Radix UI", "Vite"],
+    contribution:
+      "Complete client-side implementation — geometric pdfjs-dist table parser, dynamic filter sidebar, URL state encoding and CSV export.",
+    visual: "privacy",
+    repoUrl: "https://github.com/jayprajapati-dev/PDF-Filter-Tool",
+    repoLabel: "View Source / Docs",
+    caseStudy: {
+      introduction:
+        "PDF Filter Tool is a 100% browser-based data utility that converts static government and institutional PDF tables — such as merit lists, rank sheets, and result PDFs — into searchable, filterable, sortable, and CSV-exportable web tables without uploading files to any server.",
+      problem:
+        "Students and applicants regularly receive hundreds of pages of static PDF merit lists or result tables where finding specific categories, ranks, or cutoffs requires slow manual Ctrl+F searching with no sorting, multi-column filtering, or CSV export.",
+      objective:
+        "Parse multi-page PDF tables deterministically in the browser using geometric coordinates and turn them into an interactive, privacy-first analytics table.",
+      approach:
+        "Built with React 18, TypeScript, Tailwind CSS v4, Radix UI, and Vite using pdfjs-dist. The geometric parser detects header anchors, merges multi-line wrapped cells, deduplicates repeated page headers, and builds dynamic filter controls with shareable URL state.",
+      features: [
+        "Coordinate-based geometric PDF parsing engine (pdfjs-dist) that auto-detects header anchors, handles multi-line wrapped cells, and deduplicates repeated page headers without AI/LLM latency.",
+        "Dynamic column role configuration (Filter, Show, Hide, inline rename) with automatic filter-sidebar generation, numeric-aware sorting, and global search.",
+        "Shareable URL state encoding (filters, search query, sort order) and one-click CSV export or print-ready view—running 100% client-side for complete data privacy.",
+      ],
+      challenges:
+        "Handling multi-line wrapped cells, inconsistent column spacing, and repeated table headers across dozens of PDF pages purely from geometric text coordinates.",
+      lessons:
+        "Deterministic geometric parsing via pdfjs-dist is faster, cheaper, and more reliable for structured institutional PDFs than sending documents through LLM pipelines.",
+      statusNote: "Completed — source code and documentation available on GitHub.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "11",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

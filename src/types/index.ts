@@ -53,7 +53,7 @@ export interface SkillCategory {
   nodes: SkillNode[];
 }
 
-export type ProjectStatus = "Ongoing" | "Completed" | "Experiment" | "Concept";
+export type ProjectStatus = "Ongoing" | "In Development" | "Completed" | "Experiment" | "Concept";
 
 /** A real product screenshot (only ever sourced from files actually provided). */
 export interface ProjectScreenshot {

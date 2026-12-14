@@ -6,10 +6,11 @@ import type { ProjectStatus } from "@/types";
 import ProjectCard from "@/components/projects/ProjectCard";
 import Reveal from "@/components/ui/Reveal";
 
-const FILTERS: Array<ProjectStatus | "All"> = ["All", "Ongoing", "Completed"];
+const FILTERS: Array<ProjectStatus | "All"> = ["All", "In Development", "Ongoing", "Completed"];
 
 const STATUS_COLOR: Record<string, string> = {
   Ongoing: "var(--lime-ink)",
+  "In Development": "#D97706",
   Completed: "#536DFF",
 };
 

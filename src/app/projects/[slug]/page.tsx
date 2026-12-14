@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 const STATUS_COLOR: Record<string, string> = {
   Ongoing: "var(--lime-ink)",
+  "In Development": "#D97706",
   Completed: "#536DFF",
   Experiment: "#FF765E",
   Concept: "var(--t-faint)",

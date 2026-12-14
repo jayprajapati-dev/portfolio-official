@@ -43,25 +43,44 @@ export default function ProjectVisual({ kind, className }: { kind: Project["visu
       );
     case "property":
       return (
-        <div className={cn("relative overflow-hidden tech-grid-fine p-6", className)} aria-hidden="true">
-          <div className="grid h-full grid-cols-4 grid-rows-3 gap-1.5">
+        <div
+          className={cn("relative overflow-hidden tech-grid-fine p-6", className)}
+          style={{ background: "color-mix(in srgb, #134E4A 8%, transparent)" }}
+          aria-hidden="true"
+        >
+          <div className="mb-3 flex items-center justify-between font-mono text-[9px] uppercase tracking-[0.18em]">
+            <span className="inline-flex items-center gap-1.5" style={{ color: "#134E4A" }}>
+              <span className="h-2 w-2 rounded-full" style={{ background: "#134E4A" }} />
+              Haveli · Bed &amp; Ledger Map
+            </span>
+            <span className="inline-flex items-center gap-1.5" style={{ color: "#D97706" }}>
+              <span className="h-2 w-2 rounded-full" style={{ background: "#F59E0B" }} />
+              In Development
+            </span>
+          </div>
+          <div className="grid h-[calc(100%-3.2rem)] grid-cols-4 grid-rows-3 gap-1.5">
             {Array.from({ length: 12 }).map((_, i) => {
-              const filled = [0, 1, 2, 3, 4, 7, 8, 9].includes(i);
+              const occupied = [0, 1, 2, 4, 5, 8, 9].includes(i);
+              const settling = [3, 7].includes(i);
               return (
                 <div
                   key={i}
-                  className="border"
+                  className="border transition-colors"
                   style={{
-                    borderColor: "var(--line-strong)",
-                    background: filled ? "color-mix(in srgb, #536DFF 22%, transparent)" : "transparent",
+                    borderColor: settling ? "#F59E0B" : occupied ? "#134E4A" : "var(--line-strong)",
+                    background: settling
+                      ? "color-mix(in srgb, #F59E0B 24%, transparent)"
+                      : occupied
+                        ? "color-mix(in srgb, #134E4A 28%, transparent)"
+                        : "color-mix(in srgb, #FAF9F6 45%, transparent)",
                   }}
                 />
               );
             })}
           </div>
-          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between font-mono text-[9px] uppercase tracking-[0.16em]">
-            <span style={{ color: "#536DFF" }}>3 / 4 occupied</span>
-            <span style={{ color: "var(--t-faint)" }}>bed map</span>
+          <div className="mt-3 flex items-center justify-between font-mono text-[9px] uppercase tracking-[0.16em]">
+            <span style={{ color: "#134E4A" }}>7 occupied · 2 settling</span>
+            <span style={{ color: "var(--t-faint)" }}>#134E4A · #FAF9F6 · #F59E0B</span>
           </div>
         </div>
       );

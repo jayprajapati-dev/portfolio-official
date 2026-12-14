@@ -51,11 +51,11 @@ export default function ProjectVisual({ kind, className }: { kind: Project["visu
           <div className="mb-3 flex items-center justify-between font-mono text-[9px] uppercase tracking-[0.18em]">
             <span className="inline-flex items-center gap-1.5" style={{ color: "#134E4A" }}>
               <span className="h-2 w-2 rounded-full" style={{ background: "#134E4A" }} />
-              Haveli · Bed &amp; Ledger Map
+              PG &amp; Hostel · Bed &amp; Ledger Map
             </span>
             <span className="inline-flex items-center gap-1.5" style={{ color: "#D97706" }}>
               <span className="h-2 w-2 rounded-full" style={{ background: "#F59E0B" }} />
-              In Development
+              Completed
             </span>
           </div>
           <div className="grid h-[calc(100%-3.2rem)] grid-cols-4 grid-rows-3 gap-1.5">

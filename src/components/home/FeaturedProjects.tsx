@@ -10,7 +10,7 @@ import Reveal from "@/components/ui/Reveal";
 
 export default function FeaturedProjects() {
   // explicit, stable featured selection — the 4 core builds shown on Home
-  const featuredIds = ["choosereview", "haveli", "offline-excel-voice-assistant", "metacleanr"];
+  const featuredIds = ["choosereview", "pg-manager", "offline-excel-voice-assistant", "metacleanr"];
   const featured = featuredIds
     .map((id) => projects.find((p: Project) => p.id === id))
     .filter((p): p is Project => Boolean(p));

@@ -297,14 +297,14 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "haveli",
+    id: "pg-manager",
     index: "05",
-    name: "Haveli",
+    name: "PG & Hostel Management SaaS",
     tagline: "Everything in order. Simple records. Clear finances. Better management.",
-    status: "In Development",
+    status: "Completed",
     type: "SaaS / Full-Stack Web Application",
     description:
-      "Haveli is a PG and Hostel Management SaaS designed to help property owners manage their daily operations digitally instead of maintaining scattered registers and spreadsheets. It brings room and bed management, tenant records, rent tracking, security deposits, checkout settlements, expenses and reports into one organized platform.",
+      "A PG and Hostel Management SaaS designed to help property owners manage their daily operations digitally instead of maintaining scattered registers and spreadsheets. It brings room and bed management, tenant records, rent tracking, security deposits, checkout settlements, expenses and reports into one organized platform.",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -321,14 +321,14 @@ export const projects: Project[] = [
     screenshots: [
       {
         src: "/screenshots/pg-manage-ss/ss-desktop.png",
-        alt: "Haveli desktop owner dashboard — Deep Teal sidebar navigation, bed occupancy metrics, Today's Tasks and floor-by-floor Bed Overview map",
+        alt: "PG & Hostel Management SaaS desktop owner dashboard — Deep Teal sidebar navigation, bed occupancy metrics, Today's Tasks and floor-by-floor Bed Overview map",
         caption: "Desktop owner dashboard — multi-property selector, occupancy & pending rent KPIs, Today's Tasks, and floor-by-floor Bed Overview.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/pg-manage-ss/ss-mobile.png",
-        alt: "Haveli mobile dashboard view — responsive property switcher, 2x2 occupancy and rent KPI grid, Today's Tasks and bottom navigation bar",
+        alt: "PG & Hostel Management SaaS mobile dashboard view — responsive property switcher, 2x2 occupancy and rent KPI grid, Today's Tasks and bottom navigation bar",
         caption: "Mobile responsive view — compact occupancy & rent KPI grid, Today's Tasks, and bottom navigation bar (Home, Beds, Tenants, Rent, More).",
         width: 520,
         height: 852,
@@ -338,10 +338,10 @@ export const projects: Project[] = [
     liveUrl: "https://havelipgmanager.vercel.app/",
     liveLabel: "Preview",
     accessNote:
-      "In Development — Haveli is currently under active development and backend deployment/configuration is still being finalised. It is not publicly launched as a commercial SaaS yet.",
+      "Completed build — live preview is deployed on Vercel; backend configuration is set up for demonstration rather than commercial public launch.",
     caseStudy: {
       introduction:
-        "Haveli is a PG and Hostel Management SaaS designed to replace scattered paper registers and spreadsheets with one structured platform. Built around Haveli's calm brand identity (Deep Teal #134E4A, Warm Sand #FAF9F6, Amber #F59E0B, Plus Jakarta Sans & Inter), it keeps daily property operations, tenant stay records and finances clear.",
+        "This PG and Hostel Management SaaS is designed to replace scattered paper registers and spreadsheets with one structured platform. Built around a calm Deep Teal (#134E4A), Warm Sand (#FAF9F6) and Amber (#F59E0B) interface, it keeps daily property operations, tenant stay records and finances clear.",
       problem:
         "PG and hostel owners often manage rooms, bed availability, rent dues, security deposits, expenses and checkout settlements across paper notebooks and disconnected spreadsheets — leading to missed follow-ups, calculation errors and no unified view across properties.",
       objective:
@@ -349,18 +349,17 @@ export const projects: Project[] = [
       approach:
         "Built with Next.js, TypeScript, Tailwind CSS and shadcn/ui for a responsive desktop, tablet and mobile interface. Authentication and relational data are backed by Supabase Auth and PostgreSQL with Row Level Security (RLS) to isolate property data per owner, paired with Firebase Storage for media/document uploads and Vercel for deployment.",
       features: [
-        "Implemented core: Room, floor and bed management with occupancy tracking",
-        "Implemented core: Tenant profiles, stay history, monthly rent invoices and payment tracking",
-        "Implemented core: Security deposit management, checkout settlement calculations, expense tracking, reports and CSV exports",
-        "Implemented core: Multi-property owner dashboard, subscription/trial workflows and Super Admin platform management",
-        "In progress: Final backend deployment, environment configuration and production hardening before any public launch",
+        "Room, floor and bed management with occupancy tracking",
+        "Tenant profiles, stay history, monthly rent invoices and payment tracking",
+        "Security deposit management, checkout settlement calculations, expense tracking, reports and CSV exports",
+        "Multi-property owner dashboard, subscription/trial workflows and Super Admin platform management",
       ],
       challenges:
         "Enforcing strict multi-property data isolation with PostgreSQL Row Level Security (RLS), modelling accurate checkout settlement math (prorated rent, deposit deductions and refunds), and keeping dense financial tables usable on mobile screens.",
       lessons:
         "Designing relational constraints and RLS policies early prevents multi-tenant data leaks. Financial workflows like rent invoices, deposits and checkout settlements require clear state transitions from day one.",
       statusNote:
-        "In Development — active SaaS Project / Full-Stack Development build. Backend deployment and configuration are still pending; not publicly launched and no customer, revenue or performance metrics are claimed.",
+        "Completed — preview live on Vercel and source code available on GitHub.",
     },
   },
   {

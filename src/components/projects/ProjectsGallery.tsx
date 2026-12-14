@@ -6,27 +6,15 @@ import type { ProjectStatus } from "@/types";
 import ProjectCard from "@/components/projects/ProjectCard";
 import Reveal from "@/components/ui/Reveal";
 
-const FILTERS: Array<ProjectStatus | "All" | "Data Analytics"> = [
-  "All",
-  "Data Analytics",
-  "In Development",
-  "Completed",
-];
+const FILTERS: Array<ProjectStatus | "All"> = ["All", "Completed"];
 
 const STATUS_COLOR: Record<string, string> = {
-  "In Development": "#D97706",
   Completed: "#536DFF",
 };
 
-function matchesFilter(p: (typeof projects)[number], f: (typeof FILTERS)[number]) {
-  if (f === "All") return true;
-  if (f === "Data Analytics") return p.type.toLowerCase().includes("data analytics");
-  return p.status === f;
-}
-
 export default function ProjectsGallery() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
-  const visible = projects.filter((p) => matchesFilter(p, filter));
+  const visible = filter === "All" ? projects : projects.filter((p) => p.status === filter);
 
   return (
     <section className="py-16 md:py-24" aria-label="All projects">
@@ -49,7 +37,7 @@ export default function ProjectsGallery() {
               >
                 {f}
                 <span className="ml-2" style={{ color: "var(--t-faint)" }}>
-                  {projects.filter((p) => matchesFilter(p, f)).length}
+                  {f === "All" ? projects.length : projects.filter((p) => p.status === f).length}
                 </span>
               </button>
             ))}

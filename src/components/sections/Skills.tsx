@@ -7,7 +7,7 @@ import { skillCategories } from "@/data/skills";
 import type { SkillNode } from "@/types";
 
 const LEVEL_STYLE: Record<string, { dot: string; label: string }> = {
-  "Practical Experience": { dot: "var(--lime-ink)", label: "PRACTICAL" },
+  "Practical Experience": { dot: "#16A34A", label: "PRACTICAL" },
   Exposure: { dot: "#536DFF", label: "EXPOSURE" },
   "Basic Understanding": { dot: "#FF765E", label: "BASIC" },
   "Currently Learning": { dot: "#FF765E", label: "LEARNING" },

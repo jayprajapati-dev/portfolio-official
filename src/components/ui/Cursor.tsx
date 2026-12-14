@@ -40,18 +40,33 @@ export default function Cursor() {
     let ry = 0;
     let raf = 0;
     let seen = false;
+    let isVisible = false;
+
+    const show = () => {
+      if (!isVisible) {
+        isVisible = true;
+        setVisible(true);
+      }
+    };
+
+    const hide = () => {
+      if (isVisible) {
+        isVisible = false;
+        setVisible(false);
+      }
+    };
 
     const onMove = (e: MouseEvent) => {
       tx = e.clientX;
       ty = e.clientY;
-      // First real movement: seed the ring directly under the pointer
-      // (no trail from the top-left origin) and reveal the cursor.
-      if (!seen) {
+      // First real movement (or returning from another window/tab):
+      // snap the ring to the pointer if hidden and reveal the cursor.
+      if (!seen || !isVisible) {
         seen = true;
         rx = e.clientX;
         ry = e.clientY;
-        setVisible(true);
       }
+      show();
       if (dot.current) {
         dot.current.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
       }
@@ -70,7 +85,7 @@ export default function Cursor() {
 
     const onOut = (e: MouseEvent) => {
       // Pointer left the window — hide the custom cursor.
-      if (!e.relatedTarget) setVisible(false);
+      if (!e.relatedTarget) hide();
     };
 
     const onOver = (e: Event) => {
@@ -78,14 +93,22 @@ export default function Cursor() {
       setHovering(!!el.closest("a, button, [role='button'], input, textarea, [data-cursor='target']"));
     };
 
+    const onVisibility = () => {
+      if (document.hidden) hide();
+    };
+
     window.addEventListener("mousemove", onMove, { passive: true });
     window.addEventListener("mouseover", onOver, { passive: true });
+    window.addEventListener("blur", hide);
     document.addEventListener("mouseout", onOut);
+    document.addEventListener("visibilitychange", onVisibility);
     return () => {
       cancelAnimationFrame(raf);
       window.removeEventListener("mousemove", onMove);
       window.removeEventListener("mouseover", onOver);
+      window.removeEventListener("blur", hide);
       document.removeEventListener("mouseout", onOut);
+      document.removeEventListener("visibilitychange", onVisibility);
       document.documentElement.classList.remove("custom-cursor-enabled");
     };
   }, []);
@@ -106,7 +129,7 @@ export default function Cursor() {
           "transition-[width,height,border-color] duration-200"
         )}
         style={{
-          borderColor: hovering ? "#C8F36A" : "var(--line-strong)",
+          borderColor: hovering ? "var(--lime-ink)" : "var(--line-strong)",
           width: hovering ? 56 : 32,
           height: hovering ? 56 : 32,
         }}
@@ -114,7 +137,7 @@ export default function Cursor() {
       <div
         ref={dot}
         className="pointer-events-none fixed left-0 top-0 z-[9999] h-1.5 w-1.5 rounded-full"
-        style={{ background: hovering ? "#C8F36A" : "#101319" }}
+        style={{ background: hovering ? "var(--lime-ink)" : "rgb(var(--c-ink))" }}
       />
     </div>
   );

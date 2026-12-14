@@ -318,6 +318,22 @@ export const projects: Project[] = [
     contribution:
       "Full-Stack Developer / Project Developer — multi-property schema with Row Level Security, financial workflows, owner dashboard and UI.",
     visual: "property",
+    screenshots: [
+      {
+        src: "/screenshots/pg-manage-ss/ss-desktop.png",
+        alt: "Haveli desktop owner dashboard — Deep Teal sidebar navigation, bed occupancy metrics, Today's Tasks and floor-by-floor Bed Overview map",
+        caption: "Desktop owner dashboard — multi-property selector, occupancy & pending rent KPIs, Today's Tasks, and floor-by-floor Bed Overview.",
+        width: 1921,
+        height: 852,
+      },
+      {
+        src: "/screenshots/pg-manage-ss/ss-mobile.png",
+        alt: "Haveli mobile dashboard view — responsive property switcher, 2x2 occupancy and rent KPI grid, Today's Tasks and bottom navigation bar",
+        caption: "Mobile responsive view — compact occupancy & rent KPI grid, Today's Tasks, and bottom navigation bar (Home, Beds, Tenants, Rent, More).",
+        width: 520,
+        height: 852,
+      },
+    ],
     repoUrl: "https://github.com/jayprajapati-dev/pg-manager-web",
     liveUrl: "https://havelipgmanager.vercel.app/",
     liveLabel: "Preview",

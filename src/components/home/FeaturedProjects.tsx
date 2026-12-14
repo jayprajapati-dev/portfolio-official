@@ -9,8 +9,8 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
 
 export default function FeaturedProjects() {
-  // explicit, stable featured selection — the three product-grade builds
-  const featuredIds = ["haveli", "choosereview", "pastedocs", "auratools"];
+  // explicit, stable featured selection — the 4 core builds shown on Home
+  const featuredIds = ["choosereview", "haveli", "offline-excel-voice-assistant", "metacleanr"];
   const featured = featuredIds
     .map((id) => projects.find((p: Project) => p.id === id))
     .filter((p): p is Project => Boolean(p));
@@ -21,7 +21,7 @@ export default function FeaturedProjects() {
         <SectionHeading number="02" title="Selected work" kicker="Featured" />
         <Reveal>
           <p className="mb-14 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            Four of six builds — each with an honest status label and its own case study.
+            Four of seven builds — each with an honest status label and its own case study.
           </p>
         </Reveal>
 

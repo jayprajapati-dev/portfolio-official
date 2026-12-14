@@ -50,17 +50,17 @@ export default function ProjectCard({ project, flip }: ProjectCardProps) {
               }}
             >
               {project.screenshots?.length ? (
-                <div className="relative aspect-[4/3]">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[var(--r-lg)]">
                   <Image
                     src={project.screenshots[0].src}
                     alt={project.screenshots[0].alt}
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover object-top"
+                    className="object-contain p-1.5"
                   />
                 </div>
               ) : (
-                <ProjectVisual kind={project.visual} className="aspect-[4/3]" />
+                <ProjectVisual kind={project.visual} className="aspect-[16/10]" />
               )}
               {/* animated project number */}
               <span

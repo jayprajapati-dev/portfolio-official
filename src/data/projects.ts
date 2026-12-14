@@ -364,8 +364,69 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "offline-excel-voice-assistant",
     index: "06",
+    name: "Offline Excel Voice Assistant",
+    tagline: "Multilingual offline voice query engine for local Excel files",
+    status: "Completed",
+    type: "Data Analytics & Python",
+    description:
+      "A 100% offline, AI-powered multilingual voice assistant in Python that lets you ask spoken questions in English, Hindi, or Gujarati and get spoken answers directly from local Excel (.xlsx) files — zero internet or cloud APIs required.",
+    technologies: [
+      "Python 3.12",
+      "pandas + openpyxl",
+      "Vosk (Offline STT)",
+      "eSpeak-NG / pyttsx3",
+      "Tkinter",
+      "PyInstaller",
+    ],
+    contribution:
+      "Complete desktop application — Excel column-mapping engine, multilingual Vosk STT & offline TTS pipeline, and standalone .exe packaging.",
+    visual: "academic",
+    screenshots: [
+      {
+        src: "/screenshots/offline-excel-voice-assistant/1.jpeg",
+        alt: "Offline Excel Voice Assistant main window — offline status indicator, loaded qa_data.xlsx database, Hindi voice selector, and spoken Q&A panels",
+        caption: "Main desktop interface — 100% offline status, loaded Excel database info, language selector (English/Hindi/Gujarati), and spoken Q&A.",
+        width: 1600,
+        height: 900,
+      },
+      {
+        src: "/screenshots/offline-excel-voice-assistant/2.png",
+        alt: "Offline Excel Voice Assistant Settings dialog — Excel file & sheet selector, Question/Answer column mapping, and fuzzy matching threshold",
+        caption: "Settings & Column Mapping — dynamic Excel sheet selection, multi-column Question/Answer mapping, and fuzzy match threshold.",
+        width: 478,
+        height: 537,
+      },
+    ],
+    repoUrl: "https://github.com/jayprajapati-dev/offline-excel-voice-assistant",
+    caseStudy: {
+      introduction:
+        "Offline Excel Voice Assistant is a 100% offline, multilingual voice-driven query engine for local Excel (.xlsx) files. Users can speak questions in English, Hindi, or Gujarati, and the application searches their Excel dataset locally and speaks the matched answer back using offline TTS.",
+      problem:
+        "Most voice assistants and LLM tools require an internet connection and send sensitive business or personal Excel data to cloud APIs, while rigid local tools lock users into fixed database schemas and fail on regional languages.",
+      objective:
+        "Build a completely offline, portable Windows desktop engine that works with any Excel file structure and supports English, Hindi, and Gujarati speech recognition and synthesis.",
+      approach:
+        "Built in Python 3.12 with Tkinter for the desktop UI, pandas and openpyxl for dynamic Excel parsing, Vosk for offline speech-to-text across English, Hindi and Gujarati, pyttsx3/eSpeak-NG for offline text-to-speech, and difflib fuzzy matching with Intent_ID cross-lingual fallback. Packaged with PyInstaller into a standalone executable.",
+      features: [
+        "100% offline speech recognition (Vosk) and text-to-speech (pyttsx3 + bundled eSpeak-NG)",
+        "Works directly on user-provided Excel (.xlsx) files with pandas & openpyxl",
+        "Dynamic Settings UI to auto-detect or manually map multiple Question & Answer columns",
+        "Cross-lingual Intent_ID fallback matching across English, Hindi, and Gujarati",
+        "Configurable fuzzy matching threshold and TTS speaking rate",
+        "Packaged with PyInstaller as a portable standalone Windows .exe",
+      ],
+      challenges:
+        "Bundling heavy offline Vosk language models and eSpeak-NG subprocess audio synthesis cleanly into a portable PyInstaller build, while supporting arbitrary Excel column layouts.",
+      lessons:
+        "Offline-first data tools unlock privacy-sensitive use cases where cloud APIs are a non-starter. Dynamic schema mapping makes a technical Python utility usable by non-technical Excel users.",
+      statusNote: "Completed — source code and standalone build documentation available on GitHub.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "07",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

@@ -36,7 +36,7 @@ export default function About() {
                 </p>
                 <p>
                   The long game: deep data analytics skills on top of my development base, cloud
-                  infrastructure knowledge to deploy and scale, and eventually my own products —
+                  infrastructure knowledge to deploy and scale, and eventually my own products:
                   SaaS and AI-automation businesses built on affordable tools. Financial independence,
                   built with technology.
                 </p>

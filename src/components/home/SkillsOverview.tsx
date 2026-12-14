@@ -75,7 +75,7 @@ export default function SkillsOverview() {
                 FULL MAP
               </span>
               <span className="mt-6 font-display text-lg font-semibold leading-snug tracking-tight">
-                Explore every node —
+                Explore every node:
                 <br />
                 what I used it for, and where.
               </span>

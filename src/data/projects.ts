@@ -561,7 +561,7 @@ export const projects: Project[] = [
       features: [
         "Coordinate-based geometric PDF parsing engine (pdfjs-dist) that auto-detects header anchors, handles multi-line wrapped cells, and deduplicates repeated page headers without AI/LLM latency.",
         "Dynamic column role configuration (Filter, Show, Hide, inline rename) with automatic filter-sidebar generation, numeric-aware sorting, and global search.",
-        "Shareable URL state encoding (filters, search query, sort order) and one-click CSV export or print-ready view—running 100% client-side for complete data privacy.",
+        "Shareable URL state encoding (filters, search query, sort order) and one-click CSV export or print-ready view, running 100% client-side for complete data privacy.",
       ],
       challenges:
         "Handling multi-line wrapped cells, inconsistent column spacing, and repeated table headers across dozens of PDF pages purely from geometric text coordinates.",
@@ -579,7 +579,7 @@ export const projects: Project[] = [
     type: "Full-Stack & Offline PWA",
     categories: ["Full-Stack & SaaS", "Privacy & Client-Side"],
     description:
-      "A mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements—with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
+      "A mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements, with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
     technologies: [
       "React 18",
       "TypeScript",

@@ -63,7 +63,7 @@ export default function ProjectsGallery() {
                 {s}
               </span>
             ))}
-            <span style={{ color: "var(--t-faint)" }}>— statuses stated honestly, no inflated claims</span>
+            <span style={{ color: "var(--t-faint)" }}>· statuses stated honestly, no inflated claims</span>
           </div>
         </Reveal>
 

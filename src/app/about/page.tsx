@@ -51,7 +51,7 @@ export default function AboutPage() {
                 </p>
                 <p>
                   The long game: deep data analytics skills on top of my development base, cloud
-                  infrastructure knowledge to deploy and scale, and eventually my own products —
+                  infrastructure knowledge to deploy and scale, and eventually my own products:
                   SaaS and AI-automation businesses built on affordable tools. Financial independence,
                   built with technology.
                 </p>
@@ -120,7 +120,7 @@ export default function AboutPage() {
                     ))}
                   </div>
                   <p className="mt-4 font-mono text-[10px] uppercase leading-relaxed tracking-[0.14em]" style={{ color: "var(--t-faint)" }}>
-                    Status: Excel, SQL, Python & Power BI at basic introductory understanding —
+                    Status: Excel, SQL, Python & Power BI at basic introductory understanding,
                     the structured roadmap is ahead, not behind me.
                   </p>
                 </div>

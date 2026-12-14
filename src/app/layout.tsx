@@ -28,29 +28,43 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://jayprajapati-dev.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   title: {
-    default: "Jay Prajapati | Technology Enthusiast & Aspiring Data Analyst",
-    template: "%s · Jay Prajapati",
+    default: "Jay Prajapati | Full-Stack Developer & Aspiring Data Analyst",
+    template: "%s | Jay Prajapati",
   },
   description:
-    "Jay Prajapati: IT student and React.js developer transitioning into Data Analytics. Building with technology, exploring data and creating intelligent digital solutions.",
-  keywords: ["Jay Prajapati", "Data Analytics", "React.js", "IT Student", "Portfolio", "Gujarat"],
-  authors: [{ name: "Jay Prajapati" }],
+    "Portfolio of Jay Prajapati, Full-Stack Developer and IT Engineering student from Gujarat, India. Building SaaS apps, offline-first PWAs, Python data tools, and analytics solutions.",
+  keywords: [
+    "Jay Prajapati",
+    "jayprajapati-dev",
+    "Full-Stack Developer",
+    "Next.js Developer",
+    "Data Analytics",
+    "Python",
+    "Portfolio",
+    "Gujarat",
+    "India",
+  ],
+  authors: [{ name: "Jay Prajapati", url: "https://jayprajapati-dev.vercel.app" }],
   creator: "Jay Prajapati",
-  // NOTE: canonical/OG URL intentionally omitted until the final production domain is confirmed.
   openGraph: {
-    title: "Jay Prajapati | Technology Enthusiast & Aspiring Data Analyst",
+    title: "Jay Prajapati | Full-Stack Developer & Aspiring Data Analyst",
     description:
-      "IT student and React.js developer transitioning into Data Analytics. Building with technology, exploring data and creating intelligent digital solutions.",
+      "Portfolio of Jay Prajapati, Full-Stack Developer and IT Engineering student from Gujarat, India. Building SaaS apps, offline-first PWAs, Python data tools, and analytics solutions.",
+    url: "https://jayprajapati-dev.vercel.app",
     type: "website",
-    siteName: "Jay Prajapati Portfolio",
+    siteName: "Jay Prajapati",
     locale: "en_IN",
   },
   twitter: {
-    card: "summary",
-    title: "Jay Prajapati | Portfolio",
+    card: "summary_large_image",
+    title: "Jay Prajapati | Full-Stack Developer & Aspiring Data Analyst",
     description:
-      "Building with technology, exploring data and creating intelligent digital solutions.",
+      "Building SaaS apps, offline-first PWAs, Python data tools, and analytics solutions.",
   },
   robots: { index: true, follow: true },
 };
@@ -66,11 +80,41 @@ export const viewport: Viewport = {
 
 const themeInit = `(function(){try{var t=localStorage.getItem('jp-theme');if(t==='dark'){document.documentElement.classList.add('dark')}}catch(e){}})()`;
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: "Jay Prajapati",
+      url: "https://jayprajapati-dev.vercel.app",
+    },
+    {
+      "@type": "Person",
+      name: "Jay Prajapati",
+      url: "https://jayprajapati-dev.vercel.app",
+      jobTitle: "Full-Stack Developer & Aspiring Data Analyst",
+      address: {
+        "@type": "PostalAddress",
+        addressRegion: "Gujarat",
+        addressCountry: "IN",
+      },
+      sameAs: [
+        "https://github.com/jayprajapati-dev",
+        "https://www.linkedin.com/in/jayprajapati171120/",
+      ],
+    },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="google-site-verification" content="zVSkTVXZW1_MftJLxTkrSbH6aeCbNZE79QHVI66GXhE" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
       </head>
       <body className={`${display.variable} ${body.variable} ${mono.variable} font-body antialiased`}>

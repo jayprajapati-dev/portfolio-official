@@ -31,7 +31,7 @@ export default function ContactCTA() {
             <span style={{ color: "var(--lime-ink)" }}> to build?</span>
           </h2>
           <p className="mx-auto mt-5 max-w-md text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            An internship, a junior analytics role, a collaboration or just a good idea —
+            An internship, a junior analytics role, a collaboration or just a good idea:
             my inbox is open and I reply in person.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-5">

@@ -72,7 +72,7 @@ export default function Contact() {
 
         <Reveal delay={0.15}>
           <p className="mt-6 max-w-md text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            An internship, a junior analytics role, a collaboration or just a good idea —
+            An internship, a junior analytics role, a collaboration or just a good idea:
             my inbox is open and I reply in person, not with a bot.
           </p>
         </Reveal>

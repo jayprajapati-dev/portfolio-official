@@ -62,7 +62,7 @@ export default function Skills() {
                 {level}
               </span>
             ))}
-            <span style={{ color: "var(--t-faint)" }}>— no invented percentages, ever</span>
+            <span style={{ color: "var(--t-faint)" }}>(no invented percentages, ever)</span>
           </div>
         </Reveal>
 

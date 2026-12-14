@@ -8,6 +8,7 @@ export const projects: Project[] = [
     tagline: "AI-powered review generation SaaS",
     status: "Completed",
     type: "SaaS Product",
+    categories: ["Full-Stack & SaaS", "Data & AI"],
     description:
       "An AI-powered review generation platform using QR workflows and Google Business Profile integration, with an admin panel for prompt management.",
     technologies: ["Next.js", "TypeScript", "AI APIs", "Google Business Profile", "QR Workflows"],
@@ -63,6 +64,7 @@ export const projects: Project[] = [
     tagline: "Offline photo & ID formatter — zero upload",
     status: "Completed",
     type: "Privacy Tool",
+    categories: ["Privacy & Client-Side", "Student & Gov"],
     description:
       "A privacy-focused formatter that instantly prepares photos and IDs for admission or government portals — 100% offline, zero server uploads, no account needed.",
     technologies: ["TypeScript", "Offline Processing", "Privacy-first Architecture"],
@@ -123,6 +125,7 @@ export const projects: Project[] = [
     tagline: "Free, privacy-first online utilities platform",
     status: "Completed",
     type: "Web Platform",
+    categories: ["Privacy & Client-Side", "Full-Stack & SaaS"],
     description:
       "A free, privacy-first, all-in-one online utilities platform — 274+ tools across 13 categories, from PDF and image tools to developer utilities, calculators, SEO tools, AI prompt libraries and file converters. Core tools run entirely in the browser.",
     technologies: [
@@ -213,6 +216,7 @@ export const projects: Project[] = [
     tagline: "MetaCleanr — 100% client-side photo & video metadata remover",
     status: "Completed",
     type: "Privacy Tool",
+    categories: ["Privacy & Client-Side"],
     description:
       "Remove AI metadata, hidden location data, and camera info from your photos and videos before posting. 100% free, private, and runs entirely in your browser.",
     technologies: [
@@ -303,6 +307,7 @@ export const projects: Project[] = [
     tagline: "Everything in order. Simple records. Clear finances. Better management.",
     status: "Completed",
     type: "SaaS / Full-Stack Web Application",
+    categories: ["Full-Stack & SaaS"],
     description:
       "A PG and Hostel Management SaaS designed to help property owners manage their daily operations digitally instead of maintaining scattered registers and spreadsheets. It brings room and bed management, tenant records, rent tracking, security deposits, checkout settlements, expenses and reports into one organized platform.",
     technologies: [
@@ -369,6 +374,7 @@ export const projects: Project[] = [
     tagline: "Multilingual Offline Excel Query Engine",
     status: "Completed",
     type: "Data Analytics & Python",
+    categories: ["Data & AI"],
     description:
       "A 100% offline, privacy-first desktop voice assistant that turns local Excel (.xlsx) files into a smart multilingual Q&A search engine supporting English, Hindi, and Gujarati without cloud APIs.",
     technologies: ["Python", "Pandas", "OpenPyXL", "Vosk STT", "eSpeak-NG", "Tkinter"],
@@ -421,6 +427,7 @@ export const projects: Project[] = [
     tagline: "Programmatic 9:16 Bilingual Video Generation Engine",
     status: "Completed",
     type: "Full-Stack & Media Automation",
+    categories: ["Full-Stack & SaaS", "Data & AI"],
     description:
       "A production-grade, automated 9:16 vertical video engine built with Remotion, React, TypeScript, and Edge TTS that generates technical explainer reels and bilingual storytelling shorts with zero manual timeline editing.",
     technologies: ["Remotion", "React", "TypeScript", "Python", "Edge TTS"],
@@ -458,6 +465,7 @@ export const projects: Project[] = [
     tagline: "Intelligent QR-Powered Queue & Virtual Waiting-List Platform",
     status: "Completed",
     type: "Full-Stack SaaS",
+    categories: ["Full-Stack & SaaS"],
     description:
       "A multi-tenant SaaS platform that replaces physical waiting lines with app-free QR check-ins, real-time live token tracking, and a multi-counter operator cockpit for clinics, salons, and service counters.",
     technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Supabase PostgreSQL", "Vercel"],
@@ -495,6 +503,7 @@ export const projects: Project[] = [
     tagline: "Smart MCQ Practice & Auto-Mastery Learning Platform",
     status: "Completed",
     type: "EdTech & Competitive Exam Prep",
+    categories: ["Full-Stack & SaaS", "Student & Gov"],
     description:
       "An intelligent MCQ practice and test management web app built for DDCET, placement prep, and government exam aspirants that tracks accuracy per question and automatically filters out mastered concepts so learners focus only on weak areas.",
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Supabase"],
@@ -531,6 +540,7 @@ export const projects: Project[] = [
     tagline: "Client-Side PDF Table Parser & Interactive Filter Engine",
     status: "Completed",
     type: "Data Analytics & Gov Utility",
+    categories: ["Data & AI", "Privacy & Client-Side", "Student & Gov"],
     description:
       "A 100% browser-based data utility that converts static government and institutional PDF tables (merit lists, rank sheets, result PDFs) into searchable, filterable, sortable, and CSV-exportable web tables with zero server uploads.",
     technologies: ["React 18", "TypeScript", "Tailwind CSS v4", "PDF.js (pdfjs-dist)", "Radix UI", "Vite"],
@@ -567,6 +577,7 @@ export const projects: Project[] = [
     tagline: "Local-First Construction & Contractor Accounting PWA",
     status: "Completed",
     type: "Full-Stack & Offline PWA",
+    categories: ["Full-Stack & SaaS", "Privacy & Client-Side"],
     description:
       "A mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements—with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
     technologies: [
@@ -611,6 +622,7 @@ export const projects: Project[] = [
     tagline: "Self-Hosted Multi-Domain Web Push Notification Platform",
     status: "Completed",
     type: "Full-Stack SaaS & Backend Infrastructure",
+    categories: ["Full-Stack & SaaS"],
     description:
       "A production-ready, self-hosted web push notification engine built with Laravel, MySQL, and Firebase Cloud Messaging (HTTP v1) featuring a multi-website admin dashboard, custom JavaScript SDK, and real-time delivery analytics.",
     technologies: [
@@ -653,6 +665,7 @@ export const projects: Project[] = [
     tagline: "Academic management for a real campus",
     status: "Completed",
     type: "Full-stack Web App",
+    categories: ["Full-Stack & SaaS", "Student & Gov"],
     description:
       "A MERN-stack portal that manages college semesters, branches, subjects, assignments and notices in one place.",
     technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],

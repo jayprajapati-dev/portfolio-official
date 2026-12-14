@@ -55,6 +55,12 @@ export interface SkillCategory {
 
 export type ProjectStatus = "Ongoing" | "In Development" | "Completed" | "Experiment" | "Concept";
 
+export type ProjectCategory =
+  | "Full-Stack & SaaS"
+  | "Data & AI"
+  | "Privacy & Client-Side"
+  | "Student & Gov";
+
 /** A real product screenshot (only ever sourced from files actually provided). */
 export interface ProjectScreenshot {
   /** Path under /public, e.g. "/screenshots/paste-docs/01-home.jpeg" */
@@ -73,6 +79,7 @@ export interface Project {
   tagline: string;
   status: ProjectStatus;
   type: string;
+  categories: ProjectCategory[];
   description: string;
   technologies: string[];
   contribution: string;

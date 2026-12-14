@@ -2,21 +2,25 @@
 
 import { useState } from "react";
 import { projects } from "@/data/projects";
-import type { ProjectStatus } from "@/types";
+import type { ProjectCategory } from "@/types";
 import ProjectCard from "@/components/projects/ProjectCard";
 import Reveal from "@/components/ui/Reveal";
 
-const FILTERS = ["All", "Working", "Completed"] as const;
+const FILTERS: Array<"All" | ProjectCategory> = [
+  "All",
+  "Full-Stack & SaaS",
+  "Data & AI",
+  "Privacy & Client-Side",
+  "Student & Gov",
+];
 
 const STATUS_COLOR: Record<string, string> = {
-  Working: "#D97706",
   Completed: "#536DFF",
 };
 
 function matchesFilter(p: (typeof projects)[number], f: (typeof FILTERS)[number]) {
   if (f === "All") return true;
-  if (f === "Working") return p.status === "Ongoing" || p.status === "In Development";
-  return p.status === f;
+  return p.categories.includes(f);
 }
 
 export default function ProjectsGallery() {

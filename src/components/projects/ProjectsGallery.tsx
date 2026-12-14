@@ -14,7 +14,9 @@ const STATUS_COLOR: Record<string, string> = {
 
 function matchesFilter(p: (typeof projects)[number], f: (typeof FILTERS)[number]) {
   if (f === "All") return true;
-  if (f === "Full-Stack") return p.type.toLowerCase().includes("full-stack");
+  if (f === "Full-Stack") {
+    return p.type.toLowerCase().includes("full-stack") || p.id === "mistakemaster";
+  }
   return p.status === f;
 }
 

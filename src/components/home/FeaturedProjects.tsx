@@ -17,6 +17,7 @@ export default function FeaturedProjects() {
     "metacleanr",
     "ai-creator-video-engine",
     "busyque",
+    "mistakemaster",
   ];
   const featured = featuredIds
     .map((id) => projects.find((p: Project) => p.id === id))
@@ -28,7 +29,7 @@ export default function FeaturedProjects() {
         <SectionHeading number="02" title="Selected work" kicker="Featured" />
         <Reveal>
           <p className="mb-14 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            Six of nine builds — each with an honest status label and its own case study.
+            Seven of ten builds — each with an honest status label and its own case study.
           </p>
         </Reveal>
 

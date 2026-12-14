@@ -489,8 +489,44 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "mistakemaster",
     index: "09",
+    name: "MistakeMaster",
+    tagline: "Smart MCQ Practice & Auto-Mastery Learning Platform",
+    status: "Completed",
+    type: "EdTech & Competitive Exam Prep",
+    description:
+      "An intelligent MCQ practice and test management web app built for DDCET, placement prep, and government exam aspirants that tracks accuracy per question and automatically filters out mastered concepts so learners focus only on weak areas.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Supabase"],
+    contribution:
+      "Full-stack development — bulk MCQ smart parser, Auto-Mastery consecutive-accuracy engine, timed mock test runner and Supabase backend.",
+    visual: "academic",
+    repoUrl: "https://github.com/jayprajapati-dev/mistakemaster",
+    repoLabel: "View Source / Docs",
+    caseStudy: {
+      introduction:
+        "MistakeMaster is an intelligent MCQ practice and test management web application built for DDCET, placement preparation, and government exam aspirants. Instead of repeating already-known questions, it tracks per-question accuracy and filters out mastered concepts so learners focus on weak areas.",
+      problem:
+        "Competitive exam students waste hours re-solving easy questions in static PDFs and test apps without knowing which specific topics or questions still cause repeated mistakes.",
+      objective:
+        "Build a fast MCQ practice platform with bulk question importing, automated mastery filtering, and timed mock exams with clear accuracy analytics.",
+      approach:
+        "Built with React, TypeScript, Vite, Tailwind CSS, and shadcn/ui backed by Supabase. Includes a bulk MCQ smart parser for rapid multi-topic question import, an Auto-Mastery engine with Auto and Admin-Review modes, and a timed mock test runner.",
+      features: [
+        "Bulk MCQ smart parser supporting instant import of hundreds of questions with options, answers, explanations, and multi-level folder/topic tagging.",
+        "Consecutive-accuracy tracking and Auto-Mastery engine that moves repeatedly solved questions into a Mastered list (with Auto and Admin-Review modes).",
+        "Timed mock tests (Subject-wise, Chapter-wise, Random, and Full Mock) with instant scorecards, accuracy analytics, and weak-topic identification.",
+      ],
+      challenges:
+        "Parsing messy pasted MCQ blocks reliably into structured options, answers, explanations, and nested topic folders while keeping consecutive-accuracy state consistent.",
+      lessons:
+        "Adaptive filtering turns static question banks into targeted practice; separating mastered items from active review loops saves learners significant prep time.",
+      statusNote: "Completed — source code and documentation available on GitHub.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "10",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

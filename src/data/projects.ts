@@ -452,8 +452,45 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "busyque",
     index: "08",
+    name: "BusyQue",
+    tagline: "Intelligent QR-Powered Queue & Virtual Waiting-List Platform",
+    status: "Completed",
+    type: "Full-Stack SaaS",
+    description:
+      "A multi-tenant SaaS platform that replaces physical waiting lines with app-free QR check-ins, real-time live token tracking, and a multi-counter operator cockpit for clinics, salons, and service counters.",
+    technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Supabase PostgreSQL", "Vercel"],
+    contribution:
+      "Full-stack SaaS architecture — atomic PostgreSQL RPC concurrency locking, Row-Level Security (RLS), operator cockpit, TV display board and subscription engine.",
+    visual: "qr",
+    liveUrl: "https://busyque.vercel.app",
+    liveLabel: "Live Demo",
+    accessNote: "Live demo available on Vercel; source repository is private.",
+    caseStudy: {
+      introduction:
+        "BusyQue is a multi-tenant SaaS platform that replaces crowded physical waiting lines with app-free QR check-ins, real-time live token tracking, and a multi-counter operator cockpit built for clinics, salons, and service counters.",
+      problem:
+        "Walk-in service businesses struggle with chaotic physical queues, manual token slips, and customers crowding reception desks because they have no live visibility into wait times or counter status.",
+      objective:
+        "Build a zero-app, real-time virtual queue platform with safe multi-tenant data isolation, concurrency-safe token numbering, and commercial subscription management.",
+      approach:
+        "Built with Next.js 16, React, TypeScript, and Tailwind CSS on Vercel, backed by Supabase PostgreSQL. Atomic PostgreSQL RPCs prevent duplicate token race conditions under concurrent check-ins, while strict Row-Level Security (RLS) isolates each tenant's counters, tokens, and license state.",
+      features: [
+        "Frictionless app-free QR check-in with dual operation modes (Self-Join & Reception Counter-Only) plus 10-digit mobile number token lookup.",
+        "Real-time operator cockpit with 1-tap ticket calling, audio chime alerts, fullscreen TV display board, and print-ready A4 QR poster generation.",
+        "Atomic PostgreSQL RPC concurrency locking, strict Supabase Row-Level Security (RLS), and a complete commercial subscription & license engine with a 7-day grace period.",
+      ],
+      challenges:
+        "Preventing race conditions during simultaneous QR check-ins and multi-counter ticket calling, while keeping the live TV display and mobile token tracker responsive in real time.",
+      lessons:
+        "Moving token sequencing into atomic PostgreSQL RPC functions eliminates concurrency bugs at the database layer instead of patching them in the UI.",
+      statusNote: "Completed — live demo deployed at busyque.vercel.app (private repository).",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "09",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

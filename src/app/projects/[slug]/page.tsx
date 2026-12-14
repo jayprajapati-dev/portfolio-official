@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const project = projects.find((p) => p.id === slug);
   if (!project) return { title: "Project not found" };
   return {
-    title: `${project.name} — Case Study`,
+    title: `${project.name} | Case Study`,
     description: `${project.tagline}. ${project.description}`,
     openGraph: {
       title: `${project.name} · Jay Prajapati`,
@@ -111,7 +111,7 @@ export default async function ProjectCaseStudyPage({ params }: Params) {
             </div>
             {/* no real screenshot on file yet — a stylised composition is shown and labelled as such */}
             <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em]" style={{ color: "var(--t-faint)" }}>
-              Stylised visual composition — a real product screenshot will replace this once captured.
+              Stylised visual composition, a real product screenshot will replace this once captured.
             </p>
           </Reveal>
         </div>
@@ -161,7 +161,7 @@ export default async function ProjectCaseStudyPage({ params }: Params) {
           <Reveal>
             <div className="mt-4 border p-4 font-mono text-[11px] leading-relaxed tracking-[0.04em]" style={{ borderColor: "#FF765E", borderRadius: "var(--r-md)" }}>
               <span style={{ color: "#FF765E" }}>ACCESS NOTE</span>
-              <span style={{ color: "var(--t-muted)" }}> — {project.accessNote}</span>
+              <span style={{ color: "var(--t-muted)" }}>: {project.accessNote}</span>
             </div>
           </Reveal>
         )}

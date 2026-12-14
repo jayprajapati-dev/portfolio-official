@@ -30,7 +30,7 @@ export default function Identity() {
                 <span className="mx-2 inline-block border-b-2 border-lime pb-0.5" style={{ borderColor: "#C8F36A" }}>
                   building software
                 </span>
-                — then looked at all that data moving through it and got curious about
+               : then looked at all that data moving through it and got curious about
                 <span className="mx-2 inline-block border-b-2 pb-0.5" style={{ borderColor: "#536DFF" }}>
                   what it means.
                 </span>
@@ -42,16 +42,16 @@ export default function Identity() {
                 <p>
                   I started with a Diploma in Information Technology at Government Polytechnic Palanpur,
                   finished it with an 8.14 CGPA, and carried that momentum into a B.E. at VSITR Kadi.
-                  In between, I spent a summer as a React.js intern at Sparks To Ideas — my first taste
+                  In between, I spent a summer as a React.js intern at Sparks To Ideas: my first taste
                   of shipping real software with a team.
                 </p>
                 <p>
                   Along the way I built products: a review-generation SaaS, a privacy-first document
-                  formatter, a PG management platform. I build heavily with AI tools — not as a shortcut,
+                  formatter, a PG management platform. I build heavily with AI tools, not as a shortcut,
                   but as a workflow I&apos;ve learned to direct, prompt and verify.
                 </p>
                 <p>
-                  Now I&apos;m steering towards data analytics — because the questions I most want to
+                  Now I&apos;m steering towards data analytics: because the questions I most want to
                   answer live in the data, not just the interface.
                 </p>
               </div>

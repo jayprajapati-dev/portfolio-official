@@ -24,11 +24,11 @@ export const education: Education[] = [
     degree: "Diploma in Information Technology",
     institution: "Government Polytechnic, Palanpur",
     period: `${careerPeriods.diploma} · CGPA 8.14 / 10`,
-    detail: "Engineering foundation — programming, databases, networking and systems fundamentals.",
+    detail: "Engineering foundation: programming, databases, networking and systems fundamentals.",
     status: "Completed",
   },
   {
-    degree: "B.E. — Information Technology",
+    degree: "B.E. in Information Technology",
     institution: "Vidush Somany Institute of Technology & Research (VSITR), Kadi",
     period: careerPeriods.be,
     detail: "Building on the diploma foundation while focusing final-year energy on data analytics and cloud.",

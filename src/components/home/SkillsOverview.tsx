@@ -22,7 +22,7 @@ export default function SkillsOverview() {
 
         <Reveal>
           <p className="mb-12 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            Seven honest categories — from daily-driver skills to goals on the analytics roadmap.
+            Seven honest categories, from daily-driver skills to goals on the analytics roadmap.
             The full constellation with per-node detail lives on the Skills page.
           </p>
         </Reveal>

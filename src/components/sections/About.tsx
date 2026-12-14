@@ -15,7 +15,7 @@ export default function About() {
           <div className="lg:col-span-7">
             <Reveal>
               <p className="font-display text-xl font-medium leading-[1.35] tracking-tight text-balance md:text-2xl">
-                I&apos;m Jay Prajapati — a final-stage IT engineering student in Gujarat who has spent the
+                I&apos;m Jay Prajapati, a final-stage IT engineering student in Gujarat who has spent the
                 last few years shipping real software, and is now pointing the same energy at data.
               </p>
             </Reveal>
@@ -23,14 +23,14 @@ export default function About() {
             <Reveal delay={0.12}>
               <div className="mt-8 space-y-5 text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
                 <p>
-                  What I enjoy building: tools that remove daily friction — a formatter that keeps
+                  What I enjoy building: tools that remove daily friction, a formatter that keeps
                   people&apos;s IDs off random servers, a platform that replaces a PG owner&apos;s paper
                   register, a portal that gathers a college&apos;s scattered notices into one place. Small
                   scope, finished properly.
                 </p>
                 <p>
                   My learning mindset is straightforward: build the real thing, break it, read the error,
-                  understand it. AI tools accelerate that loop massively — but I stay the engineer inside
+                  understand it. AI tools accelerate that loop massively, but I stay the engineer inside
                   it, because the judgment of what to build and whether it actually works can&apos;t be
                   delegated.
                 </p>
@@ -81,7 +81,7 @@ export default function About() {
 
                 {/* internship */}
                 <div className="border p-6" style={{ borderColor: "#C8F36A", borderRadius: "var(--r-lg)" }}>
-                  <div className="sec-label mb-4" style={{ color: "#C8F36A" }}>Internship — the one that&apos;s real</div>
+                  <div className="sec-label mb-4" style={{ color: "#C8F36A" }}>Internship: the one that&apos;s real</div>
                   <div className="flex items-baseline justify-between">
                     <h3 className="font-display text-lg font-semibold">{internship.role}</h3>
                     <span className="font-mono text-[11px]" style={{ color: "var(--t-faint)" }}>{internship.period}</span>
@@ -99,7 +99,7 @@ export default function About() {
 
                 {/* roadmap mini */}
                 <div className="border p-6" style={{ borderColor: "var(--line)", borderRadius: "var(--r-lg)" }}>
-                  <div className="sec-label mb-4">Analytics roadmap — in progress</div>
+                  <div className="sec-label mb-4">Analytics roadmap: in progress</div>
                   <div className="flex flex-wrap gap-2">
                     {analyticsRoadmap.map((r, i) => (
                       <span key={r} className="chip">

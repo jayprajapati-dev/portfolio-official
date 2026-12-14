@@ -120,7 +120,7 @@ export default function ProjectCard({ project, flip }: ProjectCardProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn px-5"
-                aria-label={`${project.liveLabel ?? "Live"} — opens in a new tab`}
+                aria-label={`${project.liveLabel ?? "Live"}: opens in a new tab`}
               >
                 <Globe size={14} /> {project.liveLabel ?? "Live"}
               </a>

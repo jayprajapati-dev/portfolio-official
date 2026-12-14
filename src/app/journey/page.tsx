@@ -10,7 +10,7 @@ import { analyticsRoadmap, cloudRoadmap } from "@/data/profile";
 export const metadata: Metadata = {
   title: "Journey",
   description:
-    "Jay Prajapati's learning and career journey — diploma at Government Polytechnic Palanpur, React.js internship, B.E. IT, product building, and the transition towards Data Analytics and Cloud.",
+    "Jay Prajapati's learning and career journey: diploma at Government Polytechnic Palanpur, React.js internship, B.E. IT, product building, and the transition towards Data Analytics and Cloud.",
 };
 
 export default function JourneyPage() {
@@ -20,7 +20,7 @@ export default function JourneyPage() {
         number="04"
         label="Journey"
         title="Learning & career path."
-        lead="From a diploma in Palanpur through a React internship and product building — to a deliberate turn towards data analytics and cloud engineering."
+        lead="From a diploma in Palanpur through a React internship and product building: to a deliberate turn towards data analytics and cloud engineering."
       />
       <Journey />
       <Cloud />
@@ -44,7 +44,7 @@ export default function JourneyPage() {
                 <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">Data Analytics</h3>
                 <p className="mt-3 text-[14px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
                   Current truth: Excel, SQL, Python and Power BI at basic introductory understanding.
-                  The structured roadmap below is the direction — not a completed curriculum. No
+                  The structured roadmap below is the direction, not a completed curriculum. No
                   finished courses or certificates claimed yet.
                 </p>
                 <ol className="mt-6 space-y-3">
@@ -75,7 +75,7 @@ export default function JourneyPage() {
                 <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">Cloud Engineering</h3>
                 <p className="mt-3 text-[14px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
                   Understanding how modern infrastructure works so analytics and products can be
-                  deployed and scaled — AWS, Linux, Docker, networking. Exploration, not professional
+                  deployed and scaled: AWS, Linux, Docker, networking. Exploration, not professional
                   experience.
                 </p>
                 <ol className="mt-6 space-y-3">

@@ -107,7 +107,7 @@ export default function ProjectScreenshots({ shots }: ProjectScreenshotsProps) {
             <b style={{ color: "#536DFF" }}>Screens</b> Real product screenshots
           </span>
           <span className="font-mono text-[10px] uppercase tracking-[0.16em]" style={{ color: "var(--t-faint)" }}>
-            {shots.length} {shots.length === 1 ? "shot" : "shots"} — click to enlarge
+            {shots.length} {shots.length === 1 ? "shot" : "shots"}: click to enlarge
           </span>
         </div>
       </Reveal>

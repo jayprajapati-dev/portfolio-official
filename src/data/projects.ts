@@ -12,20 +12,20 @@ export const projects: Project[] = [
     description:
       "An AI-powered review generation platform using QR workflows and Google Business Profile integration, with an admin panel for prompt management.",
     technologies: ["Next.js", "TypeScript", "AI APIs", "Google Business Profile", "QR Workflows"],
-    contribution: "Product design, development and prompt engineering — built as an independent SaaS initiative.",
+    contribution: "Product design, development and prompt engineering, built as an independent SaaS initiative.",
     visual: "qr",
     screenshots: [
       {
         src: "/screenshots/choose-review/01-website.jpeg",
-        alt: "ChooseReview.com landing page — hero headline “Automate Google Reviews with AI Precision” with Get Started Free call to action",
-        caption: "Landing page — hero with the “Automate Google Reviews with AI Precision” headline and Get Started Free CTA.",
+        alt: "ChooseReview.com landing page: hero headline “Automate Google Reviews with AI Precision” with Get Started Free call to action",
+        caption: "Landing page: hero with the “Automate Google Reviews with AI Precision” headline and Get Started Free CTA.",
         width: 1600,
         height: 900,
       },
       {
         src: "/screenshots/choose-review/02-features.jpeg",
-        alt: "ChooseReview.com features section — cards for Smart AI Review Generation, Google Business Integration and QR Code Campaigns",
-        caption: "Features section — Smart AI Review Generation, Google Business Integration and QR Code Campaigns.",
+        alt: "ChooseReview.com features section: cards for Smart AI Review Generation, Google Business Integration and QR Code Campaigns",
+        caption: "Features section: Smart AI Review Generation, Google Business Integration and QR Code Campaigns.",
         width: 1600,
         height: 900,
       },
@@ -36,13 +36,13 @@ export const projects: Project[] = [
       "The website is live, but public login/registration is intentionally not enabled yet due to Google policy considerations. It is not a publicly usable SaaS product at this stage.",
     caseStudy: {
       introduction:
-        "ChooseReview.com is an ongoing SaaS product that helps local businesses collect more authentic customer reviews. Customers scan a QR code, and a guided AI-assisted flow helps them write a genuinely better review — which then flows towards their Google Business Profile.",
+        "ChooseReview.com is an ongoing SaaS product that helps local businesses collect more authentic customer reviews. Customers scan a QR code, and a guided AI-assisted flow helps them write a genuinely better review: which then flows towards their Google Business Profile.",
       problem:
         "Small businesses struggle to collect reviews: satisfied customers forget, unhappy ones don't. Generic review requests get ignored, and businesses have no systematic way to improve review quality or volume.",
       objective:
-        "Build a lightweight, affordable review-generation workflow — QR-based entry, AI-assisted review writing, and centralised control for the business owner.",
+        "Build a lightweight, affordable review-generation workflow: QR-based entry, AI-assisted review writing, and centralised control for the business owner.",
       approach:
-        "I designed the product around a simple QR-to-review funnel, integrated the Google Business Profile API for review flow, and built an admin panel where I manage and tune the prompts that guide review writing. Development has been AI-assisted throughout — I plan, prompt, review and refine what the tools generate.",
+        "I designed the product around a simple QR-to-review funnel, integrated the Google Business Profile API for review flow, and built an admin panel where I manage and tune the prompts that guide review writing. Development has been AI-assisted throughout: I plan, prompt, review and refine what the tools generate.",
       features: [
         "QR-code workflow that routes customers to a guided review experience",
         "AI-assisted review generation driven by centrally managed prompts",
@@ -50,45 +50,45 @@ export const projects: Project[] = [
         "Admin prompt management system",
       ],
       challenges:
-        "Designing prompts that genuinely help customers express real opinions — without writing fake reviews. Balancing automation with authenticity is the core product challenge.",
+        "Designing prompts that genuinely help customers express real opinions, without writing fake reviews. Balancing automation with authenticity is the core product challenge.",
       lessons:
         "Prompt quality is a product feature, not a technical detail. Building a SaaS from zero teaches product scoping: every added feature must survive the 'will this ship?' test.",
       statusNote:
-        "Completed — the website choosereview.com is live, though public login/registration is intentionally disabled due to strict Google policy considerations. No user metrics are claimed.",
+        "Completed, the website choosereview.com is live, though public login/registration is intentionally disabled due to strict Google policy considerations. No user metrics are claimed.",
     },
   },
   {
     id: "pastedocs",
     index: "02",
     name: "Paste-Docs",
-    tagline: "Offline photo & ID formatter — zero upload",
+    tagline: "Offline photo & ID formatter: zero upload",
     status: "Completed",
     type: "Privacy Tool",
     categories: ["Privacy & Client-Side", "Student & Gov"],
     description:
-      "A privacy-focused formatter that instantly prepares photos and IDs for admission or government portals — 100% offline, zero server uploads, no account needed.",
+      "A privacy-focused formatter that instantly prepares photos and IDs for admission or government portals: 100% offline, zero server uploads, no account needed.",
     technologies: ["TypeScript", "Offline Processing", "Privacy-first Architecture"],
     contribution: "Complete design and implementation as a finished, working tool.",
     visual: "privacy",
     screenshots: [
       {
         src: "/screenshots/paste-docs/01-home.jpeg",
-        alt: "PasteDocs landing page — “Any Document to Any Requirement” headline with the drag-and-drop upload zone and 100% client-side badge",
-        caption: "Landing page — “Any Document to Any Requirement” with the upload dropzone and 100% client-side badge.",
+        alt: "PasteDocs landing page: “Any Document to Any Requirement” headline with the drag-and-drop upload zone and 100% client-side badge",
+        caption: "Landing page: “Any Document to Any Requirement” with the upload dropzone and 100% client-side badge.",
         width: 1600,
         height: 900,
       },
       {
         src: "/screenshots/paste-docs/02-upload.jpeg",
-        alt: "PasteDocs tool screen — uploaded file list with the requirements text field and Process Now button",
-        caption: "Tool screen — uploaded file list, requirements field and the Process Now action.",
+        alt: "PasteDocs tool screen: uploaded file list with the requirements text field and Process Now button",
+        caption: "Tool screen: uploaded file list, requirements field and the Process Now action.",
         width: 1600,
         height: 900,
       },
       {
         src: "/screenshots/paste-docs/03-processed.jpeg",
-        alt: "PasteDocs tool screen — detected requirements shown as chips: JPEG format, max 500 KB, 500x500 px dimensions",
-        caption: "Detected requirements — format, size and dimension chips parsed from the pasted rules.",
+        alt: "PasteDocs tool screen: detected requirements shown as chips: JPEG format, max 500 KB, 500x500 px dimensions",
+        caption: "Detected requirements: format, size and dimension chips parsed from the pasted rules.",
         width: 1600,
         height: 900,
       },
@@ -98,16 +98,16 @@ export const projects: Project[] = [
     liveLabel: "Live Demo",
     caseStudy: {
       introduction:
-        "Paste-Docs solves a tedious everyday problem: formatting photos and documents to the exact specifications of Indian admission and government portals — entirely in the browser.",
+        "Paste-Docs solves a tedious everyday problem: formatting photos and documents to the exact specifications of Indian admission and government portals: entirely in the browser.",
       problem:
-        "Every portal demands different photo dimensions, file sizes and formats. Users end up with random online tools that upload their IDs to unknown servers — a real privacy risk for personal documents.",
+        "Every portal demands different photo dimensions, file sizes and formats. Users end up with random online tools that upload their IDs to unknown servers, a real privacy risk for personal documents.",
       objective:
         "Build a zero-upload formatter: paste the rules, get the correctly sized file instantly, and keep the document on the user's device at all times.",
       approach:
-        "I kept every processing step client-side and offline: no account, no upload, no server-side storage. The interface follows the 'paste the rules, we do the rest' principle — the user enters portal requirements and the tool outputs a compliant file.",
+        "I kept every processing step client-side and offline: no account, no upload, no server-side storage. The interface follows the 'paste the rules, we do the rest' principle, the user enters portal requirements and the tool outputs a compliant file.",
       features: [
         "Instant photo and ID formatting for portal specifications",
-        "100% offline processing — nothing leaves the device",
+        "100% offline processing, nothing leaves the device",
         "No account or sign-up required",
         "Zero-upload privacy architecture",
       ],
@@ -115,7 +115,7 @@ export const projects: Project[] = [
         "Handling varied portal rules (dimensions, compression, formats) with a single simple interface, while guaranteeing that no network request ever carries user data.",
       lessons:
         "Privacy can be the core feature, not a marketing line. Finishing a small tool completely taught me more about shipping than starting five big ones.",
-      statusNote: "Completed — live at pastedocs.vercel.app and publicly available on GitHub.",
+      statusNote: "Completed, live at pastedocs.vercel.app and publicly available on GitHub.",
     },
   },
   {
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     type: "Web Platform",
     categories: ["Privacy & Client-Side", "Full-Stack & SaaS"],
     description:
-      "A free, privacy-first, all-in-one online utilities platform — 274+ tools across 13 categories, from PDF and image tools to developer utilities, calculators, SEO tools, AI prompt libraries and file converters. Core tools run entirely in the browser.",
+      "A free, privacy-first, all-in-one online utilities platform: 274+ tools across 13 categories, from PDF and image tools to developer utilities, calculators, SEO tools, AI prompt libraries and file converters. Core tools run entirely in the browser.",
     technologies: [
       "React 19",
       "TypeScript",
@@ -136,84 +136,84 @@ export const projects: Project[] = [
       "Browser Web APIs (Canvas, Web Crypto, Web Workers)",
     ],
     contribution:
-      "Product design and implementation — tools, categories, searchable directory and interface.",
+      "Product design and implementation: tools, categories, searchable directory and interface.",
     visual: "tools",
     screenshots: [
       {
         src: "/screenshots/aura-tools/1.png",
-        alt: "AuraTools landing page — “Every Online Tool You Need, Built for Speed & Privacy” hero with tool search bar and Top Picks",
-        caption: "Landing page — “Every Online Tool You Need, Built for Speed & Privacy” hero with live search and Top Picks.",
+        alt: "AuraTools landing page: “Every Online Tool You Need, Built for Speed & Privacy” hero with tool search bar and Top Picks",
+        caption: "Landing page: “Every Online Tool You Need, Built for Speed & Privacy” hero with live search and Top Picks.",
         width: 1921,
         height: 898,
       },
       {
         src: "/screenshots/aura-tools/2.png",
-        alt: "AuraTools Tools Directory — category filter pills and utility cards including Word Counter, JSON Formatter and Password Generator",
-        caption: "Tools Directory — category filter pills and quick-launch cards for popular client-side utilities.",
+        alt: "AuraTools Tools Directory: category filter pills and utility cards including Word Counter, JSON Formatter and Password Generator",
+        caption: "Tools Directory: category filter pills and quick-launch cards for popular client-side utilities.",
         width: 1921,
         height: 898,
       },
       {
         src: "/screenshots/aura-tools/3.png",
-        alt: "AuraTools Browse by Category section — 13 tool suites and 100% In-Browser Privacy, Instant Execution and Dual Currency Engine cards",
-        caption: "Browse by Category — 13 specialized tool suites with in-browser WebAssembly privacy and dual currency support.",
+        alt: "AuraTools Browse by Category section: 13 tool suites and 100% In-Browser Privacy, Instant Execution and Dual Currency Engine cards",
+        caption: "Browse by Category: 13 specialized tool suites with in-browser WebAssembly privacy and dual currency support.",
         width: 1921,
         height: 898,
       },
       {
         src: "/screenshots/aura-tools/4.png",
-        alt: "AuraTools footer — Popular Tools, Categories, Explore & Legal links and 100% Client-Side Privacy badge",
-        caption: "Footer navigation — Popular Tools, Categories, Explore & Legal directory with 100% Client-Side Privacy badge.",
+        alt: "AuraTools footer: Popular Tools, Categories, Explore & Legal links and 100% Client-Side Privacy badge",
+        caption: "Footer navigation: Popular Tools, Categories, Explore & Legal directory with 100% Client-Side Privacy badge.",
         width: 1921,
         height: 898,
       },
       {
         src: "/screenshots/aura-tools/5.png",
-        alt: "AuraTools individual tool page — Add PDF Watermark dropzone, usage instructions, key features, FAQs and Related Tools",
-        caption: "Individual tool page — Add PDF Watermark with drag-and-drop zone, step-by-step guide, FAQs and related tools.",
+        alt: "AuraTools individual tool page: Add PDF Watermark dropzone, usage instructions, key features, FAQs and Related Tools",
+        caption: "Individual tool page: Add PDF Watermark with drag-and-drop zone, step-by-step guide, FAQs and related tools.",
         width: 1921,
         height: 3249,
       },
       {
         src: "/screenshots/aura-tools/6.png",
-        alt: "AuraTools All Tools directory — search bar, Category Grouped vs Flat Grid (274) toggle and grouped utility cards",
-        caption: "All Tools directory — searchable 274-tool catalog with Category Grouped and Flat Grid views.",
+        alt: "AuraTools All Tools directory: search bar, Category Grouped vs Flat Grid (274) toggle and grouped utility cards",
+        caption: "All Tools directory: searchable 274-tool catalog with Category Grouped and Flat Grid views.",
         width: 1921,
         height: 898,
       },
     ],
     accessNote:
-      "Completed — not publicly hosted yet due to domain/hosting cost and other considerations. This case study documents the platform alongside its real interface screenshots.",
+      "Completed, not publicly hosted yet due to domain/hosting cost and other considerations. This case study documents the platform alongside its real interface screenshots.",
     caseStudy: {
       introduction:
-        "AuraTools is a free, privacy-first, all-in-one online utilities platform. It provides 274+ tools across 13 categories — PDF tools, image tools, text & writing, developer utilities, calculators, SEO & web utilities, AI image/video prompts, article & writing prompts, website development prompts, social media tools, file converters and general utilities.",
+        "AuraTools is a free, privacy-first, all-in-one online utilities platform. It provides 274+ tools across 13 categories: PDF tools, image tools, text & writing, developer utilities, calculators, SEO & web utilities, AI image/video prompts, article & writing prompts, website development prompts, social media tools, file converters and general utilities.",
       problem:
-        "Everyday digital chores — converting a file, resizing an image, cleaning text, checking SEO parameters — usually mean juggling scattered websites full of ads, sign-up walls and tools that quietly upload your files to third-party servers.",
+        "Everyday digital chores: converting a file, resizing an image, cleaning text, checking SEO parameters: usually mean juggling scattered websites full of ads, sign-up walls and tools that quietly upload your files to third-party servers.",
       objective:
         "Build one free platform where everyday utilities work instantly in the browser: no account, no uploads, no third-party paid APIs for the core tools.",
       approach:
-        "I built AuraTools with React 19, TypeScript, Vite and Tailwind CSS, and kept core processing on the client using browser Web APIs — Canvas for image work, Web Crypto, Web Workers and FileReader for file handling. The platform is organised as a searchable tools directory with category-based browsing, and every tool has its own page with instructions, features, FAQs and related tools. It ships a responsive interface with dark and light themes.",
+        "I built AuraTools with React 19, TypeScript, Vite and Tailwind CSS, and kept core processing on the client using browser Web APIs: Canvas for image work, Web Crypto, Web Workers and FileReader for file handling. The platform is organised as a searchable tools directory with category-based browsing, and every tool has its own page with instructions, features, FAQs and related tools. It ships a responsive interface with dark and light themes.",
       features: [
         "274+ tools across 13 categories",
-        "Client-side browser processing — files stay on the device",
+        "Client-side browser processing: files stay on the device",
         "No account required, no third-party paid APIs for core tools",
         "Searchable tools directory with category-based browsing",
         "Individual tool pages with instructions, features and FAQs",
         "Responsive interface with dark and light themes",
       ],
       challenges:
-        "Keeping 274+ tools consistent — each with its own page, instructions and behaviour — while staying performant in the browser. Privacy is an architectural constraint, not a checkbox: it means rethinking tools so they never depend on server-side processing.",
+        "Keeping 274+ tools consistent: each with its own page, instructions and behaviour, while staying performant in the browser. Privacy is an architectural constraint, not a checkbox: it means rethinking tools so they never depend on server-side processing.",
       lessons:
         "Browser Web APIs (Canvas, Web Crypto, Web Workers) can replace paid server-side services for most utility tasks. Doing one thing well 274 times requires a disciplined, repeatable tool structure.",
       statusNote:
-        "Completed — 274+ tools across 13 categories are built, though not publicly hosted yet due to domain cost and other considerations. No user numbers, traffic, revenue or awards are claimed.",
+        "Completed: 274+ tools across 13 categories are built, though not publicly hosted yet due to domain cost and other considerations. No user numbers, traffic, revenue or awards are claimed.",
     },
   },
   {
     id: "metacleanr",
     index: "04",
     name: "Free Metadata Remover",
-    tagline: "MetaCleanr — 100% client-side photo & video metadata remover",
+    tagline: "MetaCleanr: 100% client-side photo & video metadata remover",
     status: "Completed",
     type: "Privacy Tool",
     categories: ["Privacy & Client-Side"],
@@ -227,48 +227,48 @@ export const projects: Project[] = [
       "Browser File APIs",
     ],
     contribution:
-      "Complete product design and client-side implementation — metadata stripping studio, batch ZIP export, guides and FAQ.",
+      "Complete product design and client-side implementation: metadata stripping studio, batch ZIP export, guides and FAQ.",
     visual: "privacy",
     screenshots: [
       {
         src: "/screenshots/metacleanr-client-side/1.png",
-        alt: "MetaCleanr Free Metadata Remover hero — drag-and-drop studio supporting up to 20 images or videos locally in the browser",
-        caption: "Studio hero — drag-and-drop upload for up to 20 images or videos (PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4, MOV) with 100% local processing.",
+        alt: "MetaCleanr Free Metadata Remover hero: drag-and-drop studio supporting up to 20 images or videos locally in the browser",
+        caption: "Studio hero: drag-and-drop upload for up to 20 images or videos (PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4, MOV) with 100% local processing.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/metacleanr-client-side/2.png",
-        alt: "MetaCleanr Why Use This Tool section — cards for Remove AI Labels, Protect Your Privacy and Zero Quality Loss",
-        caption: "Why Use This Tool — Remove AI Labels, Protect Your Privacy (GPS & camera EXIF), and Zero Quality Loss.",
+        alt: "MetaCleanr Why Use This Tool section: cards for Remove AI Labels, Protect Your Privacy and Zero Quality Loss",
+        caption: "Why Use This Tool: Remove AI Labels, Protect Your Privacy (GPS & camera EXIF), and Zero Quality Loss.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/metacleanr-client-side/3.png",
-        alt: "MetaCleanr How It Works section — 3-step workflow: Upload up to 20 files, Clean locally in browser, Download individually or as ZIP",
-        caption: "How It Works — 3-step local workflow with batch cleaning and individual or ZIP download.",
+        alt: "MetaCleanr How It Works section: 3-step workflow: Upload up to 20 files, Clean locally in browser, Download individually or as ZIP",
+        caption: "How It Works: 3-step local workflow with batch cleaning and individual or ZIP download.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/metacleanr-client-side/4.png",
-        alt: "MetaCleanr Screenshot vs Our Tool comparison — 100% Original Quality, Instant container-level byte stripping and Batch Support",
-        caption: "Screenshot vs Our Tool — container-level byte stripping preserves 100% original quality without re-encoding pixels.",
+        alt: "MetaCleanr Screenshot vs Our Tool comparison: 100% Original Quality, Instant container-level byte stripping and Batch Support",
+        caption: "Screenshot vs Our Tool: container-level byte stripping preserves 100% original quality without re-encoding pixels.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/metacleanr-client-side/5.png",
-        alt: "MetaCleanr Why Platforms Label AI Content guide — explaining C2PA Content Credentials and IPTC digital source tags",
-        caption: "Platform provenance guide — explains C2PA Content Credentials and IPTC tags read by social platforms.",
+        alt: "MetaCleanr Why Platforms Label AI Content guide: explaining C2PA Content Credentials and IPTC digital source tags",
+        caption: "Platform provenance guide: explains C2PA Content Credentials and IPTC tags read by social platforms.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/metacleanr-client-side/6.png",
-        alt: "MetaCleanr Frequently Asked Questions — accordion covering batch limits, quality preservation, video support and privacy",
-        caption: "Frequently Asked Questions — answers on batch limits (20 files, 50 MB each), video support, and quality preservation.",
+        alt: "MetaCleanr Frequently Asked Questions: accordion covering batch limits, quality preservation, video support and privacy",
+        caption: "Frequently Asked Questions: answers on batch limits (20 files, 50 MB each), video support, and quality preservation.",
         width: 1921,
         height: 852,
       },
@@ -280,13 +280,13 @@ export const projects: Project[] = [
       introduction:
         "Free Metadata Remover (MetaCleanr) is a 100% client-side privacy tool that strips hidden EXIF, GPS location, camera info, and AI provenance metadata (such as C2PA Content Credentials and IPTC tags) from photos and videos directly in the browser.",
       problem:
-        "Photos and videos carry invisible metadata — GPS coordinates, device models, edit history, and AI provenance tags — that social platforms scan or expose. Taking a screenshot to strip metadata degrades resolution and re-compresses pixels, while server-based cleaners require uploading private media.",
+        "Photos and videos carry invisible metadata: GPS coordinates, device models, edit history, and AI provenance tags: that social platforms scan or expose. Taking a screenshot to strip metadata degrades resolution and re-compresses pixels, while server-based cleaners require uploading private media.",
       objective:
         "Deliver a fast, zero-upload metadata cleaner that removes container-level metadata in the browser with zero quality loss, supporting both images and videos in batches.",
       approach:
         "Built around container-level byte stripping in the browser so pixels are never re-encoded and files never leave the user's device. Supports batch processing up to 20 files (max 50 MB each) across PNG, JPEG, WebP, GIF, TIFF, HEIC, AVIF, MP4 and MOV, with individual or ZIP export.",
       features: [
-        "100% client-side processing — files never leave the user's device",
+        "100% client-side processing: files never leave the user's device",
         "Container-level byte stripping with zero pixel re-encoding or quality loss",
         "Removes EXIF, GPS location, camera details, and AI edit-history/C2PA tags",
         "Batch support for up to 20 images or videos (up to 50 MB each) with ZIP export",
@@ -297,7 +297,7 @@ export const projects: Project[] = [
         "Stripping metadata cleanly across diverse image and video container formats in the browser without re-encoding media streams or degrading visual quality.",
       lessons:
         "Container-level byte manipulation in browser APIs gives users true privacy and lossless speed that screenshot workarounds or server-side tools cannot match.",
-      statusNote: "Completed — live at metacleanr-client-side.vercel.app and available on GitHub.",
+      statusNote: "Completed, live at metacleanr-client-side.vercel.app and available on GitHub.",
     },
   },
   {
@@ -321,20 +321,20 @@ export const projects: Project[] = [
       "Vercel",
     ],
     contribution:
-      "Full-Stack Developer / Project Developer — multi-property schema with Row Level Security, financial workflows, owner dashboard and UI.",
+      "Full-Stack Developer / Project Developer: multi-property schema with Row Level Security, financial workflows, owner dashboard and UI.",
     visual: "property",
     screenshots: [
       {
         src: "/screenshots/pg-manage-ss/ss-desktop.png",
-        alt: "PG & Hostel Management SaaS desktop owner dashboard — Deep Teal sidebar navigation, bed occupancy metrics, Today's Tasks and floor-by-floor Bed Overview map",
-        caption: "Desktop owner dashboard — multi-property selector, occupancy & pending rent KPIs, Today's Tasks, and floor-by-floor Bed Overview.",
+        alt: "PG & Hostel Management SaaS desktop owner dashboard: Deep Teal sidebar navigation, bed occupancy metrics, Today's Tasks and floor-by-floor Bed Overview map",
+        caption: "Desktop owner dashboard: multi-property selector, occupancy & pending rent KPIs, Today's Tasks, and floor-by-floor Bed Overview.",
         width: 1921,
         height: 852,
       },
       {
         src: "/screenshots/pg-manage-ss/ss-mobile.png",
-        alt: "PG & Hostel Management SaaS mobile dashboard view — responsive property switcher, 2x2 occupancy and rent KPI grid, Today's Tasks and bottom navigation bar",
-        caption: "Mobile responsive view — compact occupancy & rent KPI grid, Today's Tasks, and bottom navigation bar (Home, Beds, Tenants, Rent, More).",
+        alt: "PG & Hostel Management SaaS mobile dashboard view: responsive property switcher, 2x2 occupancy and rent KPI grid, Today's Tasks and bottom navigation bar",
+        caption: "Mobile responsive view: compact occupancy & rent KPI grid, Today's Tasks, and bottom navigation bar (Home, Beds, Tenants, Rent, More).",
         width: 520,
         height: 852,
       },
@@ -343,12 +343,12 @@ export const projects: Project[] = [
     liveUrl: "https://havelipgmanager.vercel.app/",
     liveLabel: "Preview",
     accessNote:
-      "Completed build — live preview is deployed on Vercel; backend configuration is set up for demonstration rather than commercial public launch.",
+      "Completed build, live preview is deployed on Vercel; backend configuration is set up for demonstration rather than commercial public launch.",
     caseStudy: {
       introduction:
         "This PG and Hostel Management SaaS is designed to replace scattered paper registers and spreadsheets with one structured platform. Built around a calm Deep Teal (#134E4A), Warm Sand (#FAF9F6) and Amber (#F59E0B) interface, it keeps daily property operations, tenant stay records and finances clear.",
       problem:
-        "PG and hostel owners often manage rooms, bed availability, rent dues, security deposits, expenses and checkout settlements across paper notebooks and disconnected spreadsheets — leading to missed follow-ups, calculation errors and no unified view across properties.",
+        "PG and hostel owners often manage rooms, bed availability, rent dues, security deposits, expenses and checkout settlements across paper notebooks and disconnected spreadsheets: leading to missed follow-ups, calculation errors and no unified view across properties.",
       objective:
         "Create a multi-property SaaS platform where owners can track rooms, floors and beds, manage tenant stay history, automate monthly rent invoices and deposit settlements, and export clean financial reports.",
       approach:
@@ -364,7 +364,7 @@ export const projects: Project[] = [
       lessons:
         "Designing relational constraints and RLS policies early prevents multi-tenant data leaks. Financial workflows like rent invoices, deposits and checkout settlements require clear state transitions from day one.",
       statusNote:
-        "Completed — preview live on Vercel and source code available on GitHub.",
+        "Completed, preview live on Vercel and source code available on GitHub.",
     },
   },
   {
@@ -379,20 +379,20 @@ export const projects: Project[] = [
       "A 100% offline, privacy-first desktop voice assistant that turns local Excel (.xlsx) files into a smart multilingual Q&A search engine supporting English, Hindi, and Gujarati without cloud APIs.",
     technologies: ["Python", "Pandas", "OpenPyXL", "Vosk STT", "eSpeak-NG", "Tkinter"],
     contribution:
-      "Complete desktop application — Excel column-mapping engine, multilingual Vosk STT & offline TTS pipeline, and standalone .exe packaging.",
+      "Complete desktop application: Excel column-mapping engine, multilingual Vosk STT & offline TTS pipeline, and standalone .exe packaging.",
     visual: "academic",
     screenshots: [
       {
         src: "/screenshots/offline-excel-voice-assistant/1.jpeg",
-        alt: "Offline Excel Voice Assistant main window — offline status indicator, loaded qa_data.xlsx database, Hindi voice selector, and spoken Q&A panels",
-        caption: "Main desktop interface — 100% offline status, loaded Excel database info, language selector (English/Hindi/Gujarati), and spoken Q&A.",
+        alt: "Offline Excel Voice Assistant main window: offline status indicator, loaded qa_data.xlsx database, Hindi voice selector, and spoken Q&A panels",
+        caption: "Main desktop interface: 100% offline status, loaded Excel database info, language selector (English/Hindi/Gujarati), and spoken Q&A.",
         width: 1600,
         height: 900,
       },
       {
         src: "/screenshots/offline-excel-voice-assistant/2.png",
-        alt: "Offline Excel Voice Assistant Settings dialog — Excel file & sheet selector, Question/Answer column mapping, and fuzzy matching threshold",
-        caption: "Settings & Column Mapping — dynamic Excel sheet selection, multi-column Question/Answer mapping, and fuzzy match threshold.",
+        alt: "Offline Excel Voice Assistant Settings dialog: Excel file & sheet selector, Question/Answer column mapping, and fuzzy matching threshold",
+        caption: "Settings & Column Mapping: dynamic Excel sheet selection, multi-column Question/Answer mapping, and fuzzy match threshold.",
         width: 478,
         height: 537,
       },
@@ -417,7 +417,7 @@ export const projects: Project[] = [
         "Bundling heavy offline Vosk language models and eSpeak-NG subprocess audio synthesis cleanly into a portable PyInstaller build, while supporting arbitrary Excel column layouts.",
       lessons:
         "Offline-first data tools unlock privacy-sensitive use cases where cloud APIs are a non-starter. Dynamic schema mapping makes a technical Python utility usable by non-technical Excel users.",
-      statusNote: "Completed — source code and standalone build documentation available on GitHub.",
+      statusNote: "Completed, source code and standalone build documentation available on GitHub.",
     },
   },
   {
@@ -432,7 +432,7 @@ export const projects: Project[] = [
       "A production-grade, automated 9:16 vertical video engine built with Remotion, React, TypeScript, and Edge TTS that generates technical explainer reels and bilingual storytelling shorts with zero manual timeline editing.",
     technologies: ["Remotion", "React", "TypeScript", "Python", "Edge TTS"],
     contribution:
-      "Complete programmatic video pipeline — rigged SVG avatar, Python phonetic speech normalizer, procedural 92 BPM audio engine and Remotion composition.",
+      "Complete programmatic video pipeline: rigged SVG avatar, Python phonetic speech normalizer, procedural 92 BPM audio engine and Remotion composition.",
     visual: "desktop",
     repoUrl: "https://github.com/jayprajapati-dev/ai-creator-video-engine",
     repoLabel: "View Source / Docs",
@@ -442,7 +442,7 @@ export const projects: Project[] = [
       problem:
         "Creating consistent technical reels and bilingual shorts manually in video editors is slow, and standard TTS engines mispronounce developer terms like Next.js, Claude 3.5, DeepSeek, or GPT-4o while lacking frame-accurate audio ducking and avatar lip-sync.",
       objective:
-        "Automate the full short-form production pipeline — from phonetic text normalization and Edge TTS synthesis to procedural background beats, SFX ducking, and a phoneme-synced SVG creator avatar in Remotion.",
+        "Automate the full short-form production pipeline, from phonetic text normalization and Edge TTS synthesis to procedural background beats, SFX ducking, and a phoneme-synced SVG creator avatar in Remotion.",
       approach:
         "Combined a Python preprocessing pipeline (phonetic normalizer + Edge TTS + procedural 92 BPM chill-hop beat synthesizer + frame-accurate audio ducking and manifest generation) with a Remotion + React + TypeScript composition featuring a modular rigged SVG avatar.",
       features: [
@@ -455,7 +455,7 @@ export const projects: Project[] = [
       lessons:
         "Generating a deterministic timing manifest in Python before Remotion renders decouples speech/audio synthesis from React frame rendering and keeps renders reproducible.",
       statusNote:
-        "Completed — runs locally via Remotion Studio and CLI rendering scripts; full source and documentation available on GitHub.",
+        "Completed, runs locally via Remotion Studio and CLI rendering scripts; full source and documentation available on GitHub.",
     },
   },
   {
@@ -470,7 +470,7 @@ export const projects: Project[] = [
       "A multi-tenant SaaS platform that replaces physical waiting lines with app-free QR check-ins, real-time live token tracking, and a multi-counter operator cockpit for clinics, salons, and service counters.",
     technologies: ["Next.js 16", "React", "TypeScript", "Tailwind CSS", "Supabase PostgreSQL", "Vercel"],
     contribution:
-      "Full-stack SaaS architecture — atomic PostgreSQL RPC concurrency locking, Row-Level Security (RLS), operator cockpit, TV display board and subscription engine.",
+      "Full-stack SaaS architecture: atomic PostgreSQL RPC concurrency locking, Row-Level Security (RLS), operator cockpit, TV display board and subscription engine.",
     visual: "qr",
     liveUrl: "https://busyque.vercel.app",
     liveLabel: "Live Demo",
@@ -493,7 +493,7 @@ export const projects: Project[] = [
         "Preventing race conditions during simultaneous QR check-ins and multi-counter ticket calling, while keeping the live TV display and mobile token tracker responsive in real time.",
       lessons:
         "Moving token sequencing into atomic PostgreSQL RPC functions eliminates concurrency bugs at the database layer instead of patching them in the UI.",
-      statusNote: "Completed — live demo deployed at busyque.vercel.app (private repository).",
+      statusNote: "Completed, live demo deployed at busyque.vercel.app (private repository).",
     },
   },
   {
@@ -508,7 +508,7 @@ export const projects: Project[] = [
       "An intelligent MCQ practice and test management web app built for DDCET, placement prep, and government exam aspirants that tracks accuracy per question and automatically filters out mastered concepts so learners focus only on weak areas.",
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Supabase"],
     contribution:
-      "Full-stack development — bulk MCQ smart parser, Auto-Mastery consecutive-accuracy engine, timed mock test runner and Supabase backend.",
+      "Full-stack development: bulk MCQ smart parser, Auto-Mastery consecutive-accuracy engine, timed mock test runner and Supabase backend.",
     visual: "academic",
     repoUrl: "https://github.com/jayprajapati-dev/mistakemaster",
     repoLabel: "View Source / Docs",
@@ -530,7 +530,7 @@ export const projects: Project[] = [
         "Parsing messy pasted MCQ blocks reliably into structured options, answers, explanations, and nested topic folders while keeping consecutive-accuracy state consistent.",
       lessons:
         "Adaptive filtering turns static question banks into targeted practice; separating mastered items from active review loops saves learners significant prep time.",
-      statusNote: "Completed — source code and documentation available on GitHub.",
+      statusNote: "Completed, source code and documentation available on GitHub.",
     },
   },
   {
@@ -545,13 +545,13 @@ export const projects: Project[] = [
       "A 100% browser-based data utility that converts static government and institutional PDF tables (merit lists, rank sheets, result PDFs) into searchable, filterable, sortable, and CSV-exportable web tables with zero server uploads.",
     technologies: ["React 18", "TypeScript", "Tailwind CSS v4", "PDF.js (pdfjs-dist)", "Radix UI", "Vite"],
     contribution:
-      "Complete client-side implementation — geometric pdfjs-dist table parser, dynamic filter sidebar, URL state encoding and CSV export.",
+      "Complete client-side implementation: geometric pdfjs-dist table parser, dynamic filter sidebar, URL state encoding and CSV export.",
     visual: "privacy",
     repoUrl: "https://github.com/jayprajapati-dev/PDF-Filter-Tool",
     repoLabel: "View Source / Docs",
     caseStudy: {
       introduction:
-        "PDF Filter Tool is a 100% browser-based data utility that converts static government and institutional PDF tables — such as merit lists, rank sheets, and result PDFs — into searchable, filterable, sortable, and CSV-exportable web tables without uploading files to any server.",
+        "PDF Filter Tool is a 100% browser-based data utility that converts static government and institutional PDF tables: such as merit lists, rank sheets, and result PDFs: into searchable, filterable, sortable, and CSV-exportable web tables without uploading files to any server.",
       problem:
         "Students and applicants regularly receive hundreds of pages of static PDF merit lists or result tables where finding specific categories, ranks, or cutoffs requires slow manual Ctrl+F searching with no sorting, multi-column filtering, or CSV export.",
       objective:
@@ -567,7 +567,7 @@ export const projects: Project[] = [
         "Handling multi-line wrapped cells, inconsistent column spacing, and repeated table headers across dozens of PDF pages purely from geometric text coordinates.",
       lessons:
         "Deterministic geometric parsing via pdfjs-dist is faster, cheaper, and more reliable for structured institutional PDFs than sending documents through LLM pipelines.",
-      statusNote: "Completed — source code and documentation available on GitHub.",
+      statusNote: "Completed, source code and documentation available on GitHub.",
     },
   },
   {
@@ -591,12 +591,12 @@ export const projects: Project[] = [
       "jsPDF",
     ],
     contribution:
-      "Full-stack PWA development — offline-first Firestore/IndexedDB sync, attendance & ledger workflows, PIN lock and multilingual PDF statements.",
+      "Full-stack PWA development: offline-first Firestore/IndexedDB sync, attendance & ledger workflows, PIN lock and multilingual PDF statements.",
     visual: "property",
-    accessNote: "Private repository — source code is private; architecture and case study are documented here.",
+    accessNote: "Private repository, source code is private; architecture and case study are documented here.",
     caseStudy: {
       introduction:
-        "VMP Construction Management System is a mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements — with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
+        "VMP Construction Management System is a mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements, with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
       problem:
         "Construction contractors and field supervisors work on sites with unreliable internet and shared devices, relying on paper registers for daily wages, overtime, site expenses, and supplier hisab that easily get lost or miscalculated.",
       objective:
@@ -612,7 +612,7 @@ export const projects: Project[] = [
         "Maintaining deterministic balance and \"Clear Hisab\" settlement calculations across offline IndexedDB queues, and rendering Hindi/Gujarati Unicode scripts cleanly inside jsPDF tables.",
       lessons:
         "Local-first persistence with explicit sync queues makes field software genuinely usable on construction sites where connectivity is intermittent.",
-      statusNote: "Completed — private repository; built as a production field accounting PWA.",
+      statusNote: "Completed, private repository; built as a production field accounting PWA.",
     },
   },
   {
@@ -634,9 +634,9 @@ export const projects: Project[] = [
       "Docker",
     ],
     contribution:
-      "Full-stack SaaS & backend infrastructure — Laravel multi-domain API, FCM HTTP v1 delivery engine, sdk.js & Service Worker integration, and campaign analytics.",
+      "Full-stack SaaS & backend infrastructure: Laravel multi-domain API, FCM HTTP v1 delivery engine, sdk.js & Service Worker integration, and campaign analytics.",
     visual: "desktop",
-    accessNote: "Private repository — source code is private; architecture and case study are documented here.",
+    accessNote: "Private repository, source code is private; architecture and case study are documented here.",
     caseStudy: {
       introduction:
         "Self-Push System is a self-hosted web push notification platform built with Laravel, MySQL, and Firebase Cloud Messaging (HTTP v1). It gives site owners a multi-website admin dashboard, a lightweight JavaScript SDK, and real-time campaign delivery analytics without relying on recurring third-party push SaaS fees.",
@@ -655,7 +655,7 @@ export const projects: Project[] = [
         "Securing multi-domain subscriber endpoints with strict CORS and encrypted token storage while keeping sdk.js lightweight and handling FCM invalid-token cleanup cleanly via cron.",
       lessons:
         "Separating origin-validated ingestion from background batch dispatch and scheduled token pruning keeps delivery throughput predictable at scale.",
-      statusNote: "Completed — private repository; production-ready self-hosted push notification engine.",
+      statusNote: "Completed, private repository; production-ready self-hosted push notification engine.",
     },
   },
   {
@@ -669,76 +669,76 @@ export const projects: Project[] = [
     description:
       "A MERN-stack portal that manages college semesters, branches, subjects, assignments and notices in one place.",
     technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
-    contribution: "Full-stack development — API layer, data models and React interface.",
+    contribution: "Full-stack development: API layer, data models and React interface.",
     visual: "academic",
     screenshots: [
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-01-Landing-Home.png",
-        alt: "SmartAcademics MERN College Academic Portal landing page — “Modern Academic Platform Built For Daily Campus Workflow” hero and 3-step Academic Explorer",
-        caption: "Landing page — SmartAcademics hero with role-based login and 3-step Academic Explorer.",
+        alt: "SmartAcademics MERN College Academic Portal landing page: “Modern Academic Platform Built For Daily Campus Workflow” hero and 3-step Academic Explorer",
+        caption: "Landing page: SmartAcademics hero with role-based login and 3-step Academic Explorer.",
         width: 1920,
         height: 827,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-02-Landing-Academic-Explorer.png",
-        alt: "SmartAcademics Academic Explorer — semester, branch and subject browsing interface",
-        caption: "Academic Explorer — browse subjects and study materials by semester and branch.",
+        alt: "SmartAcademics Academic Explorer: semester, branch and subject browsing interface",
+        caption: "Academic Explorer: browse subjects and study materials by semester and branch.",
         width: 1275,
         height: 871,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-07-Admin-Dashboard.png",
-        alt: "SmartAcademics Admin Dashboard — control center for campus operations with student, teacher, HOD and academic unit metrics",
-        caption: "Admin Dashboard — campus operations command deck with user and academic unit metrics.",
+        alt: "SmartAcademics Admin Dashboard: control center for campus operations with student, teacher, HOD and academic unit metrics",
+        caption: "Admin Dashboard: campus operations command deck with user and academic unit metrics.",
         width: 1920,
         height: 827,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-08-UserManagement.png",
-        alt: "SmartAcademics User Management — role-based accounts for Admin, HOD, Teacher and Student",
-        caption: "User Management — role-based account administration for Admin, HOD, Teacher and Student.",
+        alt: "SmartAcademics User Management: role-based accounts for Admin, HOD, Teacher and Student",
+        caption: "User Management: role-based account administration for Admin, HOD, Teacher and Student.",
         width: 1920,
         height: 827,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-11-Branches.png",
-        alt: "SmartAcademics Branches management — academic departments and branch configuration",
-        caption: "Branches — manage academic departments and branch records.",
+        alt: "SmartAcademics Branches management: academic departments and branch configuration",
+        caption: "Branches: manage academic departments and branch records.",
         width: 1920,
         height: 1329,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-12-Semesters.png",
-        alt: "SmartAcademics Semesters management — semester structure and active term setup",
-        caption: "Semesters — organize academic terms and semester mappings.",
+        alt: "SmartAcademics Semesters management: semester structure and active term setup",
+        caption: "Semesters: organize academic terms and semester mappings.",
         width: 1920,
         height: 1139,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-13-Subjects.png",
-        alt: "SmartAcademics Subjects management — subject catalog mapped to branches and semesters",
-        caption: "Subjects — manage subjects linked to branches, semesters and faculty.",
+        alt: "SmartAcademics Subjects management: subject catalog mapped to branches and semesters",
+        caption: "Subjects: manage subjects linked to branches, semesters and faculty.",
         width: 1920,
         height: 1131,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-15-Rooms-Management.png",
-        alt: "SmartAcademics Rooms Management — classroom and lab allocation",
-        caption: "Rooms Management — classroom and lab directory for timetable scheduling.",
+        alt: "SmartAcademics Rooms Management: classroom and lab allocation",
+        caption: "Rooms Management: classroom and lab directory for timetable scheduling.",
         width: 1920,
         height: 950,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-17-Student-Dashboard.png",
-        alt: "SmartAcademics Student Dashboard — study materials, unread notices, learning toolkit and update stream",
-        caption: "Student Dashboard — study materials, notices, learning toolkit and assignment updates.",
+        alt: "SmartAcademics Student Dashboard: study materials, unread notices, learning toolkit and update stream",
+        caption: "Student Dashboard: study materials, notices, learning toolkit and assignment updates.",
         width: 1920,
         height: 1460,
       },
       {
         src: "/screenshots/MERN-College-Academic-Portal-ss/SS-23-Timetable-Weekly.png",
-        alt: "SmartAcademics Weekly Timetable — formatted department timetable grid with lecture slots, faculty codes and rooms",
-        caption: "Weekly Timetable — structured department schedule with faculty codes and room assignments.",
+        alt: "SmartAcademics Weekly Timetable: formatted department timetable grid with lecture slots, faculty codes and rooms",
+        caption: "Weekly Timetable: structured department schedule with faculty codes and room assignments.",
         width: 1166,
         height: 829,
       },
@@ -746,7 +746,7 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/jayprajapati-dev/college-academic-portal",
     caseStudy: {
       introduction:
-        "A web portal that puts an entire academic structure — branches, semesters, subjects, assignments and notices — into one manageable system for students and staff.",
+        "A web portal that puts an entire academic structure: branches, semesters, subjects, assignments and notices: into one manageable system for students and staff.",
       problem:
         "Academic information at small colleges is scattered across notice boards, photocopies and WhatsApp groups. Students miss assignments; staff can't track what was issued when.",
       objective:
@@ -762,7 +762,7 @@ export const projects: Project[] = [
       challenges:
         "Modelling the nested academic hierarchy so it stays queryable, and keeping the REST API simple enough for a React client to consume cleanly.",
       lessons:
-        "Data modelling is 80% of a CRUD product's quality. The internship habits — Git workflow, component structure — transferred directly here.",
+        "Data modelling is 80% of a CRUD product's quality. The internship habits: Git workflow, component structure: transferred directly here.",
       statusNote: "Completed as a working full-stack project, publicly available on GitHub.",
     },
   },

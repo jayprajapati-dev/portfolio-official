@@ -29,17 +29,17 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Jay Prajapati — Technology Enthusiast & Aspiring Data Analyst",
+    default: "Jay Prajapati | Technology Enthusiast & Aspiring Data Analyst",
     template: "%s · Jay Prajapati",
   },
   description:
-    "Jay Prajapati — IT student and React.js developer transitioning into Data Analytics. Building with technology, exploring data and creating intelligent digital solutions.",
+    "Jay Prajapati: IT student and React.js developer transitioning into Data Analytics. Building with technology, exploring data and creating intelligent digital solutions.",
   keywords: ["Jay Prajapati", "Data Analytics", "React.js", "IT Student", "Portfolio", "Gujarat"],
   authors: [{ name: "Jay Prajapati" }],
   creator: "Jay Prajapati",
   // NOTE: canonical/OG URL intentionally omitted until the final production domain is confirmed.
   openGraph: {
-    title: "Jay Prajapati — Technology Enthusiast & Aspiring Data Analyst",
+    title: "Jay Prajapati | Technology Enthusiast & Aspiring Data Analyst",
     description:
       "IT student and React.js developer transitioning into Data Analytics. Building with technology, exploring data and creating intelligent digital solutions.",
     type: "website",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Jay Prajapati — Portfolio",
+    title: "Jay Prajapati | Portfolio",
     description:
       "Building with technology, exploring data and creating intelligent digital solutions.",
   },

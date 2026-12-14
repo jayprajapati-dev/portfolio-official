@@ -18,7 +18,7 @@ export default function Footer() {
           <Link
             href="/"
             className="font-display text-lg font-semibold tracking-[0.22em] uppercase"
-            aria-label="Jay Prajapati — home"
+            aria-label="Jay Prajapati: home"
           >
             JP<span style={{ color: "#536DFF" }}>/</span>
           </Link>

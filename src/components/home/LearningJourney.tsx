@@ -165,7 +165,7 @@ export default function LearningJourney() {
 
         <Reveal>
           <p className="mb-12 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            Where I am right now — one honest snapshot: a development foundation I build with every
+            Where I am right now, one honest snapshot: a development foundation I build with every
             day, a data analytics focus I&apos;m actively learning, AI-assisted workflows I direct,
             and cloud I&apos;m beginning to explore.
           </p>
@@ -193,7 +193,7 @@ export default function LearningJourney() {
               ))}
             </div>
             <p className="mt-6 text-[12.5px] leading-relaxed" style={{ color: "var(--t-faint)" }}>
-              Learning in public — real-world analytics projects come next on this roadmap.
+              Learning in public: real-world analytics projects come next on this roadmap.
             </p>
           </CardShell>
 
@@ -206,7 +206,7 @@ export default function LearningJourney() {
               ))}
             </div>
             <p className="mt-6 text-[12.5px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-              The stack behind every project on this site — from MERN college portals to
+              The stack behind every project on this site, from MERN college portals to
               Next.js SaaS builds.
             </p>
           </CardShell>
@@ -222,7 +222,7 @@ export default function LearningJourney() {
               {[
                 "Detailed prompts over blind generation",
                 "Every output reviewed and owned by me",
-                "Agents for speed — judgement stays human",
+                "Agents for speed: judgement stays human",
               ].map((line) => (
                 <li key={line} className="flex items-start gap-2.5 font-mono text-[11px] tracking-[0.04em]" style={{ color: "var(--t-muted)" }}>
                   <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full" style={{ background: CORAL }} />
@@ -241,7 +241,7 @@ export default function LearningJourney() {
               ))}
             </div>
             <p className="mt-6 text-[12.5px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-              Starting with the fundamentals — how modern infrastructure actually works:
+              Starting with the fundamentals: how modern infrastructure actually works:
               compute, storage, networking and deployment for products and analytics at scale.
             </p>
           </CardShell>

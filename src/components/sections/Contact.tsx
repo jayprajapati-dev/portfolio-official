@@ -152,7 +152,7 @@ export default function Contact() {
               {profile.supportingMessage}
             </p>
             <span className="font-display text-2xl font-semibold tracking-tightest">
-              — Jay<ArrowUpRight size={18} className="ml-1 inline" style={{ color: "var(--lime-ink)" }} />
+              - Jay<ArrowUpRight size={18} className="ml-1 inline" style={{ color: "var(--lime-ink)" }} />
             </span>
           </div>
         </Reveal>

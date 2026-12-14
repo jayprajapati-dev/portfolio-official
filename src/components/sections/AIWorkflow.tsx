@@ -17,9 +17,9 @@ export default function AIWorkflow() {
 
         <Reveal>
           <p className="mb-12 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            I&apos;m an AI-assisted developer — I direct the tools, they generate, I verify. This is the
+            I&apos;m an AI-assisted developer: I direct the tools, they generate, I verify. This is the
             honest loop behind every project on this page. The skill I&apos;ve sharpened most isn&apos;t
-            typing code — it&apos;s writing prompts precise enough to be worth executing, then reviewing
+            typing code: it&apos;s writing prompts precise enough to be worth executing, then reviewing
             what comes back like a real engineer.
           </p>
         </Reveal>
@@ -75,7 +75,7 @@ export default function AIWorkflow() {
             <div className="mt-6 flex flex-wrap items-center gap-3 border-l-2 pl-4" style={{ borderColor: "#C8F36A" }}>
               <span className="font-mono text-[11px] uppercase tracking-[0.2em]">
                 <span style={{ color: "#C8F36A" }}>Human in the loop</span>
-                <span style={{ color: "var(--t-faint)" }}> — every output reviewed, every bug owned by me.</span>
+                <span style={{ color: "var(--t-faint)" }}>, every output reviewed, every bug owned by me.</span>
               </span>
             </div>
           </Reveal>

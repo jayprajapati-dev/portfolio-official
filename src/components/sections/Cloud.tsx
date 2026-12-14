@@ -20,7 +20,7 @@ export default function Cloud() {
 
         <Reveal>
           <p className="mb-12 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
-            I haven&apos;t worked as a cloud engineer — this is me learning how modern infrastructure fits
+            I haven&apos;t worked as a cloud engineer: this is me learning how modern infrastructure fits
             together, one layer at a time. Click a layer to explore the concepts I&apos;m studying.
           </p>
         </Reveal>

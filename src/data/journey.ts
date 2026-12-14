@@ -9,7 +9,7 @@ export const timeline: TimelineEntry[] = [
     title: "Diploma in Information Technology",
     place: "Government Polytechnic, Palanpur",
     description:
-      "Where it started — programming fundamentals, database concepts and networking. Finished with an 8.14 CGPA.",
+      "Where it started: programming fundamentals, database concepts and networking. Finished with an 8.14 CGPA.",
     tags: ["CGPA 8.14", "IT Fundamentals", "Gujarat"],
     kind: "education",
   },
@@ -20,7 +20,7 @@ export const timeline: TimelineEntry[] = [
     title: "Building Software Products",
     place: "Independent / side projects",
     description:
-      "Shipped Paste-Docs, Free Metadata Remover (MetaCleanr), AuraTools' utilities platform, ChooseReview.com, and the college academic portal — continuing to build new product ideas with AI-assisted workflows.",
+      "Shipped Paste-Docs, Free Metadata Remover (MetaCleanr), AuraTools' utilities platform, ChooseReview.com, and the college academic portal: continuing to build new product ideas with AI-assisted workflows.",
     tags: ["MERN", "Next.js", "AI-assisted"],
     kind: "building",
   },
@@ -31,7 +31,7 @@ export const timeline: TimelineEntry[] = [
     title: "React.js Intern",
     place: "Sparks To Ideas",
     description:
-      "First professional software experience — building React interfaces, integrating REST APIs with Axios/Fetch and working in Git-based team workflows.",
+      "First professional software experience: building React interfaces, integrating REST APIs with Axios/Fetch and working in Git-based team workflows.",
     tags: ["React.js", "REST APIs", "Git & GitHub"],
     kind: "internship",
   },
@@ -39,10 +39,10 @@ export const timeline: TimelineEntry[] = [
     id: "be",
     index: "04",
     year: careerPeriods.be,
-    title: "B.E. — Information Technology",
+    title: "B.E. in Information Technology",
     place: "VSITR, Kadi",
     description:
-      "Deepening the engineering base while building products on the side — from SaaS ideas to campus utilities.",
+      "Deepening the engineering base while building products on the side, from SaaS ideas to campus utilities.",
     tags: ["B.E. IT", "VSITR Kadi"],
     kind: "education",
   },
@@ -64,7 +64,7 @@ export const timeline: TimelineEntry[] = [
     title: "Cloud Engineering Exploration",
     place: "AWS · Linux · Docker",
     description:
-      "Learning how modern infrastructure works — compute, storage, networking and deployment for analytics at scale.",
+      "Learning how modern infrastructure works: compute, storage, networking and deployment for analytics at scale.",
     tags: ["AWS", "Linux", "Docker"],
     kind: "direction",
   },

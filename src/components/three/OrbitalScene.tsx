@@ -8,7 +8,7 @@ import * as THREE from "three";
 /* ------------------------------------------------------------------
    PROCEDURAL ORBITAL INTELLIGENCE SCULPTURE
    Central faceted core + orbiting nodes + luminous connections.
-   All geometry & materials generated in code — no stock assets.
+   All geometry & materials generated in code, no stock assets.
 ------------------------------------------------------------------ */
 
 const LIME = "#C8F36A";

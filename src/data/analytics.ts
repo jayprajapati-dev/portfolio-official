@@ -17,7 +17,7 @@ export const aiWorkflowSteps = [
   {
     id: "prompt",
     label: "Prompt",
-    detail: "Write precise, contextual prompts — the skill I actively sharpen.",
+    detail: "Write precise, contextual prompts, the skill I actively sharpen.",
   },
   {
     id: "ai-build",

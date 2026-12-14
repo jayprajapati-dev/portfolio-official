@@ -605,8 +605,50 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "self-push-system",
     index: "12",
+    name: "Self-Push System",
+    tagline: "Self-Hosted Multi-Domain Web Push Notification Platform",
+    status: "Completed",
+    type: "Full-Stack SaaS & Backend Infrastructure",
+    description:
+      "A production-ready, self-hosted web push notification engine built with Laravel, MySQL, and Firebase Cloud Messaging (HTTP v1) featuring a multi-website admin dashboard, custom JavaScript SDK, and real-time delivery analytics.",
+    technologies: [
+      "Laravel (PHP 8.1+)",
+      "MySQL",
+      "Firebase Cloud Messaging (HTTP v1)",
+      "JavaScript SDK",
+      "Service Worker",
+      "Docker",
+    ],
+    contribution:
+      "Full-stack SaaS & backend infrastructure — Laravel multi-domain API, FCM HTTP v1 delivery engine, sdk.js & Service Worker integration, and campaign analytics.",
+    visual: "desktop",
+    accessNote: "Private repository — source code is private; architecture and case study are documented here.",
+    caseStudy: {
+      introduction:
+        "Self-Push System is a self-hosted web push notification platform built with Laravel, MySQL, and Firebase Cloud Messaging (HTTP v1). It gives site owners a multi-website admin dashboard, a lightweight JavaScript SDK, and real-time campaign delivery analytics without relying on recurring third-party push SaaS fees.",
+      problem:
+        "Third-party web push providers lock subscriber lists behind expensive tiers and external data pipelines, while raw FCM setups lack multi-domain key isolation, permission prompt customization, and per-campaign click analytics.",
+      objective:
+        "Build a self-hosted, multi-domain web push engine with origin-restricted API security, a drop-in sdk.js + Service Worker client, and automated token hygiene.",
+      approach:
+        "Built on Laravel (PHP 8.1+), MySQL, and Docker using FCM HTTP v1 for delivery. Added site-specific API keys with CORS origin checks, encrypted FCM token storage, a lightweight sdk.js + Service Worker pair, and Laravel cron jobs for token cleanup and deduplication.",
+      features: [
+        "Multi-domain management with site-specific API keys, origin-restricted CORS security, encrypted FCM token storage, and customizable browser permission prompts.",
+        "Lightweight client-side JavaScript SDK (sdk.js) and Service Worker integration for background push delivery with rich icons, banner images, and silent push support.",
+        "Real-time campaign tracking (sent, failed, and per-subscriber click tracking) alongside automated Laravel cron jobs for invalid token cleanup and deduplication.",
+      ],
+      challenges:
+        "Securing multi-domain subscriber endpoints with strict CORS and encrypted token storage while keeping sdk.js lightweight and handling FCM invalid-token cleanup cleanly via cron.",
+      lessons:
+        "Separating origin-validated ingestion from background batch dispatch and scheduled token pruning keeps delivery throughput predictable at scale.",
+      statusNote: "Completed — private repository; production-ready self-hosted push notification engine.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "13",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

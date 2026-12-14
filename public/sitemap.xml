@@ -93,6 +93,11 @@
        <priority>0.8000</priority>
   </url>
   <url>
+       <loc>https://jayprajapati-dev.vercel.app/projects/self-push-system</loc>
+       <lastmod>2026-12-14T13:20:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
        <loc>https://jayprajapati-dev.vercel.app/projects/busyque</loc>
        <lastmod>2026-12-14T13:12:00+00:00</lastmod>
        <priority>0.8000</priority>
@@ -110,6 +115,11 @@
   <url>
        <loc>https://jayprajapati-dev.vercel.app/projects/vmp-construction</loc>
        <lastmod>2026-12-14T13:18:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://jayprajapati-dev.vercel.app/projects/self-push-system</loc>
+       <lastmod>2026-12-14T13:20:00+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
 </urlset>

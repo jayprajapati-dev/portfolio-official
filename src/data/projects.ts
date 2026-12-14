@@ -415,8 +415,45 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "ai-creator-video-engine",
     index: "07",
+    name: "AI Creator Video Engine",
+    tagline: "Programmatic 9:16 Bilingual Video Generation Engine",
+    status: "Completed",
+    type: "Full-Stack & Media Automation",
+    description:
+      "A production-grade, automated 9:16 vertical video engine built with Remotion, React, TypeScript, and Edge TTS that generates technical explainer reels and bilingual storytelling shorts with zero manual timeline editing.",
+    technologies: ["Remotion", "React", "TypeScript", "Python", "Edge TTS"],
+    contribution:
+      "Complete programmatic video pipeline — rigged SVG avatar, Python phonetic speech normalizer, procedural 92 BPM audio engine and Remotion composition.",
+    visual: "desktop",
+    repoUrl: "https://github.com/jayprajapati-dev/ai-creator-video-engine",
+    repoLabel: "View Source / Docs",
+    caseStudy: {
+      introduction:
+        "AI Creator Video Engine is a programmatic 9:16 vertical video generation system built with Remotion, React, TypeScript, Python, and Edge TTS. It turns structured scripts into technical explainer reels and bilingual storytelling shorts without manual timeline editing.",
+      problem:
+        "Creating consistent technical reels and bilingual shorts manually in video editors is slow, and standard TTS engines mispronounce developer terms like Next.js, Claude 3.5, DeepSeek, or GPT-4o while lacking frame-accurate audio ducking and avatar lip-sync.",
+      objective:
+        "Automate the full short-form production pipeline — from phonetic text normalization and Edge TTS synthesis to procedural background beats, SFX ducking, and a phoneme-synced SVG creator avatar in Remotion.",
+      approach:
+        "Combined a Python preprocessing pipeline (phonetic normalizer + Edge TTS + procedural 92 BPM chill-hop beat synthesizer + frame-accurate audio ducking and manifest generation) with a Remotion + React + TypeScript composition featuring a modular rigged SVG avatar.",
+      features: [
+        "Modular rigged SVG creator avatar with phoneme-synced mouth animations, natural blinking, and contextual arm gestures.",
+        "Python phonetic speech normalizer that converts technical terms (Next.js, Claude 3.5, DeepSeek, GPT-4o) so TTS never stutters or misspells words.",
+        "Procedural 92 BPM chill-hop beat synthesizer and layered UI sound effects with automated frame-accurate audio ducking and manifest generation.",
+      ],
+      challenges:
+        "Keeping phoneme-level mouth shapes, UI sound effects, and background music ducking tightly synchronized to exact video frames across bilingual scripts.",
+      lessons:
+        "Generating a deterministic timing manifest in Python before Remotion renders decouples speech/audio synthesis from React frame rendering and keeps renders reproducible.",
+      statusNote:
+        "Completed — runs locally via Remotion Studio and CLI rendering scripts; full source and documentation available on GitHub.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "08",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

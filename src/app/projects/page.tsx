@@ -5,7 +5,7 @@ import ProjectsGallery from "@/components/projects/ProjectsGallery";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "All seven verified projects by Jay Prajapati — ChooseReview.com, Paste-Docs, AuraTools, Free Metadata Remover, PG & Hostel Management SaaS, Offline Excel Voice Assistant and the MERN College Academic Portal. Statuses, repositories and live links.",
+    "All eight verified projects by Jay Prajapati — ChooseReview.com, Paste-Docs, AuraTools, Free Metadata Remover, PG & Hostel Management SaaS, Offline Excel Voice Assistant, AI Creator Video Engine and the MERN College Academic Portal. Statuses, repositories and live links.",
 };
 
 export default function ProjectsPage() {
@@ -15,7 +15,7 @@ export default function ProjectsPage() {
         number="02"
         label="Projects"
         title="Things I've built."
-        lead="Seven projects — from live privacy tools and offline Python data engines to full-stack SaaS platforms. Click any project for its full case study."
+        lead="Eight projects — from live privacy tools and offline Python data engines to full-stack SaaS and programmatic video automation. Click any project for its full case study."
       />
       <ProjectsGallery />
     </>

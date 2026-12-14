@@ -77,6 +77,7 @@ export const skillCategories: SkillCategory[] = [
       { id: "stitch", name: "Google Stitch", level: "Practical Experience", usedFor: "UI design generation and exploration" },
       { id: "replit", name: "Replit", level: "Practical Experience", usedFor: "Rapid prototyping and building in the cloud" },
       { id: "codex", name: "Codex", level: "Exposure", usedFor: "Agent-based coding experiments" },
+      { id: "n8n", name: "n8n", level: "Exposure", usedFor: "Workflow automation, webhooks and connecting APIs/services" },
     ],
   },
   {

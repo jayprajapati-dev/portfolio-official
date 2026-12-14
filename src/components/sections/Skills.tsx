@@ -131,9 +131,9 @@ export default function Skills() {
               style={{ borderColor: "var(--line)", borderRadius: "var(--r-lg)", background: "var(--surface-raised)" }}
               aria-live="polite"
             >
-              <div className="sec-label mb-4">Node detail</div>
               {selected ? (
                 <motion.div key={selected.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+                  <div className="sec-label mb-4">Skill detail</div>
                   <div className="flex items-center gap-2.5">
                     <span className="h-2 w-2 rounded-full" style={{ background: LEVEL_STYLE[selected.level].dot }} />
                     <h3 className="font-display text-2xl font-semibold tracking-tight">{selected.name}</h3>
@@ -153,16 +153,28 @@ export default function Skills() {
                     </div>
                   )}
                 </motion.div>
-              ) : (
-                <p className="text-[14px] leading-relaxed" style={{ color: "var(--t-faint)" }}>
-                  Select any node to inspect it — what I actually used it for, and where.
-                  <br />
-                  <br />
-                  <span className="font-mono text-[10px] uppercase tracking-[0.18em]">
-                    Green = practical experience · Blue = exposure · Coral = basic understanding / learning · Grey = goal
-                  </span>
-                </p>
-              )}
+              ) : (() => {
+                const current = skillCategories.find((c) => c.id === activeCat);
+                return current ? (
+                  <motion.div key={current.id} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-[10px] tracking-[0.2em]" style={{ color: "#536DFF" }}>
+                        {current.short}
+                      </span>
+                      <span className="font-mono text-[10px] uppercase tracking-[0.16em]" style={{ color: "var(--t-faint)" }}>
+                        {current.nodes.length} skills
+                      </span>
+                    </div>
+                    <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight">{current.name}</h3>
+                    <p className="mt-3 text-[14px] leading-relaxed" style={{ color: "var(--t-muted)" }}>
+                      {current.description}
+                    </p>
+                    <div className="mt-5 border-t pt-4 font-mono text-[10px] uppercase tracking-[0.16em]" style={{ borderColor: "var(--line)", color: "var(--t-faint)" }}>
+                      Click any skill to inspect usage
+                    </div>
+                  </motion.div>
+                ) : null;
+              })()}
             </div>
           </div>
         </div>

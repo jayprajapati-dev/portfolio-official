@@ -7,13 +7,14 @@ export const skillCategories: SkillCategory[] = [
     short: "PRG",
     description: "Languages I write day-to-day or have written in coursework and projects.",
     nodes: [
-      { id: "js", name: "JavaScript", level: "Practical Experience", usedFor: "Frontend logic, APIs, tooling across most projects", project: "Internship & most projects" },
-      { id: "ts", name: "TypeScript", level: "Practical Experience", usedFor: "Typed app code in recent projects", project: "PG & Hostel Management SaaS, BusyQue, Paste-Docs, AuraTools" },
       { id: "py", name: "Python", level: "Exposure", usedFor: "Offline voice engine, speech normalization and data automation", project: "Offline Excel Voice Assistant, AI Creator Video Engine" },
-      { id: "php", name: "PHP", level: "Exposure", usedFor: "Backend web applications and Laravel APIs", project: "Self-Push System" },
-      { id: "java", name: "Java", level: "Exposure", usedFor: "Coursework and fundamentals" },
       { id: "html", name: "HTML", level: "Practical Experience", usedFor: "Structure of every web project" },
       { id: "css", name: "CSS", level: "Practical Experience", usedFor: "Responsive layouts and styling" },
+      { id: "js", name: "JavaScript", level: "Practical Experience", usedFor: "Frontend logic, APIs, tooling across most projects", project: "Internship & most projects" },
+      { id: "ts", name: "TypeScript", level: "Practical Experience", usedFor: "Typed app code in recent projects", project: "PG & Hostel Management SaaS, BusyQue, Paste-Docs, AuraTools" },
+      { id: "java", name: "Java", level: "Exposure", usedFor: "Coursework and object-oriented fundamentals" },
+      { id: "c", name: "C", level: "Exposure", usedFor: "Programming fundamentals, pointers and data structures in coursework" },
+      { id: "php", name: "PHP", level: "Exposure", usedFor: "Backend web applications and Laravel APIs", project: "Self-Push System" },
     ],
   },
   {

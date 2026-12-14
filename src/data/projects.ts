@@ -561,8 +561,52 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "college-portal",
+    id: "vmp-construction",
     index: "11",
+    name: "VMP Construction Management System",
+    tagline: "Local-First Construction & Contractor Accounting PWA",
+    status: "Completed",
+    type: "Full-Stack & Offline PWA",
+    description:
+      "A mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements—with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
+    technologies: [
+      "React 18",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Firebase Firestore",
+      "PWA",
+      "jsPDF",
+    ],
+    contribution:
+      "Full-stack PWA development — offline-first Firestore/IndexedDB sync, attendance & ledger workflows, PIN lock and multilingual PDF statements.",
+    visual: "property",
+    accessNote: "Private repository — source code is private; architecture and case study are documented here.",
+    caseStudy: {
+      introduction:
+        "VMP Construction Management System is a mobile-first Progressive Web App built for construction contractors and material suppliers to manage workers, daily attendance, multi-site expenses, shop ledgers, and account settlements — with full offline sync, 4-digit PIN security, and multilingual PDF reporting.",
+      problem:
+        "Construction contractors and field supervisors work on sites with unreliable internet and shared devices, relying on paper registers for daily wages, overtime, site expenses, and supplier hisab that easily get lost or miscalculated.",
+      objective:
+        "Deliver an offline-first mobile PWA that records attendance, expenses, and supplier ledgers without connectivity, syncs reliably when online, and generates branded multilingual PDF statements.",
+      approach:
+        "Built with React 18, TypeScript, Vite, Tailwind CSS, and Zustand, backed by Firebase Firestore with persistent local cache and IndexedDB sync queues. Added a fast 4-digit PIN lock for shared devices and Unicode-compliant jsPDF + autoTable exports in English, Hindi, and Gujarati.",
+      features: [
+        "Local-first offline architecture using Firebase Firestore persistent local cache and IndexedDB sync queues so field entries work seamlessly without internet access.",
+        "Complete contractor operations suite: worker daily wage & attendance tracking (Half-day, Overtime, Leave), site expenses, supplier shop ledgers, and 1-click \"Clear Hisab\" account settlements.",
+        "Unicode-compliant branded PDF statement generation (jsPDF + autoTable) with full English, Hindi, and Gujarati localization and a fast 4-digit PIN lock for shared field devices.",
+      ],
+      challenges:
+        "Maintaining deterministic balance and \"Clear Hisab\" settlement calculations across offline IndexedDB queues, and rendering Hindi/Gujarati Unicode scripts cleanly inside jsPDF tables.",
+      lessons:
+        "Local-first persistence with explicit sync queues makes field software genuinely usable on construction sites where connectivity is intermittent.",
+      statusNote: "Completed — private repository; built as a production field accounting PWA.",
+    },
+  },
+  {
+    id: "college-portal",
+    index: "12",
     name: "MERN College Academic Portal",
     tagline: "Academic management for a real campus",
     status: "Completed",

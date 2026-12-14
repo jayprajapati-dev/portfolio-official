@@ -42,6 +42,7 @@ export const skillCategories: SkillCategory[] = [
       { id: "node", name: "Node.js", level: "Practical Experience", usedFor: "Server-side logic and APIs", project: "College Academic Portal" },
       { id: "exp", name: "Express.js", level: "Practical Experience", usedFor: "REST API layer in MERN apps", project: "College Academic Portal" },
       { id: "rest", name: "REST APIs", level: "Practical Experience", usedFor: "Designing and consuming API endpoints", project: "Internship & ChooseReview" },
+      { id: "flask", name: "Flask (Python)", level: "Exposure", usedFor: "Built an earlier Python web project using Flask and pip" },
       { id: "laravel", name: "Laravel", level: "Exposure", usedFor: "Multi-domain backend APIs, cron jobs and push dispatch", project: "Self-Push System" },
       { id: "supa-rls", name: "Supabase Auth & RLS", level: "Practical Experience", usedFor: "Authentication and PostgreSQL Row-Level Security policies", project: "PG & Hostel Management SaaS, BusyQue, MistakeMaster" },
       { id: "pwa", name: "Service Workers & PWA", level: "Practical Experience", usedFor: "Offline caching, IndexedDB queues and background push delivery", project: "VMP Construction, Self-Push System" },
@@ -106,6 +107,9 @@ export const skillCategories: SkillCategory[] = [
       { id: "xampp", name: "XAMPP", level: "Practical Experience", usedFor: "Local Apache/PHP/MySQL stack for practicing PHP website projects" },
       { id: "pma", name: "phpMyAdmin", level: "Practical Experience", usedFor: "MySQL database management for PHP website projects" },
       { id: "pyinstaller", name: "PyInstaller", level: "Exposure", usedFor: "Packaging Python desktop apps into standalone Windows .exe", project: "Offline Excel Voice Assistant" },
+      { id: "pip", name: "pip", level: "Practical Experience", usedFor: "Managing Python packages and dependencies across scripts and projects", project: "Offline Excel Voice Assistant & Flask work" },
+      { id: "npm-bun", name: "npm & Bun", level: "Practical Experience", usedFor: "Package management and build tooling across Next.js, React and Vite apps" },
+      { id: "canva", name: "Canva", level: "Practical Experience", usedFor: "Designing UI graphics, project visuals, presentations and social assets" },
     ],
   },
   {
